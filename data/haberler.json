@@ -1,5 +1,62 @@
 [
  {
+  "id": "1cbd23eda56314ad79deb5556a3c7716",
+  "baslik_tr": "Netflix, Atlus'un popüler rol yapma serisi Persona için canlı aksiyon dizi uyarlaması geliştiriyor",
+  "bd6": true,
+  "ozet": "Netflix, Atlus imzalı Persona serisini canlı aksiyon bir televizyon dizisine uyarlamak için çalışmalara başladı. Yapımcılığını Story Kitchen ve 21 Laps şirketlerinin üstlendiği projenin senaryosunu Christopher Monfette kaleme alacak. 1996 yılında başlayan ve otuz yıllık geçmişe sahip olan rol yapma oyunu serisi, lise öğrencileri ile doğaüstü maceraları konu alıyor.",
+  "link": "https://www.polygon.com/netflix-persona-tv-show-live-action/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22289302/P5S_Action_US_0_9_screenshot.png",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.polygon.com/netflix-persona-tv-show-live-action/"
+  ],
+  "basliklar": [
+   "Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life"
+  ],
+  "ts": 1795915997.0,
+  "tarih": "29.11.2026 05:05"
+ },
+ {
+  "id": "a2bdcc0ac76998a99e2711ba428babc5",
+  "baslik_tr": "Alien Isolation 2 oyununda yaratığı öldürmek mümkün olmayacak",
+  "bd6": true,
+  "ozet": "Alien Isolation 2 oyununda xenomorph yaratığını öldürmek veya ondan tamamen kaçmak mümkün olmayacak. Geliştiriciler, yapay zekanın çok zeki ve uyumlu olduğunu belirtiyor. Yeni oyunda kapalı alan korkusunun yanı sıra dış mekan keşifleri de yer alacak ve hava koşulları oynanışı etkileyecek.",
+  "link": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/yM6Lf4QfCbZ9Mxw4vf84pG-1920-80.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/"
+  ],
+  "basliklar": [
+   "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
+  ],
+  "ts": 1795915339.0,
+  "tarih": "29.11.2026 05:06"
+ },
+ {
+  "id": "c4a2a0cce470100209640bc448a8629b",
+  "baslik_tr": "Fortnite yeni etkinliğinde sürpriz bir müzik sanatçısını konuk etmeye hazırlanıyor",
+  "bd6": true,
+  "ozet": "Fortnite oyununun yaklaşan Out of Time etkinliğinde Captain X karakterinin maskesinin arkasındaki gerçek müzik sanatçısı ortaya çıkacak. Epic Games tarafından yayınlanan fragman, adada büyük bir mücadelenin yaşanacağını ve gizemli sandığın açılacağını gösteriyor. Oyuncular ve hayranlar, maskenin altındaki ismin Drake veya Travis Scott olabileceğini tahmin ediyor.",
+  "link": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg",
+  "puan": 5.52,
+  "linkler": [
+   "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/"
+  ],
+  "basliklar": [
+   "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest"
+  ],
+  "ts": 1795904138.0,
+  "tarih": "29.11.2026 05:06"
+ },
+ {
   "id": "79bc253943e1dec99147f6125b86536b",
   "baslik_tr": "Undertale sanatçısı Temmie Chang'in yeni oyunu Of the World oyuncularla buluştu",
   "bd6": true,
@@ -236,14 +293,21 @@
   "ozet": "Subnautica 2 oyununun Tar Trek adındaki erken erişim güncellemesi 1 Aralık Salı günü yayınlanıyor. Unknown Worlds geliştirici ekibi, oyuna yeni bir bölge olan Tar Delta'yı ekliyor. Bu karanlık bölge, oyunun en korkutucu yaratığı olan Collector Leviathan'a ev sahipliği yapıyor. Güncellemeyle birlikte Prawn Suit benzeri yeni Frog Chassis aracı, yeni deniz canlıları ve yuvarlak odalar gibi üs inşa seçenekleri oyuncularla buluşuyor.",
   "link": "https://www.pcgamesn.com/subnautica-2/update-2-release-date-tar-trek",
   "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more"
+   }
+  ],
   "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/subnautica-2-tar-trek-update-release-date-gameplay-preview-unknown-worlds-survival-game.jpg",
   "puan": 5.61,
   "linkler": [
-   "https://www.pcgamesn.com/subnautica-2/update-2-release-date-tar-trek"
+   "https://www.pcgamesn.com/subnautica-2/update-2-release-date-tar-trek",
+   "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more"
   ],
   "basliklar": [
-   "The next Subnautica 2 update is just days away, and here's a closer look at what awaits in the Tar Delta"
+   "The next Subnautica 2 update is just days away, and here's a closer look at what awaits in the Tar Delta",
+   "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more"
   ],
   "ts": 1795889081.0,
   "tarih": "29.11.2026 00:14"
@@ -3937,62 +4001,5 @@
   ],
   "ts": 1795719619.0,
   "tarih": "26.11.2026 23:06"
- },
- {
-  "id": "c9389447c8078de7a2406525b8c69369",
-  "baslik_tr": "Fable yöneticisi The Witcher 3 ve Assassin's Creed oyunlarının rol yapma türündeki beklentileri değiştirdiğini söylüyor",
-  "bd6": true,
-  "ozet": "Playground Games kurucu ortağı Ralph Fulton, yeni Fable oyununun geliştirme sürecinde The Witcher 3 ve Assassin's Creed gibi yapımların rol yapma türü standartlarını yükselttiğini belirtti. Fulton, sadece orijinal üçlemeden ilham almanın modern oyuncu beklentilerini karşılamakta yetersiz kalacağını ifade etti.",
-  "link": "https://www.gamesradar.com/games/rpg/fable-boss-says-the-witcher-3-and-assassins-creed-reset-player-expectations-of-rpgs-so-only-taking-inspiration-from-lionheads-og-trilogy-would-leave-us-lacking/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/J8yHhJbZcpEnktYjCi79s4-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamesradar.com/games/rpg/fable-boss-says-the-witcher-3-and-assassins-creed-reset-player-expectations-of-rpgs-so-only-taking-inspiration-from-lionheads-og-trilogy-would-leave-us-lacking/"
-  ],
-  "basliklar": [
-   "Fable boss says The Witcher 3 and Assassin's Creed \"reset player expectations\" of RPGs"
-  ],
-  "ts": 1795719600.0,
-  "tarih": "26.11.2026 23:06"
- },
- {
-  "id": "7b65c98df8dfb1988cbf36ad632ca99f",
-  "baslik_tr": "Viktorya döneminde geçen gotik zindan nişancısı rol yapma oyunu Hark the Ghoul duyuruldu",
-  "bd6": true,
-  "ozet": "Viktorya döneminde geçen gotik temalı Hark the Ghoul, oyunculara serbest keşif imkanı sunan bir aksiyon macera rol yapma oyunu olarak duyuruldu. Steam, Switch 1, Switch 2, PS5 ve Xbox Series platformları için geliştirilen yapım, 21 Ocak 2027 tarihinde çıkış yapacak. Çeşitli bulmacalar ve yaratıklarla dolu olan oyunun demosuna Steam üzerinden ulaşılabiliyor.",
-  "link": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/hark-the-ghoul.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.85,
-  "linkler": [
-   "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches"
-  ],
-  "basliklar": [
-   "HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches"
-  ],
-  "ts": 1795719210.0,
-  "tarih": "26.11.2026 23:06"
- },
- {
-  "id": "9066a7c002f12ebae25e1c9cf9dc0bb2",
-  "baslik_tr": "Aeternum Game Studios, Silksong duyurusu yüzünden oyununu bir daha ertelemeyeceğini açıkladı",
-  "bd6": true,
-  "ozet": "Aeternum Game Studios, Team Cherry'nin yeni duyuruları ve Silksong genişlemesi öncesinde oyunları Aeterna Lucis'i bir kez daha ertelemeyeceklerini ve planlandığı gibi 3 Aralık'ta çıkaracaklarını duyurdu. Stüdyo, 2025 yılında aynı sebepten ötürü oyununu bir yıl ertelemişti.",
-  "link": "https://www.pcgamer.com/games/action/dev-team-who-delayed-their-game-a-year-to-avoid-silksong-says-they-wont-do-it-again-for-whatever-team-cherry-announces-tomorrow-this-time-were-staying-put/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/SK9qm2fZ6UsQLxkoi24YSG-1920-80.jpg",
-  "puan": 5.8,
-  "linkler": [
-   "https://www.pcgamer.com/games/action/dev-team-who-delayed-their-game-a-year-to-avoid-silksong-says-they-wont-do-it-again-for-whatever-team-cherry-announces-tomorrow-this-time-were-staying-put/"
-  ],
-  "basliklar": [
-   "Dev team who delayed their game a year to avoid Silksong says they won't do it again for whatever Team Cherry announces tomorrow: 'This time we're staying put'"
-  ],
-  "ts": 1795717882.0,
-  "tarih": "26.11.2026 23:07"
  }
 ]
