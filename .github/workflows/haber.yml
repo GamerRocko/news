@@ -24,7 +24,12 @@ jobs:
           python-version: "3.12"
 
       - name: Bağımlılıkları kur
-        run: pip install feedparser trafilatura requests
+        run: |
+          # Önce hazır (derlenmiş) paketleri tercih et; olmazsa sistem kütüphanelerini kurup yeniden dene.
+          pip install --prefer-binary feedparser trafilatura requests || {
+            sudo apt-get update && sudo apt-get install -y libxml2-dev libxslt1-dev
+            pip install feedparser trafilatura requests
+          }
 
       - name: Haber botunu çalıştır
         env:
