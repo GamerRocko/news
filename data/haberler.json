@@ -6,14 +6,21 @@
   "ozet": "Grand Theft Auto 6 oyununun çıkış yapması ve PC sürümünün henüz duyurulmaması, oyuncuları Red Dead Redemption 2 yapımına yönlendirdi. Steam platformunda Black Friday indirimlerinin de etkisiyle eş zamanlı oyuncu sayısı 105.000 sınırını aşarak tüm zamanların en yüksek seviyesine ulaştı. Rockstar stüdyosunun PC platformu için net bir tarih vermemesi, oyuncuların bu dönemi Arthur Morgan ile geçirmesine neden oluyor.",
   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg",
   "puan": 5.96,
   "linkler": [
-   "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+   "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+   "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
   ],
   "basliklar": [
-   "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever"
+   "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+   "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port"
   ],
   "ts": 1795981617.0,
   "tarih": "29.11.2026 23:05"
