@@ -1,19 +1,193 @@
 [
  {
+  "id": "d8fc4f7f9b5a0464e01a69e0f33be54d",
+  "baslik_tr": "Yeni GTA 6 güncellemesi hava durumu sorunlarını çözerken birinci şahıs hatasını da ortadan kaldırıyor",
+  "bd6": true,
+  "ozet": "Rockstar Games, GTA 6 için yayınladığı kapsamlı güncellemeyle hava durumu hatalarını ve oyun içi ilerleme sorunlarını giderdi. Ancak bu yama, oyuncuların oyun içi telefonu kullanarak birinci şahıs açısıyla oynamasını sağlayan popüler hatayı da ortadan kaldırdı. Güncellemeyle birlikte haritada rastgele ışınlanma, kalıcı terleme ve garip animasyonlar gibi çeşitli hatalar da düzeltildi.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-promises-to-actually-fix-the-weather-this-time-but-pour-one-out-for-the-cool-bug-that-let-you-play-in-a-first-person-view-after-using-the-in-game-phone/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes"
+   }
+  ],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-promises-to-actually-fix-the-weather-this-time-but-pour-one-out-for-the-cool-bug-that-let-you-play-in-a-first-person-view-after-using-the-in-game-phone/",
+   "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865",
+   "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes"
+  ],
+  "basliklar": [
+   "New GTA 6 update promises to fix the weather this time, but seemingly takes out first-person bug too",
+   "GTA 6′s Second Patch Is A Colossal Collection Of Vital Fixes",
+   "GTA 6 receives its biggest update yet, and here's what it fixes"
+  ],
+  "ts": 1796038881.0,
+  "tarih": "30.11.2026 15:06"
+ },
+ {
+  "id": "ec118669bcdf90e16a7d9b1e5352e6fb",
+  "baslik_tr": "Gizemli gizli bir Assassin's Creed yeniden yapımının iptal edildiği bildirildi",
+  "bd6": true,
+  "ozet": "Insider Gaming yöneticisi Tom Henderson, Assassin's Creed serisinden ikinci bir yeniden yapım projesinin iptal edildiğini açıkladı. Black Flag Resynced oyununun gördüğü büyük başarıya ve üç buçuk milyondan fazla satış rakamına rağmen Ubisoft, eski oyunları yeniden yapmak yerine yeni projelere odaklanma kararı aldı. Henderson, serinin bir sonraki oyunu Hexe'nin 2028 yılında çıkmasını bekliyor.",
+  "link": "https://www.gamesradar.com/games/assassin-s-creed/a-mystery-assassins-creed-remake-was-reportedly-canned-some-time-ago-despite-the-success-of-black-flag-resynced/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/eMEJgiQvpyqkHzCTZPUrJS-1920-80.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.gamesradar.com/games/assassin-s-creed/a-mystery-assassins-creed-remake-was-reportedly-canned-some-time-ago-despite-the-success-of-black-flag-resynced/"
+  ],
+  "basliklar": [
+   "Mystery Assassin's Creed remake was reportedly \"canned,\" despite the success of Black Flag Resynced"
+  ],
+  "ts": 1796038619.0,
+  "tarih": "30.11.2026 15:06"
+ },
+ {
+  "id": "9f158c48dddd1bc50b895520c9af3a60",
+  "baslik_tr": "Siber pazartesi indirimlerinde RX 9060 Xt ekran kartı fiyatı düştü",
+  "bd6": true,
+  "ozet": "Siber pazartesi indirimleri kapsamında RX 9060 Xt 16 GB ekran kartı büyük bir fiyat düşüşü yaşadı. Newegg üzerinden kullanıcı hesabı ile ek indirim alan kart, normal fiyatının çok altında satışa sunuluyor. Model, ışın izleme hariç performansıyla rakipleriyle rekabet ediyor.",
+  "link": "https://www.pcgamer.com/hardware/graphics-cards/holy-crap-a-16-gb-graphics-card-with-a-usd300-discount-in-the-cyber-monday-gpu-deals-its-true-oh-its-true/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/N5VjzZjKTUfk5mtUTckj5i-1920-80.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/graphics-cards/holy-crap-a-16-gb-graphics-card-with-a-usd300-discount-in-the-cyber-monday-gpu-deals-its-true-oh-its-true/"
+  ],
+  "basliklar": [
+   "Holy crap, a 16 GB graphics card with a $300+ discount in the Cyber Monday GPU deals?! It's true, oh, it's true"
+  ],
+  "ts": 1796038547.0,
+  "tarih": "30.11.2026 15:06"
+ },
+ {
+  "id": "aa4a0535e8e6ae1bae0fdeb0fe248c13",
+  "baslik_tr": "Nintendo Switch 2 Legend of Zelda stokları siber hafta boyunca takip ediliyor",
+  "bd6": true,
+  "ozet": "Nintendo Switch 2 Legend of Zelda özel sürüm konsollarının stok durumları siber hafta boyunca perakendeciler tarafından sınırlı şekilde sunuluyor. Walmart ve Amazon gibi platformlar dönem dönem küçük stoklar sağlarken, Nintendo resmi olarak yeni sevkiyatların ocak 2027'ye ertelendiğini duyurdu. ABD ve İngiltere genelindeki mağazalar stokları takip etmeye devam ediyor.",
+  "link": "https://www.gamesradar.com/live/news/legend-of-zelda-switch-2-restocks-live-cyber-week-2026/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/VokVgjCyMrTqXppvgF4Ta6-1920-80.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.gamesradar.com/live/news/legend-of-zelda-switch-2-restocks-live-cyber-week-2026/"
+  ],
+  "basliklar": [
+   "Legend of Zelda Nintendo Switch 2 restocks live: tracking all the latest drops this Cyber week"
+  ],
+  "ts": 1796038258.0,
+  "tarih": "30.11.2026 15:06"
+ },
+ {
+  "id": "55de156d3fa4e5160afc90704159387c",
+  "baslik_tr": "Persona 6 geliştirme sürecinin sorunsuz ilerlediği doğrulandı",
+  "bd6": true,
+  "ozet": "Atlus yapımcısı Kazuhisa Wada, Persona 6 oyununun geliştirme sürecinin planlandığı gibi sorunsuz bir şekilde devam ettiğini açıkladı. Wada, yeni oyunun stüdyonun çalışmalarının zirvesi olduğunu belirtirken, serinin altıncı oyunla sona ermeyeceğini de vurguladı.",
+  "link": "https://www.gamesradar.com/games/persona/persona-6-is-progressing-smoothly-producer-confirms-with-no-delays-in-sight-for-the-new-jrpg-its-not-taking-time-outside-of-what-we-planned/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/5wA8BWYtKh3PZ4bpM5KtXc-1920-80.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.gamesradar.com/games/persona/persona-6-is-progressing-smoothly-producer-confirms-with-no-delays-in-sight-for-the-new-jrpg-its-not-taking-time-outside-of-what-we-planned/"
+  ],
+  "basliklar": [
+   "Persona 6 is \"progressing smoothly,\" producer confirms, with no delays in sight for the new JRPG"
+  ],
+  "ts": 1796037753.0,
+  "tarih": "30.11.2026 15:07"
+ },
+ {
+  "id": "f7af3547f20bd0779c041c8d021b2d7e",
+  "baslik_tr": "Bin altı yüz dolarlık siber pazartesi oyuncu bilgisayarı fırsatı öne çıkıyor",
+  "bd6": true,
+  "ozet": "Walmart üzerindeki bin altı yüz dolarlık CyberPower PC sistem, RX 9070 Gre ekran kartı ve AMD Ryzen 7 9800X3D işlemcisiyle siber pazartesi dönemi için dikkat çeken bir fiyat performans seçeneği sunuyor. Otuz iki gigabayt DDR5 bellek ve iki terabayt SSD depolama alanına sahip bu sistem, yanında oyuncu klavyesi ve faresi hediyesiyle birlikte geliyor.",
+  "link": "https://www.pcgamer.com/hardware/gaming-pcs/this-usd1-600-cyber-monday-pc-deal-is-the-best-ive-seen-all-week-rx-9070-gre-9800x3d-32-gb-ddr5-2-tb-ssd/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/oXTb9CRJZW2HLfFb4gC5vA-1920-80.jpg",
+  "puan": 5.9,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/gaming-pcs/this-usd1-600-cyber-monday-pc-deal-is-the-best-ive-seen-all-week-rx-9070-gre-9800x3d-32-gb-ddr5-2-tb-ssd/"
+  ],
+  "basliklar": [
+   "This $1,600 Cyber Monday PC deal is the best I've seen all week: RX 9070 GRE, 9800X3D, 32 GB DDR5, 2 TB SSD"
+  ],
+  "ts": 1796037394.0,
+  "tarih": "30.11.2026 15:07"
+ },
+ {
+  "id": "fd1d93888a8aaa440259d9e9ee3d9b29",
+  "baslik_tr": "Grand Theft Auto 6 albümü Billboard Top 200 listesinde zirveye yerleşen ilk oyun müzikleri albümü oldu",
+  "bd6": true,
+  "ozet": "Grand Theft Auto 6 oyununun resmi müzik albümü, ilk haftasında elde ettiği satış ve dinlenme rakamlarıyla Billboard 200 listesinde bir numaraya ulaşan tarihteki ilk oyun müzikleri albümü olmayı başardı. Albüm, dijital ve fiziksel satışların yanı sıra milyonlarca dinlenme ile hem satış hem de akış listelerinde zirveye yerleşti.",
+  "link": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/11/GTA-6-Album-Art-1280x717.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730"
+  ],
+  "basliklar": [
+   "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No 1 On The Billboard Top 200"
+  ],
+  "ts": 1796036424.0,
+  "tarih": "30.11.2026 15:07"
+ },
+ {
+  "id": "f298afc57cf6533cfdb67a99646b663e",
+  "baslik_tr": "Starfield oyuncularının yüzde kırkı mod kullanıyor",
+  "bd6": true,
+  "ozet": "Starfield oyuncularının yüzde kırkının aktif olarak mod kullandığı açıklandı. Todd Howard, mod geliştiricilerinin profesyonelleştiğini ve Creations programı sayesinde tam zamanlı iş sahibi olduklarını belirtti.",
+  "link": "https://www.pcgamesn.com/starfield/40-percent-using-mods",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/starfield-modding-todd-howard-interview-bethesda-elder-scrolls-6-sentinel.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.pcgamesn.com/starfield/40-percent-using-mods"
+  ],
+  "basliklar": [
+   "40% of Starfield players are using mods, and that could be the secret to competing with Roblox"
+  ],
+  "ts": 1796036234.0,
+  "tarih": "30.11.2026 15:08"
+ },
+ {
   "id": "99b6cc87e1462fe5c6e948900cd17ee5",
   "baslik_tr": "Siber pazartesi kapsamında öne çıkan oyuncu bilgisayarı indirimleri ve fırsatları",
   "bd6": true,
   "ozet": "Siber pazartesi indirimleri kapsamında oyuncular için hazırlanan masaüstü bilgisayar fırsatları ve donanım indirimleri canlı olarak takip ediliyor. Amazon, Newegg, Best Buy ve Walmart gibi perakendecilerde Nvidia RTX ve AMD Radeon ekran kartlı hazır sistemler indirimli fiyatlarla alıcılarını bekliyor.",
   "link": "https://www.pcgamer.com/hardware/live/news/cyber-monday-gaming-pc-deals-live-2026/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/live/news/5-best-cyber-monday-nintendo-switch-2-deals-live-2026/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/z3wHPPjaP9sN8XqMMGHKw4-1920-80.jpg",
   "puan": 5.95,
   "linkler": [
-   "https://www.pcgamer.com/hardware/live/news/cyber-monday-gaming-pc-deals-live-2026/"
+   "https://www.pcgamer.com/hardware/live/news/cyber-monday-gaming-pc-deals-live-2026/",
+   "https://www.pcgamer.com/hardware/live/news/cyber-monday-gaming-laptops-live-2026/",
+   "https://www.gamesradar.com/live/news/5-best-cyber-monday-nintendo-switch-2-deals-live-2026/"
   ],
   "basliklar": [
-   "I'm here all day, tracking down the best Cyber Monday gaming PC deals live!"
+   "I'm here all day, tracking down the best Cyber Monday gaming PC deals live!",
+   "I'm chasing down all the best Cyber Monday gaming laptop deals live!",
+   "I've found the best Cyber Monday Nintendo Switch 2 deals currently live"
   ],
   "ts": 1796031747.0,
   "tarih": "30.11.2026 13:06"
@@ -90,6 +264,10 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
+   },
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2-and-old-grand-theft-auto-games-surge-on-steam-as-pc-players-look-to-scratch-gta-6-itch-while-rockstar-hopefully-works-on-a-port/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg",
@@ -97,12 +275,14 @@
   "linkler": [
    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
    "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
-   "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
+   "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+   "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2-and-old-grand-theft-auto-games-surge-on-steam-as-pc-players-look-to-scratch-gta-6-itch-while-rockstar-hopefully-works-on-a-port/"
   ],
   "basliklar": [
    "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
    "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
-   "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever"
+   "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "Red Dead 2 and old Grand Theft Auto games surge on Steam as PC players look to scratch GTA 6 itch"
   ],
   "ts": 1795981617.0,
   "tarih": "29.11.2026 23:05"
@@ -348,10 +528,12 @@
   "gorsel": "https://cdn.mos.cms.futurecdn.net/Wc2NVtaH7EAdwLrE9Kxzac-1920-80.jpg",
   "puan": 5.86,
   "linkler": [
-   "https://www.pcgamer.com/hardware/the-most-popular-cyber-monday-deals-with-pc-gamer-readers-gaming-laptops-pcs-controllers-monitors-and-more/"
+   "https://www.pcgamer.com/hardware/the-most-popular-cyber-monday-deals-with-pc-gamer-readers-gaming-laptops-pcs-controllers-monitors-and-more/",
+   "https://www.pcgamer.com/hardware/live/news/most-popular-cyber-monday-deals-2026-live/"
   ],
   "basliklar": [
-   "The most popular Cyber Monday deals with PC Gamer readers – gaming laptops, PCs, controllers, monitors and more"
+   "The most popular Cyber Monday deals with PC Gamer readers – gaming laptops, PCs, controllers, monitors and more",
+   "Top Cyber Monday deals live: Here are most popular deals on PC hardware still alive and kickin'"
   ],
   "ts": 1795964447.0,
   "tarih": "29.11.2026 19:06"
@@ -658,6 +840,10 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+   },
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing"
    }
   ],
   "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/runescape-osrs-data-breach-jagex-statement-old-school-mmorpg.jpg",
@@ -665,12 +851,14 @@
   "linkler": [
    "https://www.pcgamesn.com/old-school-runescape/osrs-data-breach-november-2026",
    "https://www.polygon.com/runescape-hack-exposes/",
-   "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+   "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+   "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing"
   ],
   "basliklar": [
    "Jagex confirms Runescape data breach, so change your login details for the MMORPG",
    "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
-   "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP"
+   "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+   "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing"
   ],
   "ts": 1795950205.0,
   "tarih": "29.11.2026 15:06"
@@ -3901,161 +4089,5 @@
   ],
   "ts": 1795690806.0,
   "tarih": "27.11.2026 11:08"
- },
- {
-  "id": "cf72de53baf77edea90926a73da5b0a4",
-  "baslik_tr": "Citizen Sleeper yapımcısı oyunların insan yapımı olarak pazarlanacağı bir döneme girdiğimizi söylüyor",
-  "bd6": true,
-  "ozet": "Citizen Sleeper ve yeni oyunu Signet City ile tanınan geliştirici Gareth Damian Martin, yapay zeka içeriklerinin artmasıyla birlikte oyunların \"insan yapımı\" etiketiyle öne çıkarılmaya başlandığını belirtti. Damian Martin, yapay zekanın sektöre yönelik gerçek bir tehdit oluşturduğunu, özellikle büyük şirketlerin çalışanlarına ve yaratıcılığa yeterli saygı göstermediğini vurguladı. Geliştirici, bu duruma karşı uyanık olunması ve insan emeğinin değerinin savunulması gerektiğinin altını çizdi.",
-  "link": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 4.03,
-  "linkler": [
-   "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city"
-  ],
-  "basliklar": [
-   "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says"
-  ],
-  "ts": 1795702700.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "80ad64e86280cb87a03cd09f06c98e4a",
-  "baslik_tr": "GTA 6 oyuncuları ATM'leri çok daha hızlı soymanın pratik bir yolunu buldu",
-  "bd6": true,
-  "ozet": "GTA 6 oyuncuları, yeşil renkli ATM'leri sokaktan hızlıca çalmak ve polislere yakalanmamak için pratik bir yöntem keşfetti. Vinçli bir kamyon ve C4 patlayıcıyı birlikte kullanan oyuncular, ATM'yi duvardan söker sökmez patlatarak nakit paraya polisin haberi olmadan kolayca ulaşıyor.",
-  "link": "https://www.ign.com/articles/robbing-gta-6-atms-quickly",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-12-1795702599377.jpg",
-  "puan": 4.02,
-  "linkler": [
-   "https://www.ign.com/articles/robbing-gta-6-atms-quickly"
-  ],
-  "basliklar": [
-   "GTA 6 Players Have Found a Cheeky Method to Quickly Steal ATMs"
-  ],
-  "ts": 1795702607.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "31490d49b123fa0e2c8b69b4bc7117e5",
-  "baslik_tr": "Biwin Black Opal NV7400 sssd modeli siyah cuma indiriminde ocak ayından bu yana en düşük fiyatına geriledi",
-  "bd6": true,
-  "ozet": "Biwin Black Opal NV7400 model 2 TB NVMe SSD, siyah cuma indirimleri kapsamında Amazon'da ocak ayından bu yana en düşük fiyatı olan iki yüz kırk altı dolara düştü. Daha önce yapılan incelemede yüzde seksen dokuz puan alan bu PCIe 4.0 sürücü, yüksek okuma ve yazma hızları sunuyor.",
-  "link": "https://www.pcgamer.com/hardware/ssds/this-legitimately-good-2-tb-nvme-ssd-is-down-to-its-lowest-price-since-january-usd0-12-gb-is-tough-to-beat-over-black-friday/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/ZwJknmdTz5SMqSGQhGpK8S-1920-80.png",
-  "puan": 4.01,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/ssds/this-legitimately-good-2-tb-nvme-ssd-is-down-to-its-lowest-price-since-january-usd0-12-gb-is-tough-to-beat-over-black-friday/",
-   "https://www.pcgamer.com/hardware/this-pcie-5-0-ssd-is-faster-and-cheaper-than-pcie-4-0-for-black-friday-usd156-for-1-tb-nvme-with-speeds-up-to-14-500-mb-s/"
-  ],
-  "basliklar": [
-   "This 2 TB NVMe SSD is down to its lowest price since January - $0.12/GB is tough to beat over Black Friday",
-   "This PCIe 5.0 SSD is faster and cheaper than PCIe 4.0 for Black Friday: $156 for 1 TB NVMe with speeds up to 14,500 MB/s",
-   "This is the cheapest PCIe 5.0 SSD I've seen lately: $156 for 1 TB NVMe with speeds up to 14,500 MB/s"
-  ],
-  "ts": 1795702229.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "ac489c2f05764f4914c9de61bf16c534",
-  "baslik_tr": "Eski PlayStation yöneticisi Ken Kutaragi Nintendo'yu çok sevdiğini belirtti",
-  "bd6": true,
-  "ozet": "Eski Sony Computer Entertainment CEO'su Ken Kutaragi, PlayStation'ın doğuşuna yol açan anlaşmazlıklara rağmen Nintendo'yu çok sevdiğini söyledi. Kutaragi, basında yer alan intikam iddialarını kesin bir dille yalanlayarak şirketler arasında bir dostluk olduğunu ve Nintendo oyunlarına hayranlık duyduğunu ifade etti.",
-  "link": "https://www.gamesradar.com/games/playstation-creator-says-i-love-nintendo-despite-rumors-the-ps1-was-made-to-take-revenge-we-are-all-friends/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/9Hj98qpBLcxH2asRqpUUkV-1920-80.jpg",
-  "puan": 4.01,
-  "linkler": [
-   "https://www.gamesradar.com/games/playstation-creator-says-i-love-nintendo-despite-rumors-the-ps1-was-made-to-take-revenge-we-are-all-friends/"
-  ],
-  "basliklar": [
-   "PlayStation creator says \"I love Nintendo,\" despite rumors the PS1 was made to take \"revenge\""
-  ],
-  "ts": 1795702162.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "22e0aafc0bb8d5fe7538cab3b5213f03",
-  "baslik_tr": "GTA 6 oynayanların yüzde otuzu sevdiklerine çiçek almak isterken yüzde dokuzu yanlışlıkla kedilere vurmuş",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 oyuncularıyla yapılan yeni bir anket, katılımcıların oyuna sekiz virgül dört puan verdiğini gösterdi. Oyuncuların yüzde kırk ikisi hikayeyi ve ana karakterlerin ilişkisini beğenirken, yüzde yirmi sekizi yavaş tempodan rahatsız oldu. Ayrıca araştırmada oyuncuların yüzde otuzunun sevdiklerine çiçek almak istediği, yüzde dokuzunun ise kedilere yanlışlıkla vurduğu ortaya çıktı.",
-  "link": "https://www.eurogamer.net/gta-6-30-percent-buy-flowers-punch-cats",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/cat-gta-6.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 4.01,
-  "linkler": [
-   "https://www.eurogamer.net/gta-6-30-percent-buy-flowers-punch-cats"
-  ],
-  "basliklar": [
-   "After playing the game, 30% of polled GTA 6 players want to buy flowers for a loved one, 9% accidentally punched cats"
-  ],
-  "ts": 1795702150.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "4c7b7996266e4237814de7be0b1cce04",
-  "baslik_tr": "Ugreen MagFlow Pro Qi2 taşınabilir şarj cihazı siyah cuma indiriminde ucuzladı",
-  "bd6": true,
-  "ozet": "Sıvı soğutmalı ve on bin miliamper kapasiteli Ugreen MagFlow Pro Qi2 taşınabilir şarj cihazı, siyah cuma indirimleri kapsamında Amazon US üzerinde doksan dolara düştü. Kırk beş wat kablolu ve yirmi beş wat kablosuz şarj desteği sunan bu kompakt cihaz, incelemesi sırasında Steam Frame başlığının pil ömrünü uzatmak için tercih edildi.",
-  "link": "https://www.pcgamer.com/hardware/this-compact-power-bank-saved-my-steam-frames-battery-life-and-its-already-over-usd50-off-for-black-friday/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/Mk893xmKteuiAyf4gw4MG3-1920-80.jpg",
-  "puan": 4.01,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/this-compact-power-bank-saved-my-steam-frames-battery-life-and-its-already-over-usd50-off-for-black-friday/"
-  ],
-  "basliklar": [
-   "This compact power bank saved my Steam Frame's battery life and it's already over $50 off for Black Friday"
-  ],
-  "ts": 1795702117.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "92e64d07c8e10af4bba4d4790c652690",
-  "baslik_tr": "GTA 6 PC projesi Leonida iptal edilmedi",
-  "bd6": true,
-  "ozet": "Rockstar'ın Discord sunucusunu kapattığı iddiasıyla projeden ayrıldığını duyuran on beş yaşındaki geliştirici, GTA 6 için hazırlanan gayriresmi PC portu Leonida'nın iptal edilmediğini açıkladı. Geliştirici, proje üzerinde çalışmaya devam ettiğini ve yakında yeni detaylar paylaşacağını belirtti.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/popular-gta-6-pc-project-is-not-dead-15-year-old-lead-clarifies-days-after-quitting-over-rockstars-apparent-discord-takedown-and-angry-middle-aged-men/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/38dFMrtxrziEumiDGTPJ97-1920-80.png",
-  "puan": 4.0,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/popular-gta-6-pc-project-is-not-dead-15-year-old-lead-clarifies-days-after-quitting-over-rockstars-apparent-discord-takedown-and-angry-middle-aged-men/"
-  ],
-  "basliklar": [
-   "GTA 6 PC project \"not dead,\" lead clarifies after quitting over Rockstar's apparent Discord takedown"
-  ],
-  "ts": 1795702096.0,
-  "tarih": "27.11.2026 09:06"
- },
- {
-  "id": "7994ed1c0fef4952889a8c7bfc9fe37d",
-  "baslik_tr": "GameSir G7 Pro 8K oyuncu kontrolcüsü siyah cuma indiriminde aynı fiyata satılıyor",
-  "bd6": true,
-  "ozet": "GameSir G7 Pro 8K oyuncu kontrolcüsü, siyah cuma indirimleri kapsamında Amazon üzerinde altmış dört dolara satışa sunuldu. Standart modelle aynı fiyata satılan bu gelişmiş sürüm, sekiz bin hz tarama hızı ve yükseltilmiş gen iki TMR çubukları gibi özellikler barındırıyor.",
-  "link": "https://www.pcgamer.com/hardware/controllers/not-only-is-the-fantastic-gamesir-g7-pro-controller-on-sale-this-black-friday-but-its-souped-up-8k-older-sibling-is-the-same-price/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/p23GQtXSsWg3veuAeRFgwG-1920-80.jpg",
-  "puan": 3.99,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/controllers/not-only-is-the-fantastic-gamesir-g7-pro-controller-on-sale-this-black-friday-but-its-souped-up-8k-older-sibling-is-the-same-price/"
-  ],
-  "basliklar": [
-   "Not only is the fantastic Gamesir G7 Pro controller on sale this Black Friday, but its souped-up 8K sibling is the same price",
-   "Not only is the fantastic Gamesir G7 Pro controller at its lowest price this Cyber Monday, but its souped-up 8K sibling is the same price"
-  ],
-  "ts": 1795701810.0,
-  "tarih": "27.11.2026 09:07"
  }
 ]
