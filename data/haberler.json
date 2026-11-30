@@ -1,5 +1,24 @@
 [
  {
+  "id": "99b6cc87e1462fe5c6e948900cd17ee5",
+  "baslik_tr": "Siber pazartesi kapsamında öne çıkan oyuncu bilgisayarı indirimleri ve fırsatları",
+  "bd6": true,
+  "ozet": "Siber pazartesi indirimleri kapsamında oyuncular için hazırlanan masaüstü bilgisayar fırsatları ve donanım indirimleri canlı olarak takip ediliyor. Amazon, Newegg, Best Buy ve Walmart gibi perakendecilerde Nvidia RTX ve AMD Radeon ekran kartlı hazır sistemler indirimli fiyatlarla alıcılarını bekliyor.",
+  "link": "https://www.pcgamer.com/hardware/live/news/cyber-monday-gaming-pc-deals-live-2026/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/z3wHPPjaP9sN8XqMMGHKw4-1920-80.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/live/news/cyber-monday-gaming-pc-deals-live-2026/"
+  ],
+  "basliklar": [
+   "I'm here all day, tracking down the best Cyber Monday gaming PC deals live!"
+  ],
+  "ts": 1796031747.0,
+  "tarih": "30.11.2026 13:06"
+ },
+ {
   "id": "7d46bfd39ee6a467ef7b3b2464cbb9db",
   "baslik_tr": "Mortal Kombat yaratıcıları Ed Boon ve John Tobias, Raiden isimli çocuk için düzenlenen bağış kampanyasına destek veriyor",
   "bd6": true,
@@ -67,17 +86,23 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/ugZRyozN4UKWz3k5EyPTAC-1920-80.jpg",
   "puan": 5.96,
   "linkler": [
    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port"
+   "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+   "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
   ],
   "basliklar": [
    "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-   "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port"
+   "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+   "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever"
   ],
   "ts": 1795981617.0,
   "tarih": "29.11.2026 23:05"
@@ -456,17 +481,23 @@
    {
     "ad": "PC Gamer",
     "link": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/5jpb4yrYCZigk5ELXG6ysg-1920-80.jpg",
   "puan": 5.87,
   "linkler": [
    "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
-   "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+   "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+   "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout"
   ],
   "basliklar": [
    "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
-   "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'"
+   "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
+   "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout"
   ],
   "ts": 1795957375.0,
   "tarih": "29.11.2026 17:06"
@@ -561,7 +592,8 @@
    "https://www.gamesradar.com/live/news/the-best-cyber-monday-ps5-deals-live-2026/"
   ],
   "basliklar": [
-   "Cyber Monday PS5 deals LIVE: I've found 5 deals every PlayStation owner should know about"
+   "Cyber Monday PS5 deals LIVE: I've found 5 deals every PlayStation owner should know about",
+   "Cyber Monday PS5 deals LIVE: I've found the best deals every PlayStation owner should know about"
   ],
   "ts": 1795952742.0,
   "tarih": "29.11.2026 15:05"
@@ -2064,10 +2096,12 @@
   "gorsel": "https://cdn.mos.cms.futurecdn.net/H3S2kzWArd42oynrZPtFP5-1920-80.jpg",
   "puan": 4.28,
   "linkler": [
-   "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-black-friday-gift-ideas-under-usd50/"
+   "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-black-friday-gift-ideas-under-usd50/",
+   "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/"
   ],
   "basliklar": [
-   "Make the PC gamer in your life very happy with the best Black Friday gift ideas under $50"
+   "Make the PC gamer in your life very happy with the best Black Friday gift ideas under $50",
+   "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50"
   ],
   "ts": 1795789278.0,
   "tarih": "28.11.2026 07:06"
@@ -4023,24 +4057,5 @@
   ],
   "ts": 1795701810.0,
   "tarih": "27.11.2026 09:07"
- },
- {
-  "id": "4ecc4b7e97eb6559cb10e20bb92690c2",
-  "baslik_tr": "Rare kurucusu iptal edilen Conker 64 oyunundan görüntüler paylaştı",
-  "bd6": true,
-  "ozet": "Rare şirketinin kurucu ortaklarından Tim Stamper, iptal edilen Conker 64 oyununa ait arşiv belgelerini ve oynanış görüntülerinin yer aldığı bir video yayınladı. Doksanların sonlarında geliştirilen yapımın konsept çizimlerini ve harita tasarımlarını gösteren Stamper, 1998 tarihli erken sürüm kartuşunu da sergiledi.",
-  "link": "https://www.videogameschronicle.com/news/rare-co-founder-reveals-footage-of-cancelled-conker-64/",
-  "kaynak": "VGC",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.videogameschronicle.com/files/2026/11/Conker-64.jpg",
-  "puan": 5.26,
-  "linkler": [
-   "https://www.videogameschronicle.com/news/rare-co-founder-reveals-footage-of-cancelled-conker-64/"
-  ],
-  "basliklar": [
-   "Rare co-founder reveals footage of cancelled Conker 64"
-  ],
-  "ts": 1795730996.0,
-  "tarih": "27.11.2026 07:06"
  }
 ]
