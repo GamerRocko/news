@@ -1,5 +1,24 @@
 [
  {
+  "id": "7d46bfd39ee6a467ef7b3b2464cbb9db",
+  "baslik_tr": "Mortal Kombat yaratıcıları Ed Boon ve John Tobias, Raiden isimli çocuk için düzenlenen bağış kampanyasına destek veriyor",
+  "bd6": true,
+  "ozet": "Mortal Kombat serisinin yaratıcıları Ed Boon ve John Tobias, nadir bir beyin rahatsızlığıyla mücadele eden altı yaşındaki Raiden için başlatılan bağış kampanyasına destek veriyor. Raiden Science Foundation tarafından düzenlenen Fight4Raiden yardım açık artırması kapsamında, orijinal geliştirici ekip tarafından imzalanmış 1990'lı yıllara ait Atari salonu tabelaları ve özel bir Atari kabini bağışçılara sunuluyor. Vakıf, gen tedavisi araştırmaları için yıl sonuna kadar en az beş yüz bin dolar toplamayı hedefliyor.",
+  "link": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/"
+  ],
+  "basliklar": [
+   "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden"
+  ],
+  "ts": 1796022669.0,
+  "tarih": "30.11.2026 11:05"
+ },
+ {
   "id": "428d62526d1856ca05355395ee351086",
   "baslik_tr": "Crunchyroll, Sekiro: Shadows Die Twice anime uyarlamasının formatını değiştirdiğini duyurdu",
   "bd6": true,
@@ -4022,25 +4041,6 @@
    "Rare co-founder reveals footage of cancelled Conker 64"
   ],
   "ts": 1795730996.0,
-  "tarih": "27.11.2026 07:06"
- },
- {
-  "id": "31053fd9004b7001a2004f718fdf29c8",
-  "baslik_tr": "Forza Horizon 6 geliştiricisi moderasyon sürecinde iyileştirme alanı olduğunu kabul etti",
-  "bd6": true,
-  "ozet": "Forza Horizon 6 geliştiricisi Playground Games, özel araç tasarımlarının kaldırılması ve yasaklama kararlarıyla ilgili yaşanan tartışmaların ardından açıklama yaptı. Stüdyo, kuralların net olmadığını ve moderasyon sürecinde iyileştirme yapılması gerektiğini kabul etti. Anime ve oyun karakterlerinin yer aldığı Itasha tasarımlarının oyunda memnuniyetle karşılandığını belirten geliştirici, yapay zekanın yasaklama kararlarında rol oynamadığını ve kararların insan moderatörler tarafından alındığını vurguladı. Stüdyo gelecekte daha net kurallar, güncellenmiş davranış kuralları ve daha iyi bir itiraz süreci vadetti.",
-  "link": "https://www.pcgamesn.com/forza-horizon-6/custom-designs-ugc-bans",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/forza-horizon-6-ugc-regulations-itasha-and-custom-car-design-rules-playground-games.jpg",
-  "puan": 4.33,
-  "linkler": [
-   "https://www.pcgamesn.com/forza-horizon-6/custom-designs-ugc-bans"
-  ],
-  "basliklar": [
-   "Forza Horizon 6 dev admits \"there's room for improvement\" amid frustration over custom car design bans"
-  ],
-  "ts": 1795704258.0,
   "tarih": "27.11.2026 07:06"
  }
 ]
