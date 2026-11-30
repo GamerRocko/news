@@ -1,5 +1,24 @@
 [
  {
+  "id": "c8b83ae0d746da05cfdf0cd85f0909bd",
+  "baslik_tr": "Carly Rae Jepsen, GTA 6 sayesinde oyun oynamaya başlayacağını söylüyor",
+  "bd6": true,
+  "ozet": "Carly Rae Jepsen, Run Away With Me adlı şarkısının GTA 6 ile yeniden popülerleşmesinin ardından ileri yaşta bir oyuncu olmaya hazırlandığını belirtti. Sanatçı, oyunun çıkışıyla birlikte şarkısının dinlenme oranlarında büyük bir artış yaşadığını ve bu durumdan oldukça etkilendiğini ifade etti.",
+  "link": "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/11/29/carly-rae-jepsen-1795994564000.png",
+  "puan": 5.67,
+  "linkler": [
+   "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival"
+  ],
+  "basliklar": [
+   "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival"
+  ],
+  "ts": 1795994902.0,
+  "tarih": "30.11.2026 05:06"
+ },
+ {
   "id": "bd474325d05f88fce19400f0ca6d92f2",
   "baslik_tr": "GTA 6 fomosu Red Dead Redemption 2 oyununun Steam eş zamanlı oyuncu rekorunu kırmasını sağladı",
   "bd6": true,
@@ -395,14 +414,21 @@
   "ozet": "Bethesda başkanı Jill Braff, şirket çatısı altında çalışan geliştiricilerin istemedikleri hiçbir oyunu yapmaya zorlanmadığını ifade etti. ZeniMax Media'nın isminin Bethesda Softworks olarak değiştirildiğini belirten Braff, amaçlarının hacimden ziyade kalite ve istikrarlı bir yayın temposu yakalamak olduğunu vurguladı. Öte yandan stüdyo, Fallout ve Wolfenstein 3 projeleri üzerinde çalışmaya devam ediyor.",
   "link": "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/5jpb4yrYCZigk5ELXG6ysg-1920-80.jpg",
   "puan": 5.87,
   "linkler": [
-   "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/"
+   "https://www.gamesradar.com/games/fallout/as-obsidian-works-on-a-fallout-new-vegas-follow-up-bethesda-president-says-nobodys-forcing-anybody-to-make-games-they-dont-want-to/",
+   "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
   ],
   "basliklar": [
-   "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\""
+   "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
+   "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'"
   ],
   "ts": 1795957375.0,
   "tarih": "29.11.2026 17:06"
@@ -460,6 +486,10 @@
    {
     "ad": "PCGamesN",
     "link": "https://www.pcgamesn.com/the-elder-scrolls-vi/sentinel-development-update-todd-howard"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
@@ -467,12 +497,14 @@
   "linkler": [
    "https://www.gamesradar.com/games/the-elder-scrolls/the-elder-scrolls-6-sentinel-is-progressing-at-a-really-good-clip-todd-howard-says-weve-known-for-a-very-very-very-long-time-that-its-hammerfell/",
    "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
-   "https://www.pcgamesn.com/the-elder-scrolls-vi/sentinel-development-update-todd-howard"
+   "https://www.pcgamesn.com/the-elder-scrolls-vi/sentinel-development-update-todd-howard",
+   "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
   ],
   "basliklar": [
    "The Elder Scrolls 6: Sentinel is progressing \"at a really good clip,\" Todd Howard says",
    "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
-   "The Elder Scrolls 6 Sentinel is moving \"at a really good clip,\" and Todd Howard is \"very happy\" with its progress"
+   "The Elder Scrolls 6 Sentinel is moving \"at a really good clip,\" and Todd Howard is \"very happy\" with its progress",
+   "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'"
   ],
   "ts": 1795954184.0,
   "tarih": "29.11.2026 15:26"
@@ -522,14 +554,21 @@
   "ozet": "Rockstar teknik direktörü Ben Lyons, GTA 6 oyununda daha fazla detay, gerçekçilik ve inandırıcılık sunmak amacıyla tüm araç türlerinin simülasyonunu tamamen yeniden yazdıklarını belirtti. Yapılan açıklamaya göre bu yenilik sadece tekerlekli taşıtları değil, hava koşullarından ve türbülanstan etkilenebilen hava araçlarını da kapsıyor.",
   "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/GrtqtSun9vQVcmcsb63nDh-1920-80.jpg",
   "puan": 5.87,
   "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/"
+   "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
+   "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/"
   ],
   "basliklar": [
-   "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6"
+   "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6",
+   "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before"
   ],
   "ts": 1795950205.0,
   "tarih": "29.11.2026 15:06"
@@ -596,17 +635,23 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg",
   "puan": 5.94,
   "linkler": [
    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-   "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag"
+   "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+   "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/"
   ],
   "basliklar": [
    "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
-   "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game"
+   "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+   "Canceled EA Star Wars Game Revealed in Huge New Leak"
   ],
   "ts": 1795923518.0,
   "tarih": "29.11.2026 07:06"
@@ -3996,26 +4041,6 @@
    "Rockstar North Chief Was Praying GTA 6's Big Story Reveal Stayed Under Wraps Ahead of Launch"
   ],
   "ts": 1795704051.0,
-  "tarih": "27.11.2026 07:06"
- },
- {
-  "id": "c79e98492541a464a3ef7f56e58ce159",
-  "baslik_tr": "Siyah cuma indirimlerinde RX 9070 ve RTX 5070 sistemler raflarda yerini aldı",
-  "bd6": true,
-  "ozet": "Siyah Cuma indirimleri kapsamında Newegg ve Walmart gibi büyük perakendecilerde orta segment oyuncu bilgisayarları satışa çıktı. Küresel bellek kıtlığının piyasayı zorladığı bu dönemde, bin altı yüz dolar civarındaki fiyat etiketiyle satılan sistemler hızlı DDR5 RAM veya yüksek kapasiteli RAM arasında bir seçim yapmayı gerektiriyor.",
-  "link": "https://www.pcgamer.com/hardware/gaming-pcs/black-friday-deals-have-finally-brought-mid-range-gaming-pcs-back-into-consideration-but-you-have-to-pick-your-ram-compromise/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/ovYydiRvhHCNdnaNWeAdfC-1920-80.jpg",
-  "puan": 4.32,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/gaming-pcs/black-friday-deals-have-finally-brought-mid-range-gaming-pcs-back-into-consideration-but-you-have-to-pick-your-ram-compromise/"
-  ],
-  "basliklar": [
-   "The RX 9070 and RTX 5070 Ti Black Friday PC deals are here, but you have to choose between fast RAM or lots of it",
-   "The RX 9070 and RTX 5070 Ti Cyber Monday PC deals are here, but you have to choose between fast RAM or lots of it"
-  ],
-  "ts": 1795703892.0,
   "tarih": "27.11.2026 07:06"
  }
 ]
