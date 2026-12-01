@@ -1,5 +1,170 @@
 [
  {
+  "id": "94c2d99eb0de562b43e8dacbf3eb22a6",
+  "baslik_tr": "Bir Pokémon hayranının annesi, Van Gogh Pikachu kartının el yapımı birebir kopyasını çizdi",
+  "bd6": true,
+  "ozet": "Bir Pokémon hayranının annesi, yüksek fiyatı nedeniyle sahip olamadığı nadir Van Gogh Pikachu kartını el ile boyayarak çocuğuna hediye etti. Gerçeğini aratmayan bu el yapımı çalışma sosyal medyada büyük ilgi görürken, diğer koleksiyonerlerden de tam not aldı.",
+  "link": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/01/pikachu-felt-hat-hand-painted-fan-mom-1796087641268.jpg",
+  "puan": 5.65,
+  "linkler": [
+   "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing"
+  ],
+  "basliklar": [
+   "Pokémon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing"
+  ],
+  "ts": 1796087829.0,
+  "tarih": "01.12.2026 07:06"
+ },
+ {
+  "id": "5f5fb932ab75d22143b68516e564b31c",
+  "baslik_tr": "Valve, artan oyun sayısı nedeniyle şubat ayındaki Steam Next Fest etkinliğini iptal etti",
+  "bd6": true,
+  "ozet": "Valve, platformdaki yoğunluk ve artan oyun başvuruları nedeniyle şubat 2027 için planlanan Steam Next Fest etkinliğini iptal ettiğini açıkladı. Şirket, sistemlerinde iyileştirmeler yapmayı ve haziran ayındaki etkinliğe kadar bu sorunları çözmeyi hedefliyor.",
+  "link": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements"
+   },
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/valve-cant-handle-all-the-games-coming-to-steam-cancels-the-february-next-fest-event-to-focus-on-fixing-it/"
+   }
+  ],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/e8jCoYqUXMMJctHQpS8jNd-1920-80.jpg",
+  "puan": 5.41,
+  "linkler": [
+   "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+   "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+   "https://www.gamesradar.com/games/valve-cant-handle-all-the-games-coming-to-steam-cancels-the-february-next-fest-event-to-focus-on-fixing-it/"
+  ],
+  "basliklar": [
+   "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+   "Valve Cancels February Next Fest to 'Make Improvements'",
+   "Valve can't handle all the games coming to Steam, cancels February Next Fest to focus on fixing it"
+  ],
+  "ts": 1796080843.0,
+  "tarih": "01.12.2026 07:06"
+ },
+ {
+  "id": "f4c02e0322764e6b60845c0806986009",
+  "baslik_tr": "Hades 2 direktörü Greg Kasavin, Ocarina of Time yeniden yapımından etkilendiğini belirtti",
+  "bd6": true,
+  "ozet": "Hades 2 yönetmeni Greg Kasavin, Ocarina of Time yeniden yapımını oynadığını ve oyunun zamansız tasarımından etkilendiğini açıkladı. İlk versiyonunu zamanında bitirmediğini belirten Kasavin, yapımın zindan tasarımlarını ve keşif hissini övdü.",
+  "link": "https://www.gamesradar.com/games/the-legend-of-zelda/ocarina-of-time-remake-is-a-reminder-that-not-much-does-it-better-than-zelda-hades-2-lead-says-you-wouldnt-know-that-its-as-old-of-a-game-as-it-is/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/fxX9dpw6yEsh3s3WguLyaj-1920-80.jpg",
+  "puan": 5.36,
+  "linkler": [
+   "https://www.gamesradar.com/games/the-legend-of-zelda/ocarina-of-time-remake-is-a-reminder-that-not-much-does-it-better-than-zelda-hades-2-lead-says-you-wouldnt-know-that-its-as-old-of-a-game-as-it-is/"
+  ],
+  "basliklar": [
+   "Ocarina of Time remake is a reminder that \"not much does it better\" than Zelda, Hades 2 lead says"
+  ],
+  "ts": 1796079517.0,
+  "tarih": "01.12.2026 07:06"
+ },
+ {
+  "id": "29703a7a44b8dc03452d7beb05e15085",
+  "baslik_tr": "Rockstar Games, GTA 6 altyapısını kullanarak gelecekte daha hızlı oyun geliştirmeyi hedefliyor",
+  "bd6": true,
+  "ozet": "Rockstar Games, gelecekteki projelerini daha hızlı geliştirmek için GTA 6 için oluşturulan altyapıyı kullanmayı planlıyor. Stüdyo, PS2 dönemindeki hızlı üretim döngüsüne benzer bir yaklaşım benimseyerek sıfırdan başlamak yerine mevcut sistemleri ve araçları geliştirmeyi hedefliyor.",
+  "link": "https://www.ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg",
+  "puan": 5.34,
+  "linkler": [
+   "https://www.ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle"
+  ],
+  "basliklar": [
+   "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle"
+  ],
+  "ts": 1796078817.0,
+  "tarih": "01.12.2026 07:06"
+ },
+ {
+  "id": "696e495933c8c73f52e4c1b1ff7c14cc",
+  "baslik_tr": "World of Warcraft yöneticisi Holly Longdale, Starcraft ve Diablo dahil Blizzard'ın klasik oyunlarının başına geçti",
+  "bd6": true,
+  "ozet": "World of Warcraft oyun direktörü Ion Hazzikostas, yapımın yeni idari yapımcısı oldu. Görevi devreden Holly Longdale ise Starcraft, Warcraft ve Diablo gibi stüdyonun klasik yapımlarıyla ilgilenecek özel bir ekip kurmak üzere yeni bir göreve getirildi.",
+  "link": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/starcraft-2030-blizzard-dan-hay.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.31,
+  "linkler": [
+   "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo"
+  ],
+  "basliklar": [
+   "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\""
+  ],
+  "ts": 1796078230.0,
+  "tarih": "01.12.2026 07:06"
+ },
+ {
+  "id": "af71c6364c0c9e979c1c82c5ecbd4ec0",
+  "baslik_tr": "GTA 6 oyununda sahipleri ölen köpeklerin yas tutması oyuncuları böldü",
+  "bd6": true,
+  "ozet": "GTA 6 oyununda sahipleri öldürülen köpeklerin yas tuttuğu detayının ortaya çıkması oyuncuları ikiye böldü. IGN personeli tarafından doğrulanan detaya göre köpekler, sahiplerinin cesedinin yanına gidip sızlanıyor ve başından ayrılmıyor. Ancak oyuncu fazla yaklaşırsa köpek saldırmaya da biliyor. Bu yürek burkan detay oyun dünyasında geniş yankı uyandırdı.",
+  "link": "https://www.ign.com/articles/dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-and-fans-are-divided",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg",
+  "puan": 5.25,
+  "linkler": [
+   "https://www.ign.com/articles/dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-and-fans-are-divided"
+  ],
+  "basliklar": [
+   "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided"
+  ],
+  "ts": 1796076255.0,
+  "tarih": "01.12.2026 07:07"
+ },
+ {
+  "id": "9b789db45ad9d13a3ae5ab0463b52336",
+  "baslik_tr": "Quantic Dream işten çıkarmaları Star Wars Eclipse geliştiricilerini de etkiledi",
+  "bd6": true,
+  "ozet": "Quantic Dream bünyesinde planlanan işten çıkarmalar sonucunda Star Wars Eclipse geliştirici ekibinden bazı çalışanlar işini kaybetti. Projenin görsel efekt yöneticisi Florent Ducasse dahil olmak üzere yaklaşık yüz çalışanın stüdyodan ayrılacağı belirtildi. 2021 yılında duyurulan oyun hakkında uzun süredir yeni bir detay paylaşılmazken, yaşanan bu gelişmeler yapımın geleceği konusunda soru işaretleri oluşturdu.",
+  "link": "https://www.ign.com/articles/select-star-wars-eclipse-developers-laid-off-following-planned-quantic-dream-redundancies",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/11/30/star-wars-eclipse-droid-1796073768449.jpg",
+  "puan": 5.23,
+  "linkler": [
+   "https://www.ign.com/articles/select-star-wars-eclipse-developers-laid-off-following-planned-quantic-dream-redundancies"
+  ],
+  "basliklar": [
+   "Select Star Wars Eclipse Developers Laid Off Following Planned Quantic Dream Redundancies"
+  ],
+  "ts": 1796075768.0,
+  "tarih": "01.12.2026 07:07"
+ },
+ {
+  "id": "ff014a833aad133e745ddcd4b11badcd",
+  "baslik_tr": "Grand Theft Auto VI oyununda frisson hissi ve Carly Rae Jepsen şarkısının etkisi",
+  "bd6": true,
+  "ozet": "Yazar, Grand Theft Auto VI oyunundaki en iyi özelliğin tüyler ürperten frisson hissi olduğunu belirtiyor. Oyunun ilk bölümündeki jet ski ve araba sürüşü sahnelerinde Carly Rae Jepsen şarkısının çalması, sıradan oynanışı duygusal ve unutulmaz bir deneyime dönüştürüyor.",
+  "link": "https://gameinformer.com/opinion/2026/11/30/grand-theft-auto-vis-best-feature-is-frisson-and-carly-rae-jepsen-proves-it",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/11/30/f976f559/gta_vi_5.jpg.webp",
+  "puan": 5.04,
+  "linkler": [
+   "https://gameinformer.com/opinion/2026/11/30/grand-theft-auto-vis-best-feature-is-frisson-and-carly-rae-jepsen-proves-it"
+  ],
+  "basliklar": [
+   "Grand Theft Auto VI’s Best Feature Is Frisson, And Carly Rae Jepsen Proves It"
+  ],
+  "ts": 1796070180.0,
+  "tarih": "01.12.2026 07:08"
+ },
+ {
   "id": "519ae915f9d029d431608f4202ce1022",
   "baslik_tr": "Skyblivion çıkış tarihi 2027 yılının ilk çeyreğine ertelendi",
   "bd6": true,
@@ -291,14 +456,21 @@
   "ozet": "Geliştirici S-Game, pazartesi günü yaptığı açıklamada Phantom Blade Zero için yeni oynanış içerikleri ve DLC hazırlandığını duyurdu. Çıkışının üzerinden bir ay geçmesine rağmen günlük yüz bin oyuncuya ulaşan yapım, ilk yetmiş iki saatinde dört milyon kopya satmayı başarmıştı. Öte yandan oyun, yaklaşan The Game Awards etkinliğinde yılın oyunu dahil beş dalda adaylık elde etti.",
   "link": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
   "kaynak": "Polygon",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/"
+   }
+  ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/phantombladezero_review_pose_11.jpg",
   "puan": 5.8,
   "linkler": [
-   "https://www.polygon.com/phantom-blade-zero-dlc-in-development/"
+   "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
+   "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/"
   ],
   "basliklar": [
-   "Phantom Blade Zero Developer Officially Confirms DLC Is on the Way"
+   "Phantom Blade Zero Developer Officially Confirms DLC Is on the Way",
+   "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\""
   ],
   "ts": 1796070539.0,
   "tarih": "01.12.2026 01:07"
@@ -612,6 +784,10 @@
    {
     "ad": "PC Gamer",
     "link": "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/baHdtSs8sLFHyKyuPNr4hR-1920-80.jpg",
@@ -619,12 +795,14 @@
   "linkler": [
    "https://www.gamesradar.com/games/horror/like-a-parody-of-himself-hideo-kojima-considered-including-diapers-with-the-od-special-edition-because-not-just-number-one-but-number-two-as-well-will-come-out/",
    "https://www.ign.com/articles/hideo-kojima-diapers-horror-game-od",
-   "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/"
+   "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
+   "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers"
   ],
   "basliklar": [
    "Like a parody of himself, Hideo Kojima considered \"including diapers\" with the OD special edition",
    "Hideo Kojima Considered Including Diapers With a Special Edition of His Horror Game OD",
-   "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'"
+   "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
+   "Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers"
   ],
   "ts": 1796059728.0,
   "tarih": "30.11.2026 21:08"
@@ -4003,158 +4181,5 @@
   ],
   "ts": 1795798444.0,
   "tarih": "28.11.2026 01:07"
- },
- {
-  "id": "f642b6a2e6a07b7fcd6af7295cc16119",
-  "baslik_tr": "Eski Rockstar geliştiricisine göre GTA 6 harika ancak orman detaylarında Red Dead Redemption 2 oyununun gerisinde kalıyor",
-  "bd6": true,
-  "ozet": "2023 yılına kadar Rockstar bünyesinde çevre sanatçısı olarak çalışan David O'Reilly, GTA 6 oyununun görsel açıdan neredeyse kusursuz olduğunu belirtti. Ancak sanatçı, oyunun doğa ve orman detaylarında Red Dead Redemption 2 kadar başarılı olmadığını ifade etti. O'Reilly, modern şehir yapısına odaklanan GTA 6 ile vahşi doğayı merkeze alan Red Dead Redemption 2 yapımlarının farklı deneyimler sunduğunu vurguladı.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/q8PPr4fKcHqMKZAYVAEbX7-1920-80.jpg",
-  "puan": 5.33,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/"
-  ],
-  "basliklar": [
-   "Ex-Rockstar dev says GTA 6 looks \"almost flawless\" but loses to Red Dead Redemption 2 in a few areas"
-  ],
-  "ts": 1795797961.0,
-  "tarih": "28.11.2026 01:07"
- },
- {
-  "id": "1195014fd620ad58c0320786fba4d15d",
-  "baslik_tr": "Vault Comics tarafından yayımlanacak Dungeon Crawler Carl çizgi romanı 2027 yılında okurlarla buluşacak",
-  "bd6": true,
-  "ozet": "Matt Dinniman'ın kaleme aldığı Dungeon Crawler Carl serisi, 2027 yılında yeni bir çizgi roman uyarlamasına kavuşuyor. Vault Comics tarafından yayımlanacak olan seri, mevcut webtoon uyarlamasını baz alacak ve ilk sayısı ocak ayında kırk sekiz sayfa olarak raflardaki yerini alacak.",
-  "link": "https://www.polygon.com/dungeon-crawler-carl-new-comic-series-release-date-january-2027/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-16-at-1-40-46-pm.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.polygon.com/dungeon-crawler-carl-new-comic-series-release-date-january-2027/"
-  ],
-  "basliklar": [
-   "New Dungeon Crawler Carl Release Officially Set for 2027"
-  ],
-  "ts": 1795809978.0,
-  "tarih": "27.11.2026 23:12"
- },
- {
-  "id": "92dc81353e57e4c4d439665881bf0bba",
-  "baslik_tr": "Steam'in yeni hayatta kalma oyunu Casualties: Unknown büyük ilgi görüyor",
-  "bd6": true,
-  "ozet": "Orsoniks tarafından geliştirilen Casualties: Unknown adlı hayatta kalma oyunu Steam'de çıkış yaptıktan sonra kısa sürede binlerce olumlu inceleme alarak yüksek bir başarı yakaladı. Zorlu oynanış mekaniklerine sahip olan yapımda oyuncular, tehlikeli mağara sistemlerinde hayatta kalmaya çalışırken çeşitli yaralanmalar ve psikolojik zorluklarla mücadele ediyor.",
-  "link": "https://www.gamesradar.com/games/survival/steams-highest-rated-new-survival-game-looks-like-rain-worlds-equally-evil-cousin-98-percent-positive-reviews-on-a-hardcore-cave-diving-simulator/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/7ojGEJYiuvLhWW2Y2AosqX-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/survival/steams-highest-rated-new-survival-game-looks-like-rain-worlds-equally-evil-cousin-98-percent-positive-reviews-on-a-hardcore-cave-diving-simulator/"
-  ],
-  "basliklar": [
-   "Steam's highest-rated new survival game looks like Rain World's equally evil cousin"
-  ],
-  "ts": 1795809957.0,
-  "tarih": "27.11.2026 23:12"
- },
- {
-  "id": "8131f8e8746ef13bd6480749f322c4fb",
-  "baslik_tr": "Black Friday indirimlerinde taşınabilir oyuncu bilgisayarları fırsatları öne çıkıyor",
-  "bd6": true,
-  "ozet": "Siyah cuma indirimleri kapsamında Asus, MSI ve Lenovo markalarının taşınabilir oyuncu bilgisayarı modellerinde çeşitli fiyat fırsatları ve indirimler sunuluyor. ROG Ally, Legion Go ve MSI Claw serisi cihazlar indirim döneminde öne çıkan taşınabilir oyun sistemleri arasında yer alıyor.",
-  "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/heres-every-handheld-gaming-pc-deal-we-could-find-this-black-friday-msi-asus-and-lenovo-lining-up-to-be-your-next-device/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/jXFi69EvbV2E2ppuBuNhXk-1920-80.jpg",
-  "puan": 5.8,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/handheld-gaming-pcs/heres-every-handheld-gaming-pc-deal-we-could-find-this-black-friday-msi-asus-and-lenovo-lining-up-to-be-your-next-device/"
-  ],
-  "basliklar": [
-   "Here's every handheld gaming PC deal we could find this Black Friday: MSI, Asus and Lenovo lining up to be your next device",
-   "Here's every handheld gaming PC deal we could find this Cyber Monday: MSI, Asus and Lenovo lining up to be your next device"
-  ],
-  "ts": 1795804681.0,
-  "tarih": "27.11.2026 23:12"
- },
- {
-  "id": "75f38e254312778da90a230f12efc06e",
-  "baslik_tr": "GTA 6 oyuncuları sadece bir kutu bira ile kusursuz soygunlar yapıyor",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 oyuncuları, ellerinde sadece bir kutu bira ile maske veya silah kullanmadan mağazaları soyarak şaşırtıcı videolar paylaşıyor. Jason karakteriyle gerçekleştirilen bu yaratıcı ve sıra dışı soygunlarda oyuncular, alarmı kapatarak ya da hiçbir polisle çatışmaya girmeden binlerce dolar değerindeki ganimetle kaçmayı başarıyor.",
-  "link": "https://www.polygon.com/gta-6-bank-robbery-beer-weapon-how-to-facebook-youtube-videos/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_04.jpg",
-  "puan": 5.78,
-  "linkler": [
-   "https://www.polygon.com/gta-6-bank-robbery-beer-weapon-how-to-facebook-youtube-videos/"
-  ],
-  "basliklar": [
-   "'GTA 6' Fans Are Pulling Off Perfect Robberies With Only A Six Pack of Beer"
-  ],
-  "ts": 1795804059.0,
-  "tarih": "27.11.2026 23:13"
- },
- {
-  "id": "d524afcb4f3e715217dae9f55fe48469",
-  "baslik_tr": "Pokemon Winds and Waves oyununun başlangıç pokemonları peluş oyuncak olarak duyuruldu",
-  "bd6": true,
-  "ozet": "Nintendo ve Game Freak cephesinden yeni oyunla ilgili detaylı bilgiler henüz gelmezken, Pokémon Winds and Waves oyununun başlangıç pokemonları olan Browt, Pombon ve Gecqua karakterlerinin pelüş oyuncakları 5 Aralık tarihinde Japonya'daki Pokémon Center mağazalarında satışa çıkıyor. Çim, ateş ve su türündeki bu başlangıç yaratıklarının pelüşleri, oyunun çıkışından önce hayranlarla buluşacak.",
-  "link": "https://www.polygon.com/pokemon-winds-waves-starters-ponbom-gecqua-browt-plush/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/pokemon-winds-and-waves.png",
-  "puan": 5.77,
-  "linkler": [
-   "https://www.polygon.com/pokemon-winds-waves-starters-ponbom-gecqua-browt-plush/"
-  ],
-  "basliklar": [
-   "'Pokémon Winds and Waves' Fans Will End 2026 On A Good Note"
-  ],
-  "ts": 1795803720.0,
-  "tarih": "27.11.2026 23:13"
- },
- {
-  "id": "694efa80796337652918b848bf5fb47f",
-  "baslik_tr": "Exodus oyununun PC sistem gereksinimleri açıklandı",
-  "bd6": true,
-  "ozet": "Bilim kurgu RPG türündeki Exodus oyununun resmi PC sistem gereksinimleri oyuncularla paylaşıldı. Yapımın 1080p ve 30 FPS için minimum sistem gereksinimleri arasında i5-10400 işlemci ve Nvidia RTX 2060 ekran kartı yer alırken, 4K ve 60 FPS deneyimi için güçlü donanımlar talep ediliyor.",
-  "link": "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/exodus-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.66,
-  "linkler": [
-   "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026"
-  ],
-  "basliklar": [
-   "The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026"
-  ],
-  "ts": 1795800600.0,
-  "tarih": "27.11.2026 23:13"
- },
- {
-  "id": "dba0f5381f4ce87427a7b681bffc80cf",
-  "baslik_tr": "Bilgisayar oyuncularının GTA 6 için bekleyebileceği beş mod",
-  "bd6": true,
-  "ozet": "GTA 6 oyununun henüz konsollara özel çıkmış olması, bilgisayar oyuncularını gelecekteki mod ihtimalleri üzerine düşünmeye yöneltiyor. Oyuncuların beklediği olası modlar arasında köşe karartma efektini kaldıran, silah ve araç kaydetmeyi kolaylaştıran, otomatik kayıt sistemini geliştiren, polis hassasiyetini ayarlayan ve görevlerin tekrar oynanabilmesini sağlayan özellikler yer alıyor.",
-  "link": "https://www.pcgamesn.com/grand-theft-auto-vi/gta-6-mods",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-mods.jpg",
-  "puan": 5.6,
-  "linkler": [
-   "https://www.pcgamesn.com/grand-theft-auto-vi/gta-6-mods"
-  ],
-  "basliklar": [
-   "GTA 6 mods - five things the PC version could fix"
-  ],
-  "ts": 1795798887.0,
-  "tarih": "27.11.2026 23:13"
  }
 ]
