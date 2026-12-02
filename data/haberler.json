@@ -272,14 +272,21 @@
   "ozet": "Oblivion oyununu Skyrim motoruyla yeniden yaratan Skyblivion projesi bir kez daha ertelendi. On dört yıllık geliştirme sürecinin ardından ekip, projenin 2027 yılının ilk çeyreğinde çıkacağını duyurdu. Önümüzdeki ay düzenlenecek etkinlikte net çıkış tarihinin paylaşılacağı belirtildi. Tamamen yenilenmiş görseller, varlıklar ve kesilen içerikleri barındıracak olan mod tamamen ücretsiz olacak ancak oynamak için Skyrim ve Oblivion kopyalarına ihtiyaç duyulacak.",
   "link": "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/01/skyblivion-2-1796141666714.jpg",
   "puan": 4.53,
   "linkler": [
-   "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027"
+   "https://www.ign.com/articles/skyblivion-delay-new-release-date-2027",
+   "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-window-with-the-massive-oblivion-remake-mod-set-to-arrive-early-next-year"
   ],
   "basliklar": [
-   "After Multiple Delays and 14 Years of Development, Skyblivion Team Says the Fan-Made Remaster Will Be Ready Early 2027"
+   "After Multiple Delays and 14 Years of Development, Skyblivion Team Says the Fan-Made Remaster Will Be Ready Early 2027",
+   "Skyblivion finally gets a new release window, with the massive Oblivion remake mod set to arrive early next year"
   ],
   "ts": 1796141974.0,
   "tarih": "02.12.2026 07:08"
