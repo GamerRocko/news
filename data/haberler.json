@@ -1,5 +1,24 @@
 [
  {
+  "id": "99bbde740f71b2f535c8104d9071bbca",
+  "baslik_tr": "GTA 6 oyununda mağazalarda bulunmayan gözlükler için oyuncular NPC'leri soyuyor",
+  "bd6": true,
+  "ozet": "GTA 6 oyununda dükkanlarda satılmayan gözlüklere sahip olmak isteyen oyuncular, bu aksesuarları sokaktaki NPC'lerin yüzünden düşürmek için şiddete başvuruyor. Karakterlerin üzerinden veya evlerden alınan gözlükler gardıroba eklenerek kalıcı hale getiriliyor. Topluluk üyeleri en iyi gözlükleri bulmak için buluşma noktalarını ve taktikleri birbirleriyle paylaşıyor.",
+  "link": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
+  "puan": 5.74,
+  "linkler": [
+   "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses"
+  ],
+  "basliklar": [
+   "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them"
+  ],
+  "ts": 1796198400.0,
+  "tarih": "02.12.2026 13:06"
+ },
+ {
   "id": "31874944a20f8731af7907c36e146308",
   "baslik_tr": "World of Warcraft oyununa geçici Roguelite modu eklendi",
   "bd6": true,
@@ -469,14 +488,21 @@
   "ozet": "Call of Duty, DMZ moduna oyuncuların diğer insanlarla savaşmaktan kaçınabileceği yeni bir PvE seçeneği ekliyor. Modern Warfare 4 Season 1 Reloaded ile gelecek bu yenilik sayesinde Hajin haritasındaki tarafsız lobilerde sadece yapay zekaya karşı mücadele edilebilecek. PvP modunu tercih eden oyuncular ise ekstra deneyim puanı, para ve daha iyi ganimetlerle ödüllendirilecek. Topluluk içinde ise bu karar ikiye bölünmeye yol açtı.",
   "link": "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/",
   "kaynak": "Polygon",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded"
+   }
+  ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/modern-warfare-4-dmz-comms-modules-header.jpg",
   "puan": 5.99,
   "linkler": [
-   "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/"
+   "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/",
+   "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded"
   ],
   "basliklar": [
-   "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want"
+   "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
+   "A PvE DMZ playlist finally arrives in Call of Duty: Modern Warfare 4, meaning you probably won't have to worry about other players"
   ],
   "ts": 1796162439.0,
   "tarih": "02.12.2026 01:06"
@@ -711,14 +737,21 @@
   "ozet": "Undertale oyununun da geliştirilmesinde kullanılan GameMaker motorunun arkasındaki ekip, yapay zeka katkıları için yeni kuralları hayata geçiriyor. Şirket, yazılım geliştirme sürecinin ön saflarında insan geliştiricilerin yer alması gerektiğine inanıyor. Yeni yönergelere göre, katkıda bulunanların büyük kod parçaları oluşturmak veya kullanıcı odaklı medya üretmek için yapay zeka kullanması yasaklanıyor.",
   "link": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
   "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesIndustry.biz",
+    "link": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.86,
   "linkler": [
-   "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions"
+   "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+   "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine"
   ],
   "basliklar": [
-   "\"Human developers should be at the forefront of software development\": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions"
+   "\"Human developers should be at the forefront of software development\": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions",
+   "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine"
   ],
   "ts": 1796151600.0,
   "tarih": "01.12.2026 23:06"
@@ -4328,50 +4361,6 @@
   "basliklar": [
    "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6",
    "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before"
-  ],
-  "ts": 1795950205.0,
-  "tarih": "29.11.2026 15:06"
- },
- {
-  "id": "5e923a0ff5d0dcd493c1900761382f12",
-  "baslik_tr": "Jagex, RuneScape veri sızıntısını doğruladı ve oyuncuların şifrelerini değiştirmesini istedi",
-  "bd6": true,
-  "ozet": "Jagex, RuneScape sunucularında yetkisiz erişim tespit edildiğini doğruladı ve güvenlik önlemi olarak sunucuları geçici olarak kapattı. Yapılan ilk incelemelere göre ödeme bilgileri veya hassas veriler sızdırılmadı; ancak e-posta adresleri ve şifre bilgileri tehlikeye girmiş olabilir. Geliştirici, oyuncuların şifrelerini ve kimlik doğrulama ayarlarını acilen değiştirmesini tavsiye ediyor.",
-  "link": "https://www.pcgamesn.com/old-school-runescape/osrs-data-breach-november-2026",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/runescape-hack-exposes/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
-   },
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/"
-   }
-  ],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/runescape-osrs-data-breach-jagex-statement-old-school-mmorpg.jpg",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.pcgamesn.com/old-school-runescape/osrs-data-breach-november-2026",
-   "https://www.polygon.com/runescape-hack-exposes/",
-   "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-   "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
-   "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/"
-  ],
-  "basliklar": [
-   "Jagex confirms Runescape data breach, so change your login details for the MMORPG",
-   "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
-   "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
-   "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
-   "RuneScape Dev Urges Players To Change Passwords After Holiday Data Breach"
   ],
   "ts": 1795950205.0,
   "tarih": "29.11.2026 15:06"
