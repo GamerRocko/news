@@ -1,5 +1,62 @@
 [
  {
+  "id": "0675efd621e96fefe1406e8238ceed41",
+  "baslik_tr": "EA Sports FC 27, Diogo Jota anısına ücretsiz Hero kartı veriyor",
+  "bd6": true,
+  "ozet": "Ea Sports, hayatını kaybeden futbolcu Diogo Jota'yı doğum günü haftasında EA Sports FC 27 oyununa geri getiriyor. Ailesinin izniyle tüm oyunculara ücretsiz olarak verilecek 86 reytingli temel Hero kartı, Ultimate Team modunda kullanılabilecek.",
+  "link": "https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/",
+  "kaynak": "VGC",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.videogameschronicle.com/files/2026/12/diogo-jota-ea-fc.jpg",
+  "puan": 3.97,
+  "linkler": [
+   "https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/"
+  ],
+  "basliklar": [
+   "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free"
+  ],
+  "ts": 1796226694.0,
+  "tarih": "03.12.2026 11:05"
+ },
+ {
+  "id": "f0918bb2a86363201de7d9ea86af4dec",
+  "baslik_tr": "Xbox Game Pass kütüphanesine eklenecek yeni oyunlar ve Bethesda ek paketleri açıklandı",
+  "bd6": true,
+  "ozet": "Xbox, aralık ayında Game Pass sistemine gelecek yeni yapımları ve Bethesda'nın 40. Yılını kutlamak amacıyla kütüphaneye eklenecek ücretli ek paketleri duyurdu. Bu kapsamda Starfield, Doom Eternal ve Wolfenstein gibi oyunların ek paketleri abonelerin erişimine sunulacak. Ayrıca FreeStyle Football 2 ve inKonbini gibi yeni oyunlar da ilk günden serviste yerini alacak. Öte yandan, aralık ayı ortasında ve sonunda bazı oyunlar abonelik sisteminden kaldırılacak.",
+  "link": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+  "kaynak": "VGC",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.videogameschronicle.com/files/2024/09/starfield-shattered-space-b-1.jpg",
+  "puan": 3.53,
+  "linkler": [
+   "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/"
+  ],
+  "basliklar": [
+   "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games"
+  ],
+  "ts": 1796214136.0,
+  "tarih": "03.12.2026 11:06"
+ },
+ {
+  "id": "c33f5f30c078893e8f3bc13d81857551",
+  "baslik_tr": "The Sims 4 oyununa engelli ve nörodiverjan karakterler için ücretsiz içerikler geldi",
+  "bd6": true,
+  "ozet": "The Sims 4 oyunu için yayınlanan yeni ve ücretsiz güncellemeyle birlikte, engelli ve nörodiverjan karakterlere yönelik kıyafetler ile çeşitli eşyalar oyuna eklendi. Disability Belongs uzmanlarıyla birlikte geliştirilen bu güncelleme; tıbbi kimlik bilekliği, ostomi torbası, kulaklık ve farklı engellilik topluluklarını temsil eden tasarımlara sahip kapüşonlu sweatshirtler gibi Sim Yaratma seçenekleri sunuyor. Ayrıca inşa et ve satın al moduna ağırlıklı battaniye yatak, görev panosu ve ilaç düzenleyici gibi yeni eşyalar da dahil edildi.",
+  "link": "https://www.videogameschronicle.com/news/the-sims-4-gets-a-free-update-adding-clothes-and-items-for-disabled-and-neurodiverse-characters/",
+  "kaynak": "VGC",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.videogameschronicle.com/files/2026/12/TS4_Dec-QOL_16x9_3840x2160.jpg",
+  "puan": 3.41,
+  "linkler": [
+   "https://www.videogameschronicle.com/news/the-sims-4-gets-a-free-update-adding-clothes-and-items-for-disabled-and-neurodiverse-characters/"
+  ],
+  "basliklar": [
+   "The Sims 4 gets a free update adding clothes and items for disabled and neurodiverse characters"
+  ],
+  "ts": 1796210659.0,
+  "tarih": "03.12.2026 11:06"
+ },
+ {
   "id": "99dfe99430a1bdac3a835afda8ccc29e",
   "baslik_tr": "Take-Two, gayriresmi GTA 6 PC port projeleri için GitHub'da yeni kaldırma talepleri başlattı",
   "bd6": true,
@@ -412,7 +469,6 @@
   "ts": 1796227539.0,
   "tarih": "03.12.2026 07:07"
  },
-
  {
   "id": "02e6f5c2edcb39e6a88272c8d7701928",
   "baslik_tr": "Rockstar açıklamasına göre GTA 6 oyununda üç ana karakter olması planlanmış",
@@ -1824,7 +1880,6 @@
   "ts": 1796129685.0,
   "tarih": "02.12.2026 07:56"
  },
-
  {
   "id": "f40e83e7a7d2de8cef01dd6a3eefc8db",
   "baslik_tr": "Doja Cat, oyun referanslarıyla dolu yeni PS5 reklamında yer aldı",
