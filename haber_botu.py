@@ -27,7 +27,6 @@ FEEDS = [  # (sitede görünecek kaynak adı, RSS adresi) -> adı istediğin gib
     ("PCGamesN", "http://www.pcgamesn.com/mainrss.xml"),
     ("Polygon", "https://www.polygon.com/rss/news/index.xml"),
     ("Rock Paper Shotgun", "https://www.rockpapershotgun.com/feed/news"),
-    ("VG247", "https://www.vg247.com/feed/news"),
     ("VGC", "https://www.videogameschronicle.com/category/news/feed/"),
 ]
 # Sağlayıcıyı değiştirmek için sadece bu üç satır yeter (hepsi OpenAI uyumlu):
