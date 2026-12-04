@@ -1,5 +1,164 @@
 [
  {
+  "id": "a74d69ae9b9bc430d950730c8372f739",
+  "baslik_tr": "Steam, Epic ve Xbox üzerinde bu hafta ücretsiz oynanabilecek oyunlar açıklandı",
+  "bd6": true,
+  "ozet": "Epic Games, Strange Antiquities oyununu 10 Aralık'a kadar kalıcı olarak ücretsiz sunuyor. Humble Choice aralık ayı paketinde Doom: The Dark Ages ve Neva gibi yapımlar yer alırken, Xbox ve Steam platformlarında ise Free Play Days kapsamında Diablo 4, Fallout 76 ve Across the Obelisk gibi oyunlar sınırlı süreyle denenebilecek.",
+  "link": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-4-10/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/fallout-76-burning-sptrings-the-ghoul.png",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-4-10/"
+  ],
+  "basliklar": [
+   "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 4-10)"
+  ],
+  "ts": 1796421715.0,
+  "tarih": "05.12.2026 01:06"
+ },
+ {
+  "id": "79ec28e852dab22f9d7582b3ed97f990",
+  "baslik_tr": "Epic Games, Fortnite oyununun yeni hazine saatlerini duyurdu",
+  "bd6": true,
+  "ozet": "Epic Games, Fortnite oyununda Bölüm 7'nin sonuna yaklaşılırken Pirate Shop Access jetonunu bulma şansını artıran özel bonus hazine saatleri etkinliğini duyurdu. Bu nadir jetonu sandıklardan çıkaran oyuncular, iki hafta boyunca mağazadaki içeriklere tamamen ücretsiz erişim kazanıyor. Etkinlik kapsamında düşme oranları üçe katlanırken, cumartesi günü ise Out of Time canlı etkinliği gerçekleşecek.",
+  "link": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end"
+   }
+  ],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fortnite-treasure-hunters-map.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+   "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end"
+  ],
+  "basliklar": [
+   "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
+   "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End"
+  ],
+  "ts": 1796421563.0,
+  "tarih": "05.12.2026 01:06"
+ },
+ {
+  "id": "62e92d73f6ce8515345a9698cda141a5",
+  "baslik_tr": "Nintendo'nun eski dönemlerde NES oyunları üzerinden kumar sistemini desteklemeyi planladığı ortaya çıktı",
+  "bd6": true,
+  "ozet": "Nintendo'nun geçmişte Minnesota eyaletiyle iş birliği yaparak NES konsolları üzerinden piyango bileti satışı ve kumar oynatılmasına imkan tanıyan bir yazılım geliştirdiği ortaya çıktı. Özel bir modem çevre birimi aracılığıyla veri aktarması hedeflenen sistem, çocukların kumar alışkanlığı edineceğine yönelik siyasi ve toplumsal baskılar nedeniyle iptal edildi. Video Game History Foundation tarafından yapılan yeni araştırmalar ve ele geçirilen demo kartuşları sayesinde, bu iptal edilen projenin detayları ve balık tutma temalı dijital kazı kazan mini oyunu gün yüzüne çıktı.",
+  "link": "https://www.gamesradar.com/games/nintendo-planned-to-support-state-sponsored-gambling-with-online-enabled-nes-games-that-let-you-do-lottery-drawings-at-usd1-a-pop/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/WvR5aYTuug9V7ZirSNRBX-1920-80.jpg",
+  "puan": 5.97,
+  "linkler": [
+   "https://www.gamesradar.com/games/nintendo-planned-to-support-state-sponsored-gambling-with-online-enabled-nes-games-that-let-you-do-lottery-drawings-at-usd1-a-pop/"
+  ],
+  "basliklar": [
+   "Nintendo planned to support state-sponsored gambling with online-enabled NES games"
+  ],
+  "ts": 1796421109.0,
+  "tarih": "05.12.2026 01:06"
+ },
+ {
+  "id": "f73387d952d11b6c4e0f495de0229d8f",
+  "baslik_tr": "GDC raporuna göre yapay zeka kullanan oyun geliştiricilerinin oranı arttı ancak çoğunluk olumsuz etkilerini düşünüyor",
+  "bd6": true,
+  "ozet": "GDC tarafından yayınlanan kasım 2026 raporuna göre oyun geliştiricilerinin yüzde 40'ı işlerinde üretken yapay zeka araçlarını kullanıyor. Bu oran geçen yıl yüzde 36 seviyesindeydi. Katılımcıların yüzde 55'i teknolojinin sektör üzerinde olumsuz bir etkisi olduğunu düşünürken, geliştiriciler genellikle araştırma, veri analizi ve kod oluşturma gibi alanlarda yapay zekadan yararlanıyor.",
+  "link": "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/wFokGvws2KDtyenct2Y46E-1920-80.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/"
+  ],
+  "basliklar": [
+   "More game devs are using gen AI compared to last year, but most think it has a \"negative\" impact"
+  ],
+  "ts": 1796419362.0,
+  "tarih": "05.12.2026 01:06"
+ },
+ {
+  "id": "a13196835f4ae48af014f55086f79dd8",
+  "baslik_tr": "Crusader Kings 3 oyun direktörü, yapay zeka ile yazılan sahnelerin kalite standartlarını karşılamadığını kabul etti",
+  "bd6": true,
+  "ozet": "Crusader Kings 3 oyununun Silk and Silver güncellemesinde yapay zeka desteğiyle yazılan sahneler oyuncuların tepkisini çekti. Oyun direktörü Alexander Oltner, söz konusu sahneleri kendisinin hazırladığını, bu süreçte yapay zekadan faydalandığını ve hatalı onay mekanizması yüzünden içeriklerin kontrolden geçtiğini belirtti. Tepki çeken bu sahnelerin oyundan kaldırılacağını ve Noel öncesinde tasarımcılar tarafından yeniden yazılacağını açıklayan Oltner, gelecekteki güncellemelerin birden fazla geliştirici tarafından inceleneceğini ifade etti. Stüdyo, yapay zekayı hata ayıklama gibi teknik alanlarda kullanmaya devam etse de, her içeriğin arkasında mutlaka insan sorumluluğu olması gerektiği kuralını vurguladı.",
+  "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.76,
+  "linkler": [
+   "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
+  ],
+  "basliklar": [
+   "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
+  ],
+  "ts": 1796414930.0,
+  "tarih": "05.12.2026 01:06"
+ },
+ {
+  "id": "df5dbf3ba29a84b8fb6ebe46376621bc",
+  "baslik_tr": "Rockstar, GTA 6 geliştirme arşivini Fransa Ulusal Kütüphanesi'ne bağışladı",
+  "bd6": true,
+  "ozet": "Rockstar, GTA 6 oyununun gizli geliştirme materyallerini, eskizlerini ve dahili belgelerini içeren sabit diski Fransa Ulusal Kütüphanesi'ne bağışladı. 2027 yılının başından itibaren yalnızca araştırmacıların erişimine açılacak olan bu dijital arşiv, stüdyonun yapım sürecinin baştan sona incelenmesini sağlayacak.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg",
+  "puan": 5.75,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
+  ],
+  "basliklar": [
+   "GTA 6 development archives will be preserved at the National Library of France"
+  ],
+  "ts": 1796414844.0,
+  "tarih": "05.12.2026 01:07"
+ },
+ {
+  "id": "a4380f7c720cf45dc61339dab09b9172",
+  "baslik_tr": "Godot Engine geliştiricileri konsol port araçlarını artık doğrudan kullanabilecek",
+  "bd6": true,
+  "ozet": "W4 Games, konsol port teknolojisini Godot Foundation'a bağışladı. Bu bağış sayesinde Godot Engine kullanan geliştiriciler, konsol port araçlarına artık W4 Games aracı olmadan doğrudan ve ücretsiz olarak erişebilecek. Godot Foundation yakın gelecekte PlayStation 5 ve Xbox Series X/S desteği sunmayı planlarken, Nintendo Switch için de aktif olarak çalışıyor. W4 Games ise geliştiricilere profesyonel destek sunan önerilen kurumsal hizmet ortağı olarak kalmaya devam edecek. Geçiş süreci 2027 yılında başlaması planlanıyor.",
+  "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte91aad09ff6b9f8d/68c97392119dea5dcdb4bf43/godot_logo.jpg?width=720&quality=80&disable=upscale",
+  "puan": 5.51,
+  "linkler": [
+   "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+  ],
+  "basliklar": [
+   "Developers using Godot Engine can now port to console without going through W4 Games"
+  ],
+  "ts": 1796407750.0,
+  "tarih": "05.12.2026 01:07"
+ },
+ {
+  "id": "45c64cab8330109d8472e210738c2c59",
+  "baslik_tr": "CircoLoco Records, GTA 6 müziklerini Vice City Dreamin albümüyle mart 2027'de yayınlayacak",
+  "bd6": true,
+  "ozet": "Rockstar ortağı CircoLoco Records, GTA 6 müziklerini Vice City Dreamin' albümüyle mart 2027'de dinleyicilerle buluşturacak. Albüm, oyunun radyo istasyonundaki elektronik ve dans müziklerini tüm büyük akış servislerinde sunacak.",
+  "link": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg",
+  "puan": 5.39,
+  "linkler": [
+   "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/"
+  ],
+  "basliklar": [
+   "GTA 6 Officially Gets a Brand New Release in March 2027"
+  ],
+  "ts": 1796404404.0,
+  "tarih": "05.12.2026 01:07"
+ },
+ {
   "id": "1a7c59912239a384ca27a36b7e09454c",
   "baslik_tr": "Ea şirketinin Iron Man fragmanı neden erken yayınlandı?",
   "bd6": true,
@@ -348,7 +507,8 @@
    "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/"
   ],
   "basliklar": [
-   "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'"
+   "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'",
+   "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'"
   ],
   "ts": 1796400604.0,
   "tarih": "04.12.2026 19:19"
@@ -4115,245 +4275,5 @@
   ],
   "ts": 1796232110.0,
   "tarih": "02.12.2026 21:07"
- },
- {
-  "id": "0b90331fe4b0fa8ca6c235fef375e5f1",
-  "baslik_tr": "Motive stüdyosunun Iron Man oyununun tanıtım videosu yarın yayınlanıyor",
-  "bd6": true,
-  "ozet": "EA ve geliştirici Motive ekibinin hazırladığı Marvel's Iron Man oyununun ilk tanıtım videosu yarın izleyici karşısına çıkacak. Eylül 2022'de duyurulan ve Unreal Engine 5 ile geliştirilen tek kişilik macera oyununun resmi X hesabından kısa bir teaser paylaşıldı.",
-  "link": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/ea-first-look-marvels-iron-man"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time/"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/marvel-iron-man-trailer/"
-   },
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305"
-   }
-  ],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/02/fca0f18e/marvels-iron-man-keyart-horizontal.jpg.webp",
-  "puan": 5.89,
-  "linkler": [
-   "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow",
-   "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/",
-   "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
-   "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
-   "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time/",
-   "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
-   "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
-   "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
-   "https://kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305",
-   "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more"
-  ],
-  "basliklar": [
-   "Reveal Trailer For Motive's Iron Man Game Debuts Tomorrow",
-   "Marvel’s Iron Man Game Returns to the Spotlight in First Official Teaser",
-   "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-   "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
-   "Marvel's Iron Man set for a re-reveal, 4 years after EA originally announced the game: \"For real this time\"",
-   "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
-   "Marvel's Iron Man Locks In 2027 Release With First Trailer",
-   "Marvel’s Iron Man Is Suiting Up For Its First Trailer This Week",
-   "Motive’s Iron Man Looks Pretty Sick In Its First Trailer",
-   "Marvel’s Iron Man Takes Flight In First Trailer",
-   "Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More"
-  ],
-  "ts": 1796231460.0,
-  "tarih": "02.12.2026 21:07"
- },
- {
-  "id": "82c81eb1a5a410b8a9164c7c8160d22a",
-  "baslik_tr": "MindsEye geliştiricisi Build a Rocket Boy, gizli bilgileri sızdırdığı iddiasıyla YouTuber Cyber Boi'a dava açtı",
-  "bd6": true,
-  "ozet": "MindsEye oyununun geliştiricisi Build a Rocket Boy, gizli bilgileri sızdırarak sabotaj girişiminde bulunduğu iddiasıyla YouTuber Cyber Boi'a yaklaşık 200 milyon dolar tutarında bir dava açtı. Şirket, gizli bilgilerin YouTube videolarında kullanıldığını öne sürerken, Cyber Boi bu süreçte tüm elektronik cihazlarına el konulduğunu belirtti. Stüdyo daha önce yaptığı açıklamalarda da oyununa yönelik organize bir karalama kampanyası yürütüldüğünü savunmuştu.",
-  "link": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
-  "kaynak": "Game Developer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt6951d7ce74e5f1ad/670fecc09dfaa717b23feb14/mindseye_hed.jpg?width=720&quality=80&disable=upscale",
-  "puan": 5.88,
-  "linkler": [
-   "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage"
-  ],
-  "basliklar": [
-   "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage"
-  ],
-  "ts": 1796231212.0,
-  "tarih": "02.12.2026 21:07"
- },
- {
-  "id": "ff456b6677d501c3e9d98564097d3308",
-  "baslik_tr": "Steam inceleme gecikmeleri yüzünden borç batağına giren Food Devils geliştiricisi evini satıyor",
-  "bd6": true,
-  "ozet": "Studio Daimon geliştiricisi Alfred Kamon, Steam platformundaki inceleme gecikmeleri ve yanlış etiketleme sorunları yüzünden oyunlarının çıkış momentumunu kaybettiğini açıkladı. Yaşanan bu aksaklıklar sebebiyle stüdyo seksen bin dolardan fazla borçlanırken, Kamon ekibinin maaşlarını ödeyebilmek ve stüdyoyu ayakta tutabilmek için evini satışa çıkardığını duyurdu.",
-  "link": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch"
-  ],
-  "basliklar": [
-   "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch"
-  ],
-  "ts": 1796230810.0,
-  "tarih": "02.12.2026 21:07"
- },
- {
-  "id": "3e58a7f81074adc1bad51c7da2cf7d25",
-  "baslik_tr": "Star Trek: Elite Force serisi neredeyse geri dönüyormuş",
-  "bd6": true,
-  "ozet": "Paramount ve Skydance birleşmesinden önce, Star Trek: Elite Force 2 tasarımcısı Chris Stockman'ın serinin üçüncü oyunu için çalıştığı ortaya çıktı. Raven Software ve Ritual Entertainment tarafından geliştirilen önceki oyunlar ticari açıdan başarısız olsa da, Stockman seriyi Rainbow Six tarzı ortak oynanış unsurlarıyla canlandırmak istemişti. Ancak bu girişim hayata geçmedi. Stockman, projenin yanı sıra oyunun yeniden yapımını veya VR versiyonunu yapmayı çok isteyeceğini belirtti.",
-  "link": "https://kotaku.com/star-trek-elite-force-paramount-skydance-merger-sequel-raven-2001002629",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/picard.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://kotaku.com/star-trek-elite-force-paramount-skydance-merger-sequel-raven-2001002629"
-  ],
-  "basliklar": [
-   "We Narrowly Missed Out On The Revival Of One Of Star Trek’s Best Gaming Series"
-  ],
-  "ts": 1796227257.0,
-  "tarih": "02.12.2026 19:05"
- },
- {
-  "id": "4edc98ee93cde864b1b6eea793ee04c5",
-  "baslik_tr": "The Arcade Crew, ana şirketi Dotemu bünyesine katılıyor",
-  "bd6": true,
-  "ozet": "Fransız oyun şirketi Dotemu, bağımsız oyun etiketi The Arcade Crew'u ana şirketin portföyüne dahil ediyor. Bu birleşme sayesinde hiçbir çalışan işini kaybetmeyecek ve tüm yeni oyunlar Dotemu markası altında yayınlanacak. Şirket yöneticileri, bu adımla birlikte bağımsız yapımların daha geniş bir oyuncu kitlesine ulaşmasını hedefliyor.",
-  "link": "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/arcade-crew.png?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown"
-  ],
-  "basliklar": [
-   "Drop Duchy publisher The Arcade Crew folds into parent Dotemu to \"benefit from the large audience Dotemu has grown\""
-  ],
-  "ts": 1796227200.0,
-  "tarih": "02.12.2026 19:06"
- },
- {
-  "id": "0f54d6cdcf604f69dbf87f38a28592de",
-  "baslik_tr": "GamesRadar+ sitesi kasım ayının en iyi oyuncu kliplerini derledi",
-  "bd6": true,
-  "ozet": "GamesRadar+ ekibi, kasım ayında oyuncuların gönderdiği en eğlenceli ve tuhaf anları üç dakikalık bir videoda bir araya getirdi. Oyuncular istedikleri yapımın klipsini göndererek aylık çekilişte hediye çeki kazanma şansı yakalıyor.",
-  "link": "https://www.gamesradar.com/games/replay-round-up-9-living-in-a-bin-link-dies-a-death-cod-loadouts-are-out-to-get-you-and-more/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/F9yMqGSEFoV5kE2nFpZtRi-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/replay-round-up-9-living-in-a-bin-link-dies-a-death-cod-loadouts-are-out-to-get-you-and-more/"
-  ],
-  "basliklar": [
-   "Replay Round Up #9"
-  ],
-  "ts": 1796227200.0,
-  "tarih": "02.12.2026 19:06"
- },
- {
-  "id": "8ee9c819017e8bfd9a8733aaa148f352",
-  "baslik_tr": "Tartışmalı korku oyunu Horses, çıkış yıl dönümüne özel bir sürümle GOG platformunda yerini aldı",
-  "bd6": true,
-  "ozet": "Steam ve Epic Games mağazalarından satış onay alamayan korku oyunu Horses, birinci yıl dönümünü yeni bir sürümle kutluyor. Gözden kaçan detayların yer aldığı destekçi paketinin de eklendiği Anniversary Edition, GOG platformu üzerinden oyunculara sunuldu. Yapımcı stüdyo Santa Ragione, oyunun satış rakamlarının 36 bini aştığını açıkladı. Öte yandan GOG, oyunun gelecekteki sistemlerle uyumlu kalmasını sağlayacak koruma programına Horses yapımını da dâhil etti.",
-  "link": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/the-horse-horror-game-banned-from-steam-is-still-on-its-way-to-making-its-budget-back-2001002647"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/horses-review-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
-   "https://kotaku.com/the-horse-horror-game-banned-from-steam-is-still-on-its-way-to-making-its-budget-back-2001002647"
-  ],
-  "basliklar": [
-   "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
-   "The Horse Horror Game Banned From Steam Is Still On Its Way To Making Its Budget Back"
-  ],
-  "ts": 1796227110.0,
-  "tarih": "02.12.2026 19:06"
- },
- {
-  "id": "d5c98742380cd69f54c6e5e7177ce33c",
-  "baslik_tr": "State of Decay 3 oyununun erken erişim çıkış tarihi açıklandı",
-  "bd6": true,
-  "ozet": "Xbox stüdyolarından ayrılan Undead Labs tarafından geliştirilen State of Decay 3 oyununun erken erişim çıkış tarihi duyuruldu. Secret Mode'un yayımcılığını üstleneceği yapım, 2 Mart 2027 tarihinde Steam ve Xbox PC Gaming Preview platformlarında oyuncularla buluşacak.",
-  "link": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/state-of-decay-3-new-publisher-early-access-release-date-announced/"
-   },
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
-   },
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/02/state-of-decay-3-gets-a-march-early-access-launch-date"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/survival-horror/state-of-decay-3-lives-launching-in-early-access-on-steam-and-xbox-in-march-as-devs-promise-regular-significant-updates/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/28xGPbRvCYzWc8PecC6P5j-1920-80.png",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
-   "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
-   "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
-   "https://www.polygon.com/state-of-decay-3-new-publisher-early-access-release-date-announced/",
-   "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
-   "https://gameinformer.com/2026/12/02/state-of-decay-3-gets-a-march-early-access-launch-date",
-   "https://www.gamesradar.com/games/survival-horror/state-of-decay-3-lives-launching-in-early-access-on-steam-and-xbox-in-march-as-devs-promise-regular-significant-updates/"
-  ],
-  "basliklar": [
-   "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
-   "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-   "State of Decay 3: New Publisher and Early Access Launch Date Announced",
-   "State of Decay 3 Officially Saved After Being Cut From Xbox",
-   "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
-   "State Of Decay 3 Gets A March Early Access Launch Date",
-   "State of Decay 3 lives, launching in early access in March with \"regular, significant updates\""
-  ],
-  "ts": 1796226956.0,
-  "tarih": "02.12.2026 19:06"
  }
 ]
