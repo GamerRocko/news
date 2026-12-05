@@ -1,5 +1,62 @@
 [
  {
+  "id": "4b404cf31d6a92c1b6dc5c3042e46dea",
+  "baslik_tr": "Power Rangers: Battle for the Grid, Steam'den kaldırılıyor ve çevrim içi servisleri kapanıyor",
+  "bd6": true,
+  "ozet": "NWay Inc tarafından geliştirilen dövüş oyunu Power Rangers: Battle for the Grid dijital mağazalardan kaldırılıyor. Yapılan açıklamaya göre oyunun çevrim içi servisleri bu ayın sonunda sonlandırılacak. Temel oyun ile birlikte tüm indirilebilir içerikler de mağazalardan çekilecek. Oyunu daha önceden satın alan kullanıcılar çevrim dışı ilerlemelerini koruyabilecek.",
+  "link": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/"
+  ],
+  "basliklar": [
+   "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
+  ],
+  "ts": 1796485014.0,
+  "tarih": "05.12.2026 19:06"
+ },
+ {
+  "id": "c7e2097e35d1a409d66dc479db909004",
+  "baslik_tr": "Amazon ayrılığının ardından büyük bir yenilenme sürecine giren Lost Ark Part 2 duyuruldu",
+  "bd6": true,
+  "ozet": "Smilegate geliştiriciliğini üstlendiği Lost Ark oyunu için kapsamlı bir yenilenme paketi olan Lost Ark Part 2 duyuruldu. Amazon Game Studios ile yolların ayrılmasından bu yana geçen dört ayın ardından ekip; ekipman, gelişim, savaş istatistikleri ve beceri sistemlerinde büyük değişiklikler yapacak. Güncellemeyle birlikte kalite sistemi kaldırılırken, ortak depoda kullanılabilen mücevherler ve ortak sıralamaya sahip ticaret becerileri gibi yenilikler getirilecek. Henüz kesin bir çıkış tarihi açıklanmayan güncelleme hazırlıkları kapsamında Powerpass satışları 16 Aralık Çarşamba günü sonlandırılacak.",
+  "link": "https://www.pcgamesn.com/lost-ark/part-2-update",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/lost-ark-part-2-update-new-progression-gear-overhaul-smilegate-mmo-arpg.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.pcgamesn.com/lost-ark/part-2-update"
+  ],
+  "basliklar": [
+   "Four months after splitting from Amazon, Lost Ark is getting a major redesign"
+  ],
+  "ts": 1796484123.0,
+  "tarih": "05.12.2026 19:06"
+ },
+ {
+  "id": "7175bf37bc4da4bc0fa06176fa001b5e",
+  "baslik_tr": "İnternete sızan Marvel's Iron Man duyurusu The Game Awards programından çıkarıldı",
+  "bd6": true,
+  "ozet": "EA Motive tarafından geliştirilen Marvel's Iron Man oyununun tanıtımı, ağustos ayında internete sızdırıldığı için The Game Awards etkinliğinden çıkarıldı. Yaşanan bu sızıntı sonrası EA, pazarlama planlarını değiştirerek oyunun ilk oynanış gösterimini 2027 yılının ocak ayına erteledi.",
+  "link": "https://www.polygon.com/iron-man-not-in-game-awards/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
+  "puan": 5.82,
+  "linkler": [
+   "https://www.polygon.com/iron-man-not-in-game-awards/"
+  ],
+  "basliklar": [
+   "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards"
+  ],
+  "ts": 1796481452.0,
+  "tarih": "05.12.2026 19:06"
+ },
+ {
   "id": "af35db49d43247180c53f27538769fc4",
   "baslik_tr": "Nightdive Studios, telif engeli nedeniyle Thief remaster sürümüne popüler modu ekleyemedi",
   "bd6": true,
@@ -329,14 +386,21 @@
   "ozet": "GTA 6 oyununda Brian Heder karakterini seslendiren Emmy ödüllü oyuncu Stephen Root, yapım için 15 bin satırlık ek diyalog kaydettiğini açıkladı. The Today Show programına konuk olan oyuncu, oyunun açık dünyasındaki farklı senaryolar ve oyuncu etkileşimleri nedeniyle bu kadar çok repliğe ihtiyaç duyulduğunu belirtti. Karakteriyle oyunda telefonla konuşmanın garip bir deneyim olacağını ifade eden Root, henüz oyunu oynamadığını ancak basın turu bittikten sonra oğluyla birlikte oynayacağını söyledi.",
   "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
   "puan": 5.75,
   "linkler": [
-   "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
+   "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+   "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
   ],
   "basliklar": [
-   "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
+   "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+   "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian"
   ],
   "ts": 1796429194.0,
   "tarih": "05.12.2026 05:06"
@@ -711,14 +775,21 @@
   "ozet": "Rockstar, GTA 6 oyununun gizli geliştirme materyallerini, eskizlerini ve dahili belgelerini içeren sabit diski Fransa Ulusal Kütüphanesi'ne bağışladı. 2027 yılının başından itibaren yalnızca araştırmacıların erişimine açılacak olan bu dijital arşiv, stüdyonun yapım sürecinin baştan sona incelenmesini sağlayacak.",
   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/gta-6-national-library-of-france-archive/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg",
   "puan": 5.75,
   "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+   "https://www.polygon.com/gta-6-national-library-of-france-archive/"
   ],
   "basliklar": [
-   "GTA 6 development archives will be preserved at the National Library of France"
+   "GTA 6 development archives will be preserved at the National Library of France",
+   "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way"
   ],
   "ts": 1796414844.0,
   "tarih": "05.12.2026 01:07"
@@ -4158,71 +4229,5 @@
   ],
   "ts": 1796246966.0,
   "tarih": "03.12.2026 07:05"
- },
- {
-  "id": "abc5063febc11a0065f123cb1fbee218",
-  "baslik_tr": "Grand Theft Auto 6 oyununda yer alan Carly Rae Jepsen şarkısının hikayesi",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 oyununda yer almasıyla yeniden popülerleşen Carly Rae Jepsen'ın Run Away With Me şarkısının geçmişi ve yapım aşaması detaylandırıldı. Şarkıcı, eserin ortaya çıkış sürecini ve ilk stüdyo seanslarını anlattı. Sanatçı, oyunun çıkışından sonra yaşanan bu gelişmenin kendisini çok şaşırttığını ve mutlu ettiğini belirtti.",
-  "link": "https://gameinformer.com/2026/12/02/grand-theft-auto-vi-carly-rae-jepsen-knew-run-away-with-me-was-something-special-more",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/11/30/f7db7eb3/gta_vi_2.jpg.webp",
-  "puan": 4.55,
-  "linkler": [
-   "https://gameinformer.com/2026/12/02/grand-theft-auto-vi-carly-rae-jepsen-knew-run-away-with-me-was-something-special-more",
-   "https://gameinformer.com/2026/12/04/grand-theft-auto-vi-watch-carly-rae-jepsen-play-through-the-amazing-run-away-with-me"
-  ],
-  "basliklar": [
-   "Grand Theft Auto VI: Carly Rae Jepsen Knew 'Run Away With Me' Was Something Special More Than A Decade Ago",
-   "Grand Theft Auto VI: Watch Carly Rae Jepsen Play Through The Amazing 'Run Away With Me' Scene"
-  ],
-  "ts": 1796229060.0,
-  "tarih": "03.12.2026 07:06"
- },
- {
-  "id": "5a430930f1a64acb6847fd7d2d4a0c4c",
-  "baslik_tr": "Yapılan bir araştırmaya göre bilgisayar oyuncularının çoğunluğu Steam'in tekel olduğunu düşünüyor",
-  "bd6": true,
-  "ozet": "Rokky tarafından yürütülen yeni bir araştırmaya göre bilgisayar oyuncularının yüzde altmış biri Steam'in bir tekel olduğunu düşünüyor. Buna rağmen oyuncuların büyük bir kısmı platformun sunduğu deneyimden ve indirimlerin kalitesinden memnuniyet duyuyor. Katılımcıların önemli bir kesimi mağazanın komisyon oranını olumsuz bulsa da genel olarak platforma karşı olumlu yaklaşıyor.",
-  "link": "https://www.gamesradar.com/games/most-pc-gamers-think-steam-is-a-monopoly-survey-finds-but-they-love-valves-store-anyway/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/enbobycQ24da3pW2SzJcVe-1920-80.jpg",
-  "puan": 4.54,
-  "linkler": [
-   "https://www.gamesradar.com/games/most-pc-gamers-think-steam-is-a-monopoly-survey-finds-but-they-love-valves-store-anyway/"
-  ],
-  "basliklar": [
-   "Most PC gamers think Steam is a monopoly, survey finds – but they love Valve's store anyway"
-  ],
-  "ts": 1796228574.0,
-  "tarih": "03.12.2026 07:06"
- },
- {
-  "id": "2f7b29b9002252946e71c7608c862d08",
-  "baslik_tr": "Pokopia oyununun yeni eklentisi için Galcremie karakteri detaylandırıldı",
-  "bd6": true,
-  "ozet": "Pokopia oyununun ikinci indirilebilir içeriği olan Dazzling Decorations için yeni bir fragman yayınlandı. 9 Aralık tarihinde çıkış yapacak olan güncelleme, oyuna Galcremie karakterini, aksesuarları, fotoğraf sahnelerini ve yeni görevleri dahil ediyor. Ayrıca aynı gün tüm oyuncular için etiket özelleştirme, serbest kamera açıları, eşya arama özelliği ve Delibird hediye takası etkinliği gibi yenilikler içeren ücretsiz bir güncelleme de sunulacak.",
-  "link": "https://gameinformer.com/2026/12/02/new-pokemon-galcremie-reveals-gameplay-details-about-pokopias-dazzling-decorations-dlc",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/pokemon-pokopia-alcremie-galcremie-dazzling-decorations-expansion-2001002636"
-   }
-  ],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/02/2365f813/pokemon_pokopia_expansion_pass-part_2_dazzling_decorations_galcremie_debut_reveal_1-30_screenshot.jpg.webp",
-  "puan": 4.52,
-  "linkler": [
-   "https://gameinformer.com/2026/12/02/new-pokemon-galcremie-reveals-gameplay-details-about-pokopias-dazzling-decorations-dlc",
-   "https://kotaku.com/pokemon-pokopia-alcremie-galcremie-dazzling-decorations-expansion-2001002636"
-  ],
-  "basliklar": [
-   "New Pokémon Galcremie Reveals Gameplay Details About Pokopia's Dazzling Decorations DLC",
-   "Pokémon Pokopia’s DLC Introduces A New Pokémon Form That Serves Even In The Post-Apocalypse"
-  ],
-  "ts": 1796228040.0,
-  "tarih": "03.12.2026 07:06"
  }
 ]
