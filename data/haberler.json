@@ -1,5 +1,62 @@
 [
  {
+  "id": "6b03e46d91c271c9edf8f6784721cd60",
+  "baslik_tr": "Thief remaster sürümünde Steam Workshop harici hayran yapımı görevleri kurma rehberi",
+  "bd6": true,
+  "ozet": "Thief: The Dark Project Remastered sürümünde Steam Workshop desteği dışındaki hayran görevlerini oynamak için dosyaların zip formatına getirilmesi gerekiyor. İndirilen mod dosyaları arşivden çıkarıldıktan sonra 7-zip kullanılarak zip formatında sıkıştırılmalı ve oyunun kurulum klasöründeki FMs dizinine atılmalıdır. Bu işlemin ardından özel görevler oyun içerisindeki kampanyalar menüsünden seçilerek oynanabilir hale gelmektedir.",
+  "link": "https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/2329FTLAC25YtiQ62QYB2Q-1920-80.jpg",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.pcgamer.com/games/fps/how-to-install-fan-missions-in-thief-remastered-with-or-without-steam-workshop/"
+  ],
+  "basliklar": [
+   "How to install fan missions in Thief Remastered, with or without Steam Workshop"
+  ],
+  "ts": 1796496527.0,
+  "tarih": "05.12.2026 22:28"
+ },
+ {
+  "id": "bdcaaae8c1b843b7511ea60fc5a86c5f",
+  "baslik_tr": "Paradox stüdyosunun Victoria 3 için duyurduğu yeni eklenti Century of Strife Çin'i modernize etmeyi amaçlıyor",
+  "bd6": true,
+  "ozet": "Paradox Interactive, büyük strateji oyunu Victoria 3 için hazırlanan yeni Çin odaklı eklenti paketi Century of Strife'ı duyurdu. Oyuncuların Qing Hanedanı dönemindeki iç karışıklıklar, dış baskılar ve reform süreçleriyle mücadele edeceği eklenti 11 Mart Perşembe günü çıkacak. Ayrıca temel oyun için 1.16 numaralı ücretsiz güncelleme de eklentiyle birlikte yayınlanacak.",
+  "link": "https://www.pcgamesn.com/victoria-3/dlc-century-of-strife-release-date",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/victoria-3-dlc-century-of-strife-release-date-paradox-grand-strategy-game.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.pcgamesn.com/victoria-3/dlc-century-of-strife-release-date"
+  ],
+  "basliklar": [
+   "Paradox's next Victoria 3 DLC tasks you with modernizing China through industrial and political revolution"
+  ],
+  "ts": 1796494703.0,
+  "tarih": "05.12.2026 22:28"
+ },
+ {
+  "id": "82cab2113a7eba72e117b4c6aabce576",
+  "baslik_tr": "Epic Games yeni oynanış değişiklikleriyle Fortnite Infinite'i duyurdu",
+  "bd6": true,
+  "ozet": "Epic Games, popüler çok oyunculu yapımı için yılların en büyük oynanış değişimlerini getirecek olan Fortnite Infinite dönemini duyurdu. Çıkış fragmanı, oyuncuların bir savaşı kazandıktan sonra mevcut teçhizatlarıyla doğrudan yeni bir maça atlayabileceği serideki yenilikleri gözler önüne serdi. Yeni haritada ayrıca yeni silahlar, birinci şahıs modu seçeneği ve duvara tırmanmayı sağlayan robot kol ekipmanları yer alıyor.",
+  "link": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png",
+  "puan": 5.66,
+  "linkler": [
+   "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer"
+  ],
+  "basliklar": [
+   "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer"
+  ],
+  "ts": 1796489154.0,
+  "tarih": "05.12.2026 22:28"
+ },
+ {
   "id": "f5f23ba24eab69bf53f6f0f1e30e22c1",
   "baslik_tr": "Deus Ex: Invisible War yapımcıları konsol kısıtlamaları yüzünden büyük seviyeleri feda etmek zorunda kalmış",
   "bd6": true,
@@ -4165,69 +4222,5 @@
   ],
   "ts": 1796225388.0,
   "tarih": "03.12.2026 08:29"
- },
- {
-  "id": "ca5a8a613d3d993c975c5b9d06e68cc1",
-  "baslik_tr": "Undead Labs geliştiricileri Microsoft ayrılığı ve State of Decay 3 sürecini anlattı",
-  "bd6": true,
-  "ozet": "Undead Labs stüdyo liderleri, Microsoft'tan ayrılma sürecini, yeni yayıncı arayışlarını ve State of Decay 3 projesindeki son durumu paylaştı. Stüdyo ekibi, belirsizlik döneminde bile şeffaf bir iletişim kurarak oyun geliştirmeye odaklandı ve sonunda Secret Mode ile anlaştı.",
-  "link": "https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
-   }
-  ],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/11/18/sod3-1-1795038898468.jpg",
-  "puan": 4.19,
-  "linkler": [
-   "https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
-   "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
-  ],
-  "basliklar": [
-   "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
-   "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date"
-  ],
-  "ts": 1796223660.0,
-  "tarih": "03.12.2026 08:30"
- },
- {
-  "id": "b035a34590b9458370406a8a9226270c",
-  "baslik_tr": "GTA 6 oyununda yolları kapatmanın sonuçları test edildi",
-  "bd6": true,
-  "ozet": "Bir oyuncu, GTA 6 haritasındaki Leonida bölgesinde yer alan ana otoyolu bir tırla kapatarak trafiğin akışını engelledi. Yaklaşık bir saat süren deneyde, NPC sürücülerinin önceki oyunlara kıyasla şaşırtıcı derecede sakin kaldığı ve büyük kazaların yaşanmadığı görüldü. Oyuncunun paylaştığı video kesintiye uğrasa da, oyun dünyasının farklı bölgelerinde bu tür ablukalara sürücülerin nasıl tepki vereceği henüz bilinmiyor.",
-  "link": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 4.19,
-  "linkler": [
-   "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction"
-  ],
-  "basliklar": [
-   "What happens if you block the roads in GTA 6? Someone has decided to find out"
-  ],
-  "ts": 1796223600.0,
-  "tarih": "03.12.2026 08:30"
- },
- {
-  "id": "0e2e0173304f64730027fe42dfaa5682",
-  "baslik_tr": "Final Fantasy 14 oyuncuları avrupa ve kuzey amerika arasında buluşturuyor",
-  "bd6": true,
-  "ozet": "Square Enix, Final Fantasy 14 için avrupa ve kuzey amerika veri merkezleri arasında geçici bölgeler arası seyahat özelliğini başlattı. Oyuncuların farklı kültürleri deneyimlemesini sağlayan bu hamle, şubat ayındaki yoğunluğu azaltmayı amaçlıyor. Geri bildirimlerin olumlu olması durumunda bu özelliğin kalıcı hale getirilmesi değerlendiriliyor.",
-  "link": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/3qwcRy87A2yFXxdhA74TK6-1920-80.jpg",
-  "puan": 4.18,
-  "linkler": [
-   "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/"
-  ],
-  "basliklar": [
-   "Final Fantasy 14 has brought Americans and Europeans together, and it's off to a surprisingly great start"
-  ],
-  "ts": 1796223275.0,
-  "tarih": "03.12.2026 08:30"
  }
 ]
