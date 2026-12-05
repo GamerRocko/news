@@ -1,5 +1,24 @@
 [
  {
+  "id": "bea05d2686166388dc96248b56f22760",
+  "baslik_tr": "World of Warcraft Forever için yayınlanan yeni yama notlarında avcılar zayıflatıldı",
+  "bd6": true,
+  "ozet": "Blizzard, World of Warcraft Forever için yama notlarını yayınladı ve sınıflarda denge değişikliklerine gitti. İlk baskınlar öncesinde hazırlanan güncellemede avcılar güç kaybı yaşarken; hırsızlar, şamanlar ve rahipler güçlendirildi. Druid ile Paladin sınıflarında ise tehdit ayarlamaları yapıldı.",
+  "link": "https://www.pcgamesn.com/world-of-warcraft/forever-patch-notes-class-tuning-hunter-nerfs",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-patch-notes-december-7-class-tuning-balance-changes-blizzard-mmorpg.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.pcgamesn.com/world-of-warcraft/forever-patch-notes-class-tuning-hunter-nerfs"
+  ],
+  "basliklar": [
+   "Hunters fall in huge new World of Warcraft Forever patch notes, as Blizzard boosts Rogues, Shamans, and Priests"
+  ],
+  "ts": 1796469778.0,
+  "tarih": "05.12.2026 15:05"
+ },
+ {
   "id": "a0604c324acdd1f346e73a3c1040be21",
   "baslik_tr": "Geliştirici değiştiren ve süresiz ertelenen Prison Architect 2 için yeni çıkış dönemi açıklandı",
   "bd6": true,
@@ -4224,32 +4243,6 @@
    "Valve devs had to tell Gabe Newell it was a bad idea to sell a real Counter-Strike knife"
   ],
   "ts": 1796258842.0,
-  "tarih": "03.12.2026 05:06"
- },
- {
-  "id": "5296464ba0c6a21d8febec6b3c9400d8",
-  "baslik_tr": "Eski id Software geliştiricileri, Xbox işten çıkarmalarının kendilerini çok sarstığını belirtti",
-  "bd6": true,
-  "ozet": "Xbox'ın temmuz ayında gerçekleştirdiği işten çıkarmalar sırasında id Software stüdyosundan ayrılmak zorunda kalan eski çalışanlar, yaşananların kendileri için tamamen beklenmedik olduğunu ifade etti. Küçük ekip yapılarına güvenen geliştiriciler, sürecin kendilerini derinden sarstığını ve duygusal açıdan çok zor bir gün geçirdiklerini paylaştı. Yaşanan bu gelişmelerin ardından bazı eski çalışanlar Hidden Horses adında yeni bir stüdyo kurarak Danger Pay adlı oyun üzerinde çalışmaya başladıklarını duyurdu.",
-  "link": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [
-   {
-    "ad": "VGC",
-    "link": "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/"
-   }
-  ],
-  "gorsel": "https://assets-prd.ignimgs.com/2025/03/26/doomthedarkages-interview-blogroll-1742952635312.jpg",
-  "puan": 5.76,
-  "linkler": [
-   "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
-   "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/"
-  ],
-  "basliklar": [
-   "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
-   "Former id Software devs say Xbox’s layoffs were ‘just shocking’ because it was a lean studio with ‘nowhere to cut’"
-  ],
-  "ts": 1796256689.0,
   "tarih": "03.12.2026 05:06"
  }
 ]
