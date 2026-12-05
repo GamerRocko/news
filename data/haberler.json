@@ -44,14 +44,21 @@
   "ozet": "Epic Games, popüler çok oyunculu yapımı için yılların en büyük oynanış değişimlerini getirecek olan Fortnite Infinite dönemini duyurdu. Çıkış fragmanı, oyuncuların bir savaşı kazandıktan sonra mevcut teçhizatlarıyla doğrudan yeni bir maça atlayabileceği serideki yenilikleri gözler önüne serdi. Yeni haritada ayrıca yeni silahlar, birinci şahıs modu seçeneği ve duvara tırmanmayı sağlayan robot kol ekipmanları yer alıyor.",
   "link": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png",
   "puan": 5.66,
   "linkler": [
-   "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer"
+   "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+   "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/"
   ],
   "basliklar": [
-   "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer"
+   "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+   "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system"
   ],
   "ts": 1796489154.0,
   "tarih": "05.12.2026 22:28"
