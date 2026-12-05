@@ -1,5 +1,43 @@
 [
  {
+  "id": "066da1a346c5c30ee177ddc451073d43",
+  "baslik_tr": "Thief: The Tarnished Mirror eş yönetmeni seriye devam etmenin tarif edilemez bir ayrıcalık olduğunu söyledi",
+  "bd6": true,
+  "ozet": "Thief: The Tarnished Mirror eş yönetmeni Romain Barrilliot, en sevdiği oyun serisine resmi olarak katkıda bulunmanın kelimelerle anlatılamayacak bir ayrıcalık olduğunu belirtti. Orijinal ekibin seslendirme sanatçılarıyla çalışmanın süreci çok daha anlamlı kıldığını belirten geliştiriciler, serinin mirasına sadık kalmayı en önemli öncelik olarak gördüklerini ifade etti.",
+  "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/eZhzZ6cdkNbbu4wEmkrJrP-1920-80.png",
+  "puan": 5.87,
+  "linkler": [
+   "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/"
+  ],
+  "basliklar": [
+   "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'"
+  ],
+  "ts": 1796504534.0,
+  "tarih": "06.12.2026 01:06"
+ },
+ {
+  "id": "0753380a02068813d80bd4d505d0b83b",
+  "baslik_tr": "Nightdive ve Feuillade ekipleri Thief remaster sürümünde seviye tasarımlarını neden değiştirmediklerini açıkladı",
+  "bd6": true,
+  "ozet": "Nightdive Studios ve Feuillade Industries ekipleri, Thief remaster projesinde orijinal seviyelerin yapısını değiştirmekten kaçındıklarını belirtti. Geliştiriciler, temel düzeni bozmadan sadece hata düzeltmeleri, ışıklandırma iyileştirmeleri ve küçük yaşam kalitesi dokunuşları yaptıklarını ifade etti.",
+  "link": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/25r6uBnKjH5EF2v5CMgju4-1920-80.jpg",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/"
+  ],
+  "basliklar": [
+   "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'"
+  ],
+  "ts": 1796503588.0,
+  "tarih": "06.12.2026 01:06"
+ },
+ {
   "id": "6b03e46d91c271c9edf8f6784721cd60",
   "baslik_tr": "Thief remaster sürümünde Steam Workshop harici hayran yapımı görevleri kurma rehberi",
   "bd6": true,
@@ -54,11 +92,13 @@
   "puan": 5.66,
   "linkler": [
    "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
-   "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/"
+   "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
+   "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more"
   ],
   "basliklar": [
    "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
-   "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system"
+   "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system",
+   "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More"
   ],
   "ts": 1796489154.0,
   "tarih": "05.12.2026 22:28"
@@ -4191,43 +4231,5 @@
   ],
   "ts": 1796207390.0,
   "tarih": "03.12.2026 09:07"
- },
- {
-  "id": "9f52098d8da86c4e8e8d7a80cb138409",
-  "baslik_tr": "Paradox, isveç'teki çalışanları için gönüllü kıdem tazminatı programı başlattı",
-  "bd6": true,
-  "ozet": "Crusader Kings ve Cities: Skylines oyunlarının yayımcısı Paradox Interactive, İsveç'teki çalışanlarına gönüllü kıdem tazminatı programı sunarak maliyetleri gözden geçirdiğini duyurdu. Şirket mali açıdan iyi durumda görünse de nakit akışındaki düşüş ve maliyet azaltma çalışmaları nedeniyle bu adıma başvurdu. Program için başvurular 15 Ocak ile 1 Şubat 2027 tarihleri arasında yapılacak.",
-  "link": "https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 3.53,
-  "linkler": [
-   "https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program"
-  ],
-  "basliklar": [
-   "Despite seemingly healthy margins, Crusader Kings pub Paradox are trying out quiet layoffs by offering Swedish staff a \"voluntary severance program\""
-  ],
-  "ts": 1796206830.0,
-  "tarih": "03.12.2026 09:07"
- },
- {
-  "id": "a7f9f04a352e20c1b6b227fcaa2cce17",
-  "baslik_tr": "Henüz duyurulmayan Xbox Elite Series 3 kontrolcüsü bir kez daha sızdırıldı",
-  "bd6": true,
-  "ozet": "Henüz resmi olarak duyurulmayan Xbox Elite Series 3 kontrolcüsü, Facebook üzerinden tekrar sızdırıldı. Washington'daki Microsoft kampüsüne yakın bir bölgede yaşayan kullanıcılar, \"Satılık Değildir\" ibareli prototip sürümleri paylaştı. Yeni kontrolcüde LED ekran, çıkarılabilir ön panel, geliştirilmiş titreşim motorları ve alt kısımda iki kaydırma tekerleği yer alıyor. Microsoft ise cihazın varlığını henüz doğrulamadı.",
-  "link": "https://www.polygon.com/xbox-elite-series-3-controller-leak/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_2tb-galaxy-black-special-edition_16x9_03_notext-1.jpg",
-  "puan": 4.25,
-  "linkler": [
-   "https://www.polygon.com/xbox-elite-series-3-controller-leak/"
-  ],
-  "basliklar": [
-   "Xbox’s New Hardware Seemingly Leaks on Facebook Marketplace"
-  ],
-  "ts": 1796225388.0,
-  "tarih": "03.12.2026 08:29"
  }
 ]
