@@ -1,5 +1,24 @@
 [
  {
+  "id": "0f6f72081aec4e250d19594aa20357f2",
+  "baslik_tr": "Ed Boon, yeni Mortal Kombat oyununun yeniden başlatma olmayacağını doğruladı",
+  "bd6": true,
+  "ozet": "NetherRealm Studios ortak yaratıcısı Ed Boon, serinin sıradaki oyununun yeni bir yeniden başlatma olmayacağını sosyal medyadan duyurdu. Oyuncular yeni yapımın bir devam hikayesi olacağını öğrenirken, stüdyonun son oyunu Mortal Kombat 1'in satışlarının 9,5 milyona ulaştığı açıklandı.",
+  "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
+  "puan": 5.75,
+  "linkler": [
+   "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors"
+  ],
+  "basliklar": [
+   "Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
+  ],
+  "ts": 1796537185.0,
+  "tarih": "06.12.2026 11:05"
+ },
+ {
   "id": "fbf2074abe464f6a5f638dfedc7dc945",
   "baslik_tr": "Overwatch oyununun yeni dedektif kahramanı Hudson tanıtıldı",
   "bd6": true,
@@ -4218,24 +4237,5 @@
   ],
   "ts": 1796220954.0,
   "tarih": "03.12.2026 09:05"
- },
- {
-  "id": "e735229a190ee16481ec85e0bf48a2b2",
-  "baslik_tr": "Intel, yeni Nova Lake işlemcileri için Core Ultra Series 4 ön tanıtımını paylaştı",
-  "bd6": true,
-  "ozet": "Intel, masaüstü ve dizüstü bilgisayarlar için geliştirilen yeni Nova Lake mimarisine sahip Core Ultra Series 4 işlemcileri için kısa bir ön tanıtım paylaştı. Şirketin bu yeni seriyi ocak ayında düzenlenecek CES 2027 fuarında detaylı şekilde tanıtması bekleniyor. Yeni işlemcilerin AMD'nin X3D modellerine benzer büyük bir önbellek teknolojisiyle gelebileceği konuşuluyor.",
-  "link": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/PMoa2WGKet4vA7bkuGN6EA-1920-80.jpg",
-  "puan": 4.0,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
-  ],
-  "basliklar": [
-   "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27"
-  ],
-  "ts": 1796220434.0,
-  "tarih": "03.12.2026 09:06"
  }
 ]
