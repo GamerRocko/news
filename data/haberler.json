@@ -1,5 +1,43 @@
 [
  {
+  "id": "14388c72cecd98c200278d5f168d1ede",
+  "baslik_tr": "Bethesda, kanser hastası hayranını stüdyosunda ağırlayarak The Elder Scrolls 6: Sentinel oyununu erken oynattı",
+  "bd6": true,
+  "ozet": "Kanser hastası bir hayran, Bethesda stüdyolarını ziyaret ederek The Elder Scrolls 6: Sentinel oyununun erken bir sürümünü oynama fırsatı buldu. Stüdyoda Todd Howard ile de bir araya gelen hayran, oyun geliştirme ekibinin projeye büyük bir tutkuyla yaklaştığını belirtti.",
+  "link": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/"
+  ],
+  "basliklar": [
+   "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time"
+  ],
+  "ts": 1796558528.0,
+  "tarih": "06.12.2026 15:05"
+ },
+ {
+  "id": "ffa08dca105dd0b1d0b1ccf728321123",
+  "baslik_tr": "World of Warcraft Forever geliştiricileri akın mekaniklerini ve yeni dersleri tartışıyor",
+  "bd6": true,
+  "ozet": "World of Warcraft Forever geliştiricileri, Season of Discovery döneminden çıkarılan dersleri ve yeni akın mekaniklerinin tasarım süreçlerini paylaştı. Ekip, yeni çıkacak üç akın için oyunculara sürpriz bozulmaması adına test sunucusunun kullanılmayacağını ve dahili test ekibinden yararlanılacağını belirtti.",
+  "link": "https://www.pcgamesn.com/world-of-warcraft/forever-podcast-raid-design-season-of-discovery",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/world-of-warcraft-forever-podcast-raid-design-blizzard-mmorpg.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.pcgamesn.com/world-of-warcraft/forever-podcast-raid-design-season-of-discovery"
+  ],
+  "basliklar": [
+   "World of Warcraft Forever devs discuss raid mechanics, and the lessons learned from the MMORPG's Season of Discovery"
+  ],
+  "ts": 1796557173.0,
+  "tarih": "06.12.2026 15:06"
+ },
+ {
   "id": "0f6f72081aec4e250d19594aa20357f2",
   "baslik_tr": "Ed Boon, yeni Mortal Kombat oyununun yeniden başlatma olmayacağını doğruladı",
   "bd6": true,
@@ -671,17 +709,23 @@
    {
     "ad": "GamesRadar",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
   "puan": 5.75,
   "linkler": [
    "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-   "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
+   "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+   "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/"
   ],
   "basliklar": [
    "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-   "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian"
+   "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+   "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'"
   ],
   "ts": 1796429194.0,
   "tarih": "05.12.2026 05:06"
@@ -4199,43 +4243,5 @@
   ],
   "ts": 1796295763.0,
   "tarih": "03.12.2026 15:07"
- },
- {
-  "id": "2fcb9c91d1635806e6dfc04754b469ca",
-  "baslik_tr": "13B Productions tarafından geliştirilen halka dünya strateji oyunu Arc of Icarus duyuruldu",
-  "bd6": true,
-  "ozet": "13B Productions, oyuncuların kavurucu sıcak ile buzlu kıyamet arasındaki dar bir yeşil alanda kabilelerini sürekli hareket ettirerek hayatta kalmaya çalışacağı yeni bilim kurgu strateji ve koloni inşa oyunu Arc of Icarus'u duyurdu. Piksel sanat tarzına sahip yapımda oyuncular, dönen bir halka dünya üzerinde kaynak toplayacak, binalar inşa edecek ve halklarını geliştirerek 2027 yılında çıkış yapması beklenen bu macérada geleceğe taşıyacaklar.",
-  "link": "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse"
-  ],
-  "basliklar": [
-   "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse"
-  ],
-  "ts": 1796295670.0,
-  "tarih": "03.12.2026 15:07"
- },
- {
-  "id": "99dfe99430a1bdac3a835afda8ccc29e",
-  "baslik_tr": "Take-Two, gayriresmi GTA 6 PC port projeleri için GitHub'da yeni kaldırma talepleri başlattı",
-  "bd6": true,
-  "ozet": "Take-Two, gayriresmi GTA 6 PC port projelerine karşı yasal adımlarını hızlandırdı ve GitHub'a çok sayıda DMCA bildirimi gönderdi. Şirketin talepleri doğrultusunda yaklaşık 7.900 depo çevrimdışı bırakıldı. İnternete sızdırılan Xbox ve PlayStation 5 sürümlerini temel alan bu projeler, yapay zeka destekli ev yapımı port çalışmalarını hedef alıyor. Take-Two, sızıntıların ticari çıkış öncesi telif hakkı ihlali yarattığını belirtirken, gayriresmi sürümlerin iş riski oluşturduğunu vurguluyor.",
-  "link": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg",
-  "puan": 4.02,
-  "linkler": [
-   "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
-  ],
-  "basliklar": [
-   "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline"
-  ],
-  "ts": 1796220954.0,
-  "tarih": "03.12.2026 09:05"
  }
 ]
