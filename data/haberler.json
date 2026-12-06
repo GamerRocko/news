@@ -1,5 +1,24 @@
 [
  {
+  "id": "c2a94b27c69c511a475c451612731f75",
+  "baslik_tr": "Fortnite, Drake konseriyle 19 milyondan fazla oyuncuya ulaşarak rekor kırdı",
+  "bd6": true,
+  "ozet": "Epic Games'in imza attığı Out of Time adlı büyük bölüm finali etkinliği, 19 milyondan fazla eş zamanlı oyuncuyla dijital konser tarihinin rekorunu kırdı. Pop-rap sanatçısı Drake'in devasa boyutlarda sahne aldığı bu özel etkinlik, Travis Scott ve Eminem gibi isimlerin geçmişteki konserlerini geride bıraktı. Bu devasa katılımın ardından Epic Games, battle royale formülünü yenileyen Fortnite Infinite duyurusunu yaptığı yeni döneme hazırlanmak için oyunu çevrim dışı duruma getirdi.",
+  "link": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-drake-1796507961935.png",
+  "puan": 5.62,
+  "linkler": [
+   "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert"
+  ],
+  "basliklar": [
+   "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert"
+  ],
+  "ts": 1796508580.0,
+  "tarih": "06.12.2026 04:10"
+ },
+ {
   "id": "066da1a346c5c30ee177ddc451073d43",
   "baslik_tr": "Thief: The Tarnished Mirror eş yönetmeni seriye devam etmenin tarif edilemez bir ayrıcalık olduğunu söyledi",
   "bd6": true,
@@ -86,6 +105,10 @@
    {
     "ad": "GamesRadar",
     "link": "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png",
@@ -93,12 +116,14 @@
   "linkler": [
    "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
    "https://www.gamesradar.com/games/fortnite/fortnite-infinite-makes-major-changes-with-first-person-battle-royale-mode-and-endless-run-system-that-rewards-consecutive-wins/",
-   "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more"
+   "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
+   "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/"
   ],
   "basliklar": [
    "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
    "Fortnite Infinite makes major changes with first-person Battle Royale mode and endless \"run\" system",
-   "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More"
+   "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
+   "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'"
   ],
   "ts": 1796489154.0,
   "tarih": "05.12.2026 22:28"
@@ -4212,24 +4237,5 @@
   ],
   "ts": 1796209212.0,
   "tarih": "03.12.2026 09:06"
- },
- {
-  "id": "61e91fb9be85621a36eba1466a407dab",
-  "baslik_tr": "Steam kasım ayında ilk kez gelir düşüşü yaşadı ve bunun sebebi GTA 6 olabilir",
-  "bd6": true,
-  "ozet": "Alinea Analytics raporuna göre Steam, kasım 2026'da yıllık bazda ilk gelir düşüşünü yaşayarak 1.59 milyar dolar gelir elde etti. Bu düşüşün arkasındaki ana nedenin, PC oyuncularını konsollara çeken GTA 6 olduğu belirtiliyor. Çıkış haftasında milyonlarca oyuncuya ulaşan oyunun henüz PC için piyasaya sürülmemiş olması, Valve'ın gelirlerini geçici olarak etkiledi. Buna rağmen yıl toplamında iyi bir performans sergileyen Valve, önümüzdeki kış dönemi ve oyunun ileride çıkacak PC sürümü ile bu durumu telafi edecektir.",
-  "link": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 3.55,
-  "linkler": [
-   "https://www.eurogamer.net/steam-november-revenue-dip-gta-6"
-  ],
-  "basliklar": [
-   "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame"
-  ],
-  "ts": 1796207390.0,
-  "tarih": "03.12.2026 09:07"
  }
 ]
