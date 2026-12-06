@@ -1,5 +1,43 @@
 [
  {
+  "id": "c9f1ad24dffe11850b14a1d0f42411ea",
+  "baslik_tr": "Chaotic Works, yeni FPS hayatta kalma oyunu AWD Industries ELE-6'yı duyurdu",
+  "bd6": true,
+  "ozet": "Geliştirici Chaotic Works, başka kimse yapmadığı için tasarladıkları yeni çok oyunculu FPS hayatta kalma oyunu AWD Industries ELE-6'yı tanıttı. Açık dünya sandbox yapısına sahip oyun, oyuncuları her otuz günde bir felaket fırtınalarıyla sıfırlanan Test Site 317 adlı adaya bırakıyor. Klone bir çalışanı kontrol ettiğimiz yapımda, modüler silahlar, araç özelleştirme sistemleri ve ekstrem hava koşulları ön plana çıkıyor.",
+  "link": "https://www.pcgamesn.com/awd-industries-ele-6/new-fps-survival-weather-vehicles",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/awd-industries-ele-6-new-fps-survival-chaotic-weather-conditions-mad-max-vehicles.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.pcgamesn.com/awd-industries-ele-6/new-fps-survival-weather-vehicles"
+  ],
+  "basliklar": [
+   "Brutal new FPS survival game AWD Industries ELE-6 is the game its dev wants to play, but \"nobody else\" is making"
+  ],
+  "ts": 1796570447.0,
+  "tarih": "06.12.2026 19:05"
+ },
+ {
+  "id": "67ab864d2040bb514613a1aa81b93ee8",
+  "baslik_tr": "Nightdive ekibi, Thief: The Dark Project Remastered geliştirme sürecinde System Shock 2 deneyiminden faydalandı",
+  "bd6": true,
+  "ozet": "Nightdive Studios eş yapımcıları Daniel Grayshon ve Grover Wimberly IV, Thief: The Dark Project Remastered geliştirme sürecinin System Shock 2 çalışmalarından büyük ölçüde yararlandığını belirtti. Aynı ekibi ve motor bilgilerini korumanın süreci hızlandırdığını söyleyen geliştiriciler, orijinal betik dosyalarının kayıp olması nedeniyle bazı zorluklar yaşadıklarını da ekledi.",
+  "link": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-1920-80.jpg",
+  "puan": 5.87,
+  "linkler": [
+   "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/"
+  ],
+  "basliklar": [
+   "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'"
+  ],
+  "ts": 1796569447.0,
+  "tarih": "06.12.2026 19:06"
+ },
+ {
   "id": "f74e4314705f22132a0c4c5fb8e94988",
   "baslik_tr": "Rockstar geliştiricileri GTA 6 oyununda oyuncuların karakterler için neleri feda etmek isteyeceğini sorgulamış",
   "bd6": true,
@@ -82,14 +120,21 @@
   "ozet": "Kanser hastası bir hayran, Bethesda stüdyolarını ziyaret ederek The Elder Scrolls 6: Sentinel oyununun erken bir sürümünü oynama fırsatı buldu. Stüdyoda Todd Howard ile de bir araya gelen hayran, oyun geliştirme ekibinin projeye büyük bir tutkuyla yaklaştığını belirtti.",
   "link": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
   "puan": 5.99,
   "linkler": [
-   "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/"
+   "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+   "https://www.polygon.com/elder-scrolls-6-fan-plays-early/"
   ],
   "basliklar": [
-   "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time"
+   "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
+   "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early"
   ],
   "ts": 1796558528.0,
   "tarih": "06.12.2026 15:05"
@@ -553,14 +598,21 @@
   "ozet": "Crusader Kings 3 oyununun direktörü Alexander Oltner, Silk & Silver eklentisindeki bazı sahneleri yazarken yapay zeka araçları kullandığını ve denetim sürecini atladığını açıkladı. Oyunculardan gelen olumsuz tepkiler ve düşük incelemeler üzerine Oltner sorumluluğu üstlenirken, stüdyo yapay zeka ile oluşturulan metinleri yeniden yazacaklarını belirtti.",
   "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/crusader-kings-3-ai-controversy/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
   "puan": 5.82,
   "linkler": [
-   "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/"
+   "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+   "https://www.polygon.com/crusader-kings-3-ai-controversy/"
   ],
   "basliklar": [
-   "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
+   "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+   "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet"
   ],
   "ts": 1796474385.0,
   "tarih": "05.12.2026 17:06"
@@ -4184,51 +4236,6 @@
    "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\""
   ],
   "ts": 1796299071.0,
-  "tarih": "03.12.2026 15:06"
- },
- {
-  "id": "c5d419b9e60ea5d2558795dc3c19be9a",
-  "baslik_tr": "Xbox başarım yığma taktiğini engellemek için yeni kurallar getiriyor",
-  "bd6": true,
-  "ozet": "Microsoft, oyuncuların aynı oyun üzerinden birden fazla platformda başarım kazanarak Gamerscore puanını haksız yere yükseltmesini önlemek amacıyla mağaza ve başarım politikalarında değişikliğe gidiyor. Yeni kurallar, düşük kaliteli yapımların farklı platform sürümleri üzerinden tekrarlanan başarım listeleri sunmasını engelleyecek.",
-  "link": "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft"
-  ],
-  "basliklar": [
-   "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore"
-  ],
-  "ts": 1796298740.0,
-  "tarih": "03.12.2026 15:06"
- },
- {
-  "id": "4fd65a88923a4ec5af78e615295f4f5f",
-  "baslik_tr": "Baldur's Gate 3 karakterleri Icewind Dale temalı yeni bir D&D serisiyle geri dönüyor",
-  "bd6": true,
-  "ozet": "Baldur's Gate 3 oyununun sevilen karakterleri Astarion, Lae'zel ve Wyll, orijinal seslendirmenlerinin katılımıyla Icewind Dale bölgesinde geçecek yeni bir Critical Role tarzı D&D serisinde bir araya geliyor. D&D Beyond üzerinden 9 Aralık'ta başlayacak olan yapımın Dungeon Master koltuğunda Jasmine Bhullar oturuyor. Oyuncu kadrosunda ayrıca Mayanna Berrin ve Christian Navarro yer alıyor.",
-  "link": "https://www.gamesradar.com/games/baldur-s-gate/baldurs-gate-3-characters-and-cast-return-for-a-critical-role-style-d-and-d-actual-play-set-in-icewind-dale/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/baldurs-gate-3-returns-the-heroes-of-baldurs-gate/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/RWGvwgCbCsjcqtazKacTkf-1920-80.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesradar.com/games/baldur-s-gate/baldurs-gate-3-characters-and-cast-return-for-a-critical-role-style-d-and-d-actual-play-set-in-icewind-dale/",
-   "https://www.polygon.com/baldurs-gate-3-returns-the-heroes-of-baldurs-gate/"
-  ],
-  "basliklar": [
-   "Baldur’s Gate 3 characters and cast return for a Critical Role-style D&D actual play set in Icewind Dale",
-   "Baldur's Gate 3 Officially Returns This Month With a New D&D Adventure"
-  ],
-  "ts": 1796298716.0,
   "tarih": "03.12.2026 15:06"
  }
 ]
