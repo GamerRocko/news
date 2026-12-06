@@ -1,5 +1,24 @@
 [
  {
+  "id": "fbf2074abe464f6a5f638dfedc7dc945",
+  "baslik_tr": "Overwatch oyununun yeni dedektif kahramanı Hudson tanıtıldı",
+  "bd6": true,
+  "ozet": "Overwatch oyununun altıncı sezonunda oyuna eklenecek olan yeni Omnic dedektif kahraman Hudson duyuruldu. 8 Aralık tarihinde oyuncularla buluşacak olan kahraman; fötr şapkası, dik yakalı trençotu ve kendine has tarzıyla dikkat çekiyor. Geliştirici ekibin paylaştığı detaylara göre Hudson; tabanca-pompalı tüfek melezi ana silahı, yakın dövüş saldırıları, kanca mekaniği ve yok edilemez kalkan olarak kullanılabilen şemsiyesiyle oynanışta hareketlilikten ziyade kombo odaklı bir yapı sunacak.",
+  "link": "https://www.polygon.com/overwatch-hudson-preview/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.polygon.com/overwatch-hudson-preview/"
+  ],
+  "basliklar": [
+   "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet"
+  ],
+  "ts": 1796531417.0,
+  "tarih": "06.12.2026 09:05"
+ },
+ {
   "id": "56e3f58e392faf74ec8df89dbfe087db",
   "baslik_tr": "Stardew Valley oyuncuları 1.7 güncellemesinin JojaMart rotasını genişleteceğini düşünüyor",
   "bd6": true,
@@ -4217,25 +4236,6 @@
    "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27"
   ],
   "ts": 1796220434.0,
-  "tarih": "03.12.2026 09:06"
- },
- {
-  "id": "4f39cd169f8abb184ac7bb1999e4895d",
-  "baslik_tr": "Digital Foundry incelemesi, GTA 6 grafik düşüşü iddialarını yalanladı",
-  "bd6": true,
-  "ozet": "Sosyal medyada yer alan GTA 6 oyununun grafik ve performans açısından düşürüldüğü yönündeki iddialar Digital Foundry tarafından incelendi. Yapılan detaylı karşılaştırmalarda, PS5 Pro, PS5 ve Xbox Series X sürümleri arasında hiçbir grafik farkı bulunmadığı kanıtlandı. Uzmanlar, oyuncuların şikayet ettiği gölge ve renk değişimlerinin tamamen hava durumu sistemindeki düzeltmelerden kaynaklandığını açıkladı.",
-  "link": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/gta-downgrade-1280x720.jpg",
-  "puan": 3.61,
-  "linkler": [
-   "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593"
-  ],
-  "basliklar": [
-   "GTA 6 Downgrade Conspirators Were, Shockingly, Talking Complete Bollocks"
-  ],
-  "ts": 1796209256.0,
   "tarih": "03.12.2026 09:06"
  }
 ]
