@@ -1,5 +1,43 @@
 [
  {
+  "id": "7429bcc6fdaf2f5816ba65a15ef1a14c",
+  "baslik_tr": "Far Far West oyununa balık tutma, blackjack ve kış etkinliği geldi",
+  "bd6": true,
+  "ozet": "Evil Raptor geliştirici ekibi, Far Far West oyunu için Merry Fishmas adlı 0.4.0.0 güncellemesini yayınladı. Yeni yamayla birlikte oyuna balık tutma mekaniği, blackjack oyunu temelli Spell Jack, teçhizat setleri, şans istatistiği ve yeni silah kaplamaları eklendi. Ayrıca arayüz yenilendi ve görev sistemi yeniden tasarlandı.",
+  "link": "https://www.pcgamesn.com/far-far-west/update-merry-fishmas",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/far-far-west-update-merry-fishmas-cowboy-coop-game-winter-festival.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamesn.com/far-far-west/update-merry-fishmas"
+  ],
+  "basliklar": [
+   "Cowboy co-op game Far Far West just got fishing, blackjack, loadouts, a winter event, and a holiday discount"
+  ],
+  "ts": 1796580161.0,
+  "tarih": "06.12.2026 21:05"
+ },
+ {
+  "id": "166c4abdd501a145fd52cbf9166d69bd",
+  "baslik_tr": "Grinding Gear Games stüdyosu Path of Exile 2 sürüm 1.0 için yeni özellikler duyurmaya devam ediyor",
+  "bd6": true,
+  "ozet": "Grinding Gear Games ekibi, önümüzdeki çıkışına hazırlandığı Path of Exile 2 sürüm 1.0 için heyecan verici yenilikler duyurmaya devam ediyor. Tam sürümüyle birlikte oynaması ücretsiz olacak yapım, oyunculara çatışma sırasında eşyaları ve istatistikleri incelemeye olanak tanıyan geliştirilmiş aktif durdurma özelliğini sunacak. Ayrıca klavye ile kontrol cihazı arasında anında geçiş yapma imkânı, Mac desteği ve konsollarda ayrı kullanıcı hesaplarıyla yerel eşli oynama özellikleri de oyuna ekleniyor.",
+  "link": "https://www.pcgamesn.com/path-of-exile-2/1-0-death-recap-active-pause-mac-client",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-1-0-improvements-transforming-the-arpg-genre.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.pcgamesn.com/path-of-exile-2/1-0-death-recap-active-pause-mac-client"
+  ],
+  "basliklar": [
+   "Path of Exile 2 is about to change ARPGs forever, yet its developer just keeps adding more"
+  ],
+  "ts": 1796574527.0,
+  "tarih": "06.12.2026 21:06"
+ },
+ {
   "id": "c9f1ad24dffe11850b14a1d0f42411ea",
   "baslik_tr": "Chaotic Works, yeni FPS hayatta kalma oyunu AWD Industries ELE-6'yı duyurdu",
   "bd6": true,
@@ -446,14 +484,21 @@
   "ozet": "NWay Inc tarafından geliştirilen dövüş oyunu Power Rangers: Battle for the Grid dijital mağazalardan kaldırılıyor. Yapılan açıklamaya göre oyunun çevrim içi servisleri bu ayın sonunda sonlandırılacak. Temel oyun ile birlikte tüm indirilebilir içerikler de mağazalardan çekilecek. Oyunu daha önceden satın alan kullanıcılar çevrim dışı ilerlemelerini koruyabilecek.",
   "link": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
   "puan": 5.94,
   "linkler": [
-   "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/"
+   "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+   "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/"
   ],
   "basliklar": [
-   "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
+   "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+   "Power Rangers' 2019 Fighting Game Is Going Offline This Month"
   ],
   "ts": 1796485014.0,
   "tarih": "05.12.2026 19:06"
@@ -602,17 +647,23 @@
    {
     "ad": "Polygon",
     "link": "https://www.polygon.com/crusader-kings-3-ai-controversy/"
+   },
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
   "puan": 5.82,
   "linkler": [
    "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-   "https://www.polygon.com/crusader-kings-3-ai-controversy/"
+   "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+   "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written"
   ],
   "basliklar": [
    "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
-   "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet"
+   "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+   "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
   ],
   "ts": 1796474385.0,
   "tarih": "05.12.2026 17:06"
@@ -4192,50 +4243,5 @@
   ],
   "ts": 1796300437.0,
   "tarih": "03.12.2026 17:07"
- },
- {
-  "id": "4ac8998e00201163d6cae61f99edb2e0",
-  "baslik_tr": "GTA 6 gelirleri 5 milyar doları geçti ve kazancın büyük kısmı PS5 platformundan geldi",
-  "bd6": true,
-  "ozet": "Piyasa analistlerine göre GTA 6, kısa sürede 5 milyar dolar gelir barajını geride bıraktı. Bu kazancın çok büyük bir bölümünün PlayStation 5 üzerinden elde edildiği belirtiliyor. Xbox cephesinde ise gelir payının çıkıştan bu yana düştüğü ifade ediliyor. Ayrıca yapım, müzik albümüyle Billboard listelerinde zirveye çıkmayı başaran ilk video oyun albümü oldu.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/Nm2TBfqZUURGmGrnRzgHVF-1920-80.jpg",
-  "puan": 5.77,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/"
-  ],
-  "basliklar": [
-   "GTA 6 surpasses $5 billion in revenue, analyst says – with nearly 80% coming from PS5 alone"
-  ],
-  "ts": 1796300261.0,
-  "tarih": "03.12.2026 17:07"
- },
- {
-  "id": "da392c1064cc9e29b51ab0a089aa1ba2",
-  "baslik_tr": "Rockstar ekibine göre GTA 6 oyununda aşık insanları göstermek yapılabilecek en asi şeydi",
-  "bd6": true,
-  "ozet": "Rockstar North eş yöneticisi Rob Nelson, GTA 6 geliştirme sürecinde nihilist yaklaşımın geride bırakıldığını ve oyuna duygusal derinlik katmak istediklerini belirtti. Günümüz dünyasında hiciv yapmanın zorluklarına değinen Nelson, aşık insanları göstermenin kutuplaşmış dünyada en asi hareket olduğunu ifade etti. Ayrıca oyunun zaman aşımına uğramaması için güncel meme kültüründen uzak durduklarını ve zamansız bir ton hedeflediklerini ekledi.",
-  "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/uxBdsVoZjcXFvCfxTNzXWK-1920-80.jpg",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/"
-  ],
-  "basliklar": [
-   "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
-   "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\""
-  ],
-  "ts": 1796299071.0,
-  "tarih": "03.12.2026 15:06"
  }
 ]
