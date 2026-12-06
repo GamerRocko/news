@@ -1,5 +1,24 @@
 [
  {
+  "id": "d67b1bf1f843f28e4026bee1aca6969d",
+  "baslik_tr": "Who's Aller, Pokemon tarzını Into the Breach mekanikleriyle birleştiriyor",
+  "bd6": true,
+  "ozet": "Y2K estetiğine sahip Who's Aller adlı yaratık toplama oyunu, Pokemon serisinin sıra tabanlı dövüş sistemini Into the Breach tarzı kare tabanlı bir yapıla harmanlıyor. Oyuncular, Ubies adı verilen 152 farklı yaratığı fotoğraflayarak ansiklopediye kaydedebiliyor. Poncho giyen bir kedi olan ana karakter Aller ile dövüşlerin yapıldığı oyunda, hem karakterin hem de Ubies'lerin aynı anda sahada yer alabildiği taktiksel bir sistem bulunuyor. Hikaye odaklı yapımda görev ilerlemesi ise bingo kartı mantığıyla işliyor ve yapay zeka kullanılmadığı belirtiliyor.",
+  "link": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/whos-aller.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat"
+  ],
+  "basliklar": [
+   "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat"
+  ],
+  "ts": 1796592420.0,
+  "tarih": "07.12.2026 01:05"
+ },
+ {
   "id": "b90f95afd1a89fa6fc14c488f7795544",
   "baslik_tr": "GTA 6, Steam'in kasım ayını ilk kez geçen yıla göre geride bırakmasına yol açtı",
   "bd6": true,
@@ -279,14 +298,21 @@
   "ozet": "NetherRealm Studios ortak yaratıcısı Ed Boon, serinin sıradaki oyununun yeni bir yeniden başlatma olmayacağını sosyal medyadan duyurdu. Oyuncular yeni yapımın bir devam hikayesi olacağını öğrenirken, stüdyonun son oyunu Mortal Kombat 1'in satışlarının 9,5 milyona ulaştığı açıklandı.",
   "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
   "puan": 5.75,
   "linkler": [
-   "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors"
+   "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+   "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/"
   ],
   "basliklar": [
-   "Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
+   "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+   "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot"
   ],
   "ts": 1796537185.0,
   "tarih": "06.12.2026 11:05"
@@ -4222,25 +4248,6 @@
    "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing"
   ],
   "ts": 1796303589.0,
-  "tarih": "03.12.2026 17:06"
- },
- {
-  "id": "95cd4317508b524f0b824909dc1dfcea",
-  "baslik_tr": "Sensor Tower raporuna göre GTA 6 çıkışının ardından diğer oyunların oyuncu sayısı büyük düşüş yaşadı",
-  "bd6": true,
-  "ozet": "Sensor Tower verilerine göre Grand Theft Auto 6 çıkışının ardından PlayStation ve Xbox platformlarında diğer oyunların günlük oyuncu sayısı ciddi oranda azaldı. Araştırma, Call of Duty, Cyberpunk 2077 ve Battlefield 6 gibi yapımların önemli ölçüde oyuncu kaybettiğini gösteriyor. Buna karşın GTA 6, milyonlarca günlük aktif oyuncu sayısına ulaşarak büyük bir başarı yakaladı ve mobil oyunlar ile PC üzerindeki diğer Rockstar yapımlarının da hareketlenmesini sağladı.",
-  "link": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/sophscreenshotgta6_4NhY8l9.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch"
-  ],
-  "basliklar": [
-   "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch"
-  ],
-  "ts": 1796303130.0,
   "tarih": "03.12.2026 17:06"
  }
 ]
