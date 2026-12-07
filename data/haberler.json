@@ -1,5 +1,24 @@
 [
  {
+  "id": "7fe71b36abcf0fd85dacf43102127b5f",
+  "baslik_tr": "Arkham Horror: The Card Game oyununun dijital sürümü duyuruldu",
+  "bd6": true,
+  "ozet": "Ödüllü masa oyunu Arkham Horror: The Card Game, kart ve kural odaklı sadık bir uyarlamayla dijital platformlara geliyor. Tree Fort Games tarafından geliştirilen yapım, tek oyunculudan dörde kadar eşli oyuncu desteği sunacak ve 2027 yılında çıkış yapacak.",
+  "link": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/"
+  ],
+  "basliklar": [
+   "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'"
+  ],
+  "ts": 1796607702.0,
+  "tarih": "07.12.2026 05:05"
+ },
+ {
   "id": "61d4cadff35a373ff136d3328b4f1be6",
   "baslik_tr": "Half-Life ve Danimarka folkloründen ilham alan FPS oyunu Skarven duyuruldu",
   "bd6": true,
@@ -4243,24 +4262,5 @@
   ],
   "ts": 1796310848.0,
   "tarih": "03.12.2026 19:08"
- },
- {
-  "id": "502528bfe0c1fc63649fe8aa60d94ea9",
-  "baslik_tr": "Monument Valley tarzından ilham alan yeni bağımsız bulmaca oyunu Hope Timbre Steam'de çıktı",
-  "bd6": true,
-  "ozet": "Monument Valley oyununa benzerliğiyle dikkat çeken yeni bağımsız bulmaca oyunu Hope Timbre, Steam platformunda oyuncularla buluştu. M. C. Escher tarzı mekanları, huzurlu müzikleri ve perspektif değiştirmeye dayalı bulmacalarıyla öne çıkan yapım, hasta kardeşini iyileştirmeye çalışan bir kızın rüya dünyasında geçen tatlı-sert bir hikaye anlatıyor. Yaklaşık 3-4 saat süren oyun, sakin atmosferiyle oyunculara farklı bir deneyim sunmayı amaçlıyor.",
-  "link": "https://kotaku.com/this-lovely-new-indie-puzzle-game-is-a-bittersweet-spin-on-monument-valley-2001002757",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/hope-timbre-1-1280x720.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://kotaku.com/this-lovely-new-indie-puzzle-game-is-a-bittersweet-spin-on-monument-valley-2001002757"
-  ],
-  "basliklar": [
-   "This Lovely New Indie Puzzle Game Is A Bittersweet Spin On Monument Valley"
-  ],
-  "ts": 1796306419.0,
-  "tarih": "03.12.2026 17:06"
  }
 ]
