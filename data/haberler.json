@@ -1,5 +1,24 @@
 [
  {
+  "id": "6741bf5defdde995a4b810f885580b3a",
+  "baslik_tr": "Pokémon TCG, ilk resmi Sevgililer Günü setiyle yeni bir döneme hazırlanıyor",
+  "bd6": true,
+  "ozet": "The Pokémon Company, 2027 yılında ilk Sevgililer Günü temalı özel kart setini piyasaya sürmeye hazırlanıyor. Sınırlı süreyle çıkması beklenen bu yeni koleksiyonun, markanın daha öncekiCadılar Bayramı temalı Trick or Trade serisine benzer bir yapıda olacağı tahmin ediliyor. 27 Ocak 2027 tarihinde oyuncularla buluşacağı bildirilen setin, pembe, kırmızı ve psikolojik türdeki kartlara odaklanması ve özel bir Pikachu damgası içermesi bekleniyor.",
+  "link": "https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards/"
+  ],
+  "basliklar": [
+   "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set"
+  ],
+  "ts": 1796609717.0,
+  "tarih": "07.12.2026 07:06"
+ },
+ {
   "id": "7fe71b36abcf0fd85dacf43102127b5f",
   "baslik_tr": "Arkham Horror: The Card Game oyununun dijital sürümü duyuruldu",
   "bd6": true,
@@ -4242,25 +4261,6 @@
    "Path of Exile 2's coolest new addition for 1.0 just got even more enticing"
   ],
   "ts": 1796311719.0,
-  "tarih": "03.12.2026 19:08"
- },
- {
-  "id": "038fc53e40d1d711f9a93d9a17f7a948",
-  "baslik_tr": "D&D yayımcısı Wizards of the Coast, minyatür üreticisi Hero Forge şirketini satın aldı",
-  "bd6": true,
-  "ozet": "D&D'nin yayımcısı Wizards of the Coast, minyatür üretim şirketi Hero Forge'u satın aldığını duyurdu. 2027 yılının ilk çeyreğinde tamamlanması beklenen anlaşmayla birlikte Hero Forge ekibi Wizards of the Coast bünyesine katılacak ve platform olduğu gibi kalmaya devam edecek. İki şirket ilerleyen süreçte D&D Beyond ve Hero Forge entegrasyonu için yeni planlar üzerinde çalışmayı hedefliyor.",
-  "link": "https://www.gamesradar.com/tabletop-gaming/d-and-d-buys-hero-forge-miniature-maker/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/vzWJC3MeuDosFsKT5MFojk-1920-80.jpg",
-  "puan": 5.89,
-  "linkler": [
-   "https://www.gamesradar.com/tabletop-gaming/d-and-d-buys-hero-forge-miniature-maker/"
-  ],
-  "basliklar": [
-   "D&D buys Hero Forge miniature maker"
-  ],
-  "ts": 1796310848.0,
   "tarih": "03.12.2026 19:08"
  }
 ]
