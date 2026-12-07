@@ -1,5 +1,24 @@
 [
  {
+  "id": "61d4cadff35a373ff136d3328b4f1be6",
+  "baslik_tr": "Half-Life ve Danimarka folkloründen ilham alan FPS oyunu Skarven duyuruldu",
+  "bd6": true,
+  "ozet": "Skarven, milenyum dönümündeki alternatif bir Danimarka geçmişinde geçen Half-Life esintili yeni bir FPS oyunu olarak duyuruldu. Yapım; bitki benzeri yaratıklar, devasa at başlı düşmanlar ve retro-fütüristik unsurları bir araya getiriyor. Henüz çıkış tarihi açıklanmayan oyunun Steam sayfası erişime açıldı.",
+  "link": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/skarven.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.69,
+  "linkler": [
+   "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men"
+  ],
+  "basliklar": [
+   "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men"
+  ],
+  "ts": 1796597910.0,
+  "tarih": "07.12.2026 04:26"
+ },
+ {
   "id": "d67b1bf1f843f28e4026bee1aca6969d",
   "baslik_tr": "Who's Aller, Pokemon tarzını Into the Breach mekanikleriyle birleştiriyor",
   "bd6": true,
@@ -257,17 +276,29 @@
    {
     "ad": "Polygon",
     "link": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
   "puan": 5.99,
   "linkler": [
    "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
-   "https://www.polygon.com/elder-scrolls-6-fan-plays-early/"
+   "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
+   "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+   "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
   ],
   "basliklar": [
    "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
-   "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early"
+   "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+   "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+   "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'"
   ],
   "ts": 1796558528.0,
   "tarih": "06.12.2026 15:05"
@@ -312,7 +343,8 @@
   ],
   "basliklar": [
    "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
-   "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot"
+   "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
+   "UPDATED: Ed Boon Shuts Down Mortal Kombat Reboot Rumors"
   ],
   "ts": 1796537185.0,
   "tarih": "06.12.2026 11:05"
@@ -4229,25 +4261,6 @@
    "This Lovely New Indie Puzzle Game Is A Bittersweet Spin On Monument Valley"
   ],
   "ts": 1796306419.0,
-  "tarih": "03.12.2026 17:06"
- },
- {
-  "id": "460a3c32b2ba8e4301be106d2897c126",
-  "baslik_tr": "Rockstar, GTA 6 oyununun büyük hikaye sürprizini ağustos ayındaki ekran görüntülerinde gizlemiş",
-  "bd6": true,
-  "ozet": "Rockstar, GTA 6 oyununda Jason ve Lucia'nın bir çocukları olduğu detayını çıkış öncesi gizli tutmayı başardı. Hayranlar, ağustos ayında paylaşılan ekran görüntülerinden birinde Lucia'nın üzerinde Tomás yazan bir kolye taktığını fark etti. Stüdyo eş başkanı Rob Nelson, bu büyük sürprizin oyuncuları şaşırtmak için tasarlandığını belirtti.",
-  "link": "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/03/lucia-caminos-10-1796302191126.jpg",
-  "puan": 5.89,
-  "linkler": [
-   "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing"
-  ],
-  "basliklar": [
-   "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing"
-  ],
-  "ts": 1796303589.0,
   "tarih": "03.12.2026 17:06"
  }
 ]
