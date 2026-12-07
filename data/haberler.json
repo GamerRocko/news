@@ -1,5 +1,24 @@
 [
  {
+  "id": "4f1a2c007ad4b81bfb316e2fb8dec79a",
+  "baslik_tr": "Star Wars: Galactic Racer oyununun ilk büyük güncellemesi Speed Legends yayınlandı",
+  "bd6": true,
+  "ozet": "Star Wars: Galactic Racer oyununun ilk büyük güncellemesi Speed Legends çıktı. Güncelleme; Clegg Holdfast ve Mawhonic adlı iki yeni oynanabilir yarışçıyı, sekiz yeni senaryoyu ve çevrim içi çok oyunculu özel odaları oyuna ekliyor. Bu içerikler ücretsiz olarak sunulurken, Solo: A Star Wars Story ve The Mandalorian yapımlarından esinlenen araçlar ise ücretli indirilebilir içerik olarak satışa sunuldu.",
+  "link": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.96,
+  "linkler": [
+   "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies"
+  ],
+  "basliklar": [
+   "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies"
+  ],
+  "ts": 1796638110.0,
+  "tarih": "07.12.2026 13:28"
+ },
+ {
   "id": "69610036f70f6d7de88f90b1faa3a97e",
   "baslik_tr": "Modcular GTA 6 oyununun dosyalarında kar ve kış etkinliği ihtimalini keşfetti",
   "bd6": true,
@@ -4236,24 +4255,5 @@
   ],
   "ts": 1796312697.0,
   "tarih": "03.12.2026 19:07"
- },
- {
-  "id": "4ae0026a7e82ba36aa444c743b85493e",
-  "baslik_tr": "MindsEye oyununun sabotaj iddialarını içeren Blacklisted görevi sessizce kaldırıldı",
-  "bd6": true,
-  "ozet": "Build a Rocket Boy stüdyosunun geliştirdiği MindsEye oyunundaki Blacklisted adlı DLC görevi, yeni bir güncellemeyle oyundan kaldırıldı. Stüdyonun CEO'su Mark Gerhard, daha önce bu görevin oyunun çıkış döneminde yaşandığı öne sürülen sabotaj iddialarına dair kanıtlar barındırdığını belirtmişti. Şirket iflas sürecine girerken, oyuna kampanya düzenlediği iddia edilen kişilere ve bir YouTuber'a karşı yasal işlem başlattı.",
-  "link": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/mindseye-blacklisted-mission-alleged-sabotage-theme-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
-  ],
-  "basliklar": [
-   "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims"
-  ],
-  "ts": 1796311880.0,
-  "tarih": "03.12.2026 19:08"
  }
 ]
