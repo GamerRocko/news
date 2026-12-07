@@ -1,5 +1,24 @@
 [
  {
+  "id": "1b4a66ea605c1ee86ba5af3fe59b8f6e",
+  "baslik_tr": "Halo eş yaratıcısı Marcus Lehto, serinin yeni oyunu için Methodical Games stüdyosuna yardım etmeye açık olduğunu belirtti",
+  "bd6": true,
+  "ozet": "Halo serisinin eş yaratıcısı Marcus Lehto, markanın geliştirme sürecini devralan Activision bünyesindeki Methodical Games ekibine yardım etmeye hazır olduğunu açıkladı. Halihazırda danışmanlık yapan Lehto, seriye katkı sağlama fikrine açık olduğunu X hesabından duyurdu. Hayranlar ise deneyimli ismin stüdyo tarafından işe alınması yönünde çağrıda bulundu.",
+  "link": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png",
+  "puan": 5.72,
+  "linkler": [
+   "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter"
+  ],
+  "basliklar": [
+   "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter"
+  ],
+  "ts": 1796615473.0,
+  "tarih": "07.12.2026 09:05"
+ },
+ {
   "id": "6741bf5defdde995a4b810f885580b3a",
   "baslik_tr": "Pokémon TCG, ilk resmi Sevgililer Günü setiyle yeni bir döneme hazırlanıyor",
   "bd6": true,
@@ -4242,25 +4261,6 @@
    "Activision QA testers win a victory with a ratified union contract"
   ],
   "ts": 1796311830.0,
-  "tarih": "03.12.2026 19:08"
- },
- {
-  "id": "d75d27765d5222817e8de162cab2c07f",
-  "baslik_tr": "Path of Exile 2 oyununun 1.0 sürümündeki infiltator sınıfı detaylandırıldı",
-  "bd6": true,
-  "ozet": "Path of Exile 2, erken erişimden çıkarak 11 Aralık tarihinde 1.0 sürümüne kavuşuyor. Oyun direktörü Jonathan Rogers, Shadow sınıfının Infiltrator Ascendancy dalı ve yetenekleri hakkında yeni detaylar paylaştı. Gizlilik odaklı bu uzman hırsız sınıfı; tuzaklar kurma, gölgelerde saklanma ve düşmanları kör etme gibi stratejik mekaniklerle öne çıkıyor. Oyuncular ayrıca karakterin geçmiş soygunlarını seçerek benzersiz avantajlar elde edebilecek.",
-  "link": "https://www.pcgamesn.com/path-of-exile-2/shadow-infiltrator-ascendancy",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/path-of-exile-2-shadow-infiltrator-ascendancy-tree-revealed-poe2-full-release-ggg-arpg.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.pcgamesn.com/path-of-exile-2/shadow-infiltrator-ascendancy"
-  ],
-  "basliklar": [
-   "Path of Exile 2's coolest new addition for 1.0 just got even more enticing"
-  ],
-  "ts": 1796311719.0,
   "tarih": "03.12.2026 19:08"
  }
 ]
