@@ -1,5 +1,24 @@
 [
  {
+  "id": "69610036f70f6d7de88f90b1faa3a97e",
+  "baslik_tr": "Modcular GTA 6 oyununun dosyalarında kar ve kış etkinliği ihtimalini keşfetti",
+  "bd6": true,
+  "ozet": "Modcular, GTA 6 oyununun dosyalarında kar yağışı özelliğini ortaya çıkardı. Kırılmış PlayStation 5 konsollarında bir mod menü aracılığıyla çalıştırılan kar efektleri, oyunun gelecekte bir kış etkinliği alabileceği yönündeki beklentileri artırdı. Nima adlı modcu tarafından paylaşılan görüntülerde Vice City'nin karla kaplı olduğu görüldü.",
+  "link": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder"
+  ],
+  "basliklar": [
+   "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen"
+  ],
+  "ts": 1796635280.0,
+  "tarih": "07.12.2026 13:05"
+ },
+ {
   "id": "1b4a66ea605c1ee86ba5af3fe59b8f6e",
   "baslik_tr": "Halo eş yaratıcısı Marcus Lehto, serinin yeni oyunu için Methodical Games stüdyosuna yardım etmeye açık olduğunu belirtti",
   "bd6": true,
@@ -1480,17 +1499,23 @@
    {
     "ad": "Polygon",
     "link": "https://www.polygon.com/gta-6-national-library-of-france-archive/"
+   },
+   {
+    "ad": "GamesIndustry.biz",
+    "link": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg",
   "puan": 5.75,
   "linkler": [
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
-   "https://www.polygon.com/gta-6-national-library-of-france-archive/"
+   "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+   "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france"
   ],
   "basliklar": [
    "GTA 6 development archives will be preserved at the National Library of France",
-   "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way"
+   "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+   "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France"
   ],
   "ts": 1796414844.0,
   "tarih": "05.12.2026 01:07"
@@ -4229,38 +4254,6 @@
    "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims"
   ],
   "ts": 1796311880.0,
-  "tarih": "03.12.2026 19:08"
- },
- {
-  "id": "2a1a6ede24b399564d41476e12aa9364",
-  "baslik_tr": "Activision bünyesindeki Call of Duty kalite kontrol çalışanları üç yıllık sözleşme kazandı",
-  "bd6": true,
-  "ozet": "Activision bünyesindeki Call of Duty kalite kontrol çalışanları, iki yıllık zorlu müzakerelerin ardından üç yıllık bir sözleşme imzaladı. CWA sendikasına bağlı çalışanlar bu anlaşmayla maaş artışı, iş güvencesi, aşırı mesai sınırlandırması ve yapay zeka kullanımına karşı güvence elde etti.",
-  "link": "https://kotaku.com/call-of-duty-activision-qa-union-workers-rights-crunch-pay-victory-2001003275",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract"
-   },
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/cod-union-1280x720.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://kotaku.com/call-of-duty-activision-qa-union-workers-rights-crunch-pay-victory-2001003275",
-   "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-   "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract"
-  ],
-  "basliklar": [
-   "Call Of Duty QA Union Declares Victory, Improving Pay And Working Conditions",
-   "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
-   "Activision QA testers win a victory with a ratified union contract"
-  ],
-  "ts": 1796311830.0,
   "tarih": "03.12.2026 19:08"
  }
 ]
