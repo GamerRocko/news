@@ -1,5 +1,157 @@
 [
  {
+  "id": "75087dc28ee3e3bc8cbdf42acabf51ea",
+  "baslik_tr": "Meta tarafından kapatılmanın eşiğinden dönen Camouflaj bağımsız stüdyo olarak geri döndü",
+  "bd6": true,
+  "ozet": "Batman: Arkham Shadow ve Marvel's Iron Man VR oyunlarıyla tanınan stüdyo Camouflaj, Meta'nın neredeyse tüm ekibi işten çıkarmasından yaklaşık bir yıl sonra bağımsız bir stüdyo olarak yeniden kuruldu. Kurucu Ryan Payton, Meta ile anlaşarak şirketin mülkiyetini ve temel teknolojisini geri aldı. Nisan 2026'da tamamlanan sürecin ardından otuzdan fazla kişiyi istihdam eden stüdyo, VR Games Showcase sırasında Enhance'in Lumines Arise oyununun Meta Quest 3 versiyonunu duyurdu.",
+  "link": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta"
+  ],
+  "basliklar": [
+   "Camouflaj rises from the ashes after near-shutdown at Meta"
+  ],
+  "ts": 1796757948.0,
+  "tarih": "08.12.2026 23:07"
+ },
+ {
+  "id": "8532c3086add8c1c6e2aa78dfc7220b6",
+  "baslik_tr": "Ubisoft geliştiricileri yeni Rayman oyununa yapay zeka karşıtı mesaj sakladı",
+  "bd6": true,
+  "ozet": "Ubisoft geliştiricileri, yeni Rayman oyununa şirketin yapay zeka yatırımlarını eleştiren gizli bir mesaj yerleştirdi. PlayStation 5 ve PC sürümlerinde bir kodla açılabilen metinde, yapay zekanın insanların yerini alamayacağı vurgulanıyor ve uzaktan çalışma kararları eleştiriliyor.",
+  "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=720&quality=80&disable=upscale",
+  "puan": 5.9,
+  "linkler": [
+   "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title"
+  ],
+  "basliklar": [
+   "Ubisoft developers sneak anti-AI message into new Rayman title"
+  ],
+  "ts": 1796757370.0,
+  "tarih": "08.12.2026 23:07"
+ },
+ {
+  "id": "fc7c4f5eb67b8063efe4b6abe758259c",
+  "baslik_tr": "Paradox yapımcıları Stellaris, Victoria 3 ve Afterworld gibi oyunlarında yapay zeka kullanımını açıkladı",
+  "bd6": true,
+  "ozet": "Crusader Kings 3 oyunundaki yapay zeka tartışmalarının ardından Paradox Interactive ve bünyesindeki stüdyolardan geliştiriciler, Stellaris, Victoria 3 ve Afterworld gibi yapımlarda yapay zekayı hangi amaçlarla kullandıklarını detaylandırdı. Şirket yetkilileri, yapay zekanın hata ayıklama, prototip oluşturma, programlama ve seslendirme gibi alanlarda bir araç olarak kullanıldığını belirtti. Geliştiriciler ayrıca süreçlerde daha şeffaf olacaklarını ve Steam üzerinde gerekli bilgilendirmelerin yapılacağını vurguladı.",
+  "link": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it"
+  ],
+  "basliklar": [
+   "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it"
+  ],
+  "ts": 1796757090.0,
+  "tarih": "08.12.2026 23:08"
+ },
+ {
+  "id": "e74058b2f5d34ea469044ebd16ffbd80",
+  "baslik_tr": "Rain World tasarımlarındaki yapay zeka iddialarına The Yetee ve Akupara Games'ten tepki",
+  "bd6": true,
+  "ozet": "Rain World oyuncuları yeni satışa sunulan ürünlerde yapay zeka sanatı izleri olduğunu öne sürerek endişe bildirdi. Yayıncı Akupara Games ve ortak The Yetee iddiaları reddederek yapay zeka kullanılmadığını açıkladı. Eserin sanatçısı Thanuki süreci detaylıca paylaşarak suçlamaları yalanladı. Geliştirici Videocult ise topluluğun tepkilerine karşı sert bir açıklama yaparak oyuncuları eleştirdi.",
+  "link": "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/09/rain-world.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227"
+  ],
+  "basliklar": [
+   "The Yetee Addresses Rain World Merchandise Controversy With A Blunt ‘F*ck AI’"
+  ],
+  "ts": 1796756459.0,
+  "tarih": "08.12.2026 23:08"
+ },
+ {
+  "id": "b2b0047c91a6b20a6345d5aac1a49c6e",
+  "baslik_tr": "2027 Bafta Game Awards adaylıklarında Grand Theft Auto VI, 007 First Light ve Star Wars: Galactic Racer zirvede yer alıyor",
+  "bd6": true,
+  "ozet": "Nisan ayında düzenlenecek 2027 Bafta Game Awards ödül töreninin adayları açıklandı. 1700'den fazla üyenin katıldığı oylamada, Rockstar Games'in geliştirdiği Grand Theft Auto VI 12 adaylıkla zirvede yer alırken, onu 11 adaylıkla IO Interactive imzalı 007 First Light ve 10 adaylıkla Fuse Games'in Star Wars: Galactic Racer yapımları takip etti. Nisan ayında gerçekleştirilecek ödül töreninde 60'tan fazla oyun farklı kategorilerde yarışacak.",
+  "link": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-007-first-light-and-star-wars-galactic-racer-lead-the-2027-bafta",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/11/17/c965407c/gtavi_17.jpg.webp",
+  "puan": 5.84,
+  "linkler": [
+   "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-007-first-light-and-star-wars-galactic-racer-lead-the-2027-bafta"
+  ],
+  "basliklar": [
+   "Grand Theft Auto VI, 007 First Light, And Star Wars: Galactic Racer Lead The 2027 BAFTA Game Awards Nominations"
+  ],
+  "ts": 1796755620.0,
+  "tarih": "08.12.2026 23:08"
+ },
+ {
+  "id": "a4d237fe76cfa70cee2e0256b51f2c7d",
+  "baslik_tr": "Marvel Rivals oyununa Avengers Doomsday temalı yeni kostümler ve Doctor Doom modu geliyor",
+  "bd6": true,
+  "ozet": "Netease, kahraman nişancı oyunu Marvel Rivals için yeni Dev Vision videosunu yayınlayarak Avengers: Doomsday filmiyle bağlantılı yeni kostümleri duyurdu. Cyclops ve Magneto gibi karakterler beğenilen film kıyafetlerine kavuşurken, Steve Rogers'ın filmdeki sade görünümü de oyuna ekleniyor. Ayrıca yıl boyunca süren Path to Doomsday etkinliğinin son aşaması 17 Aralık'ta oyuncularla buluşacak ve Doctor Doom'a karşı büyük bir mücadele sunacak. Sezon 11.5 yenilikleri arasında Dracula'nın yeni bir Vanguard olarak kadroya katılması ve Jeff'in Winter Splash Festivali'nin geri dönmesi de yer alıyor.",
+  "link": "https://www.polygon.com/avengers-doomsday-marvel-rivals-cyclops-steve-rogers-magneto/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg",
+  "puan": 5.81,
+  "linkler": [
+   "https://www.polygon.com/avengers-doomsday-marvel-rivals-cyclops-steve-rogers-magneto/"
+  ],
+  "basliklar": [
+   "Avengers Doomsday Brings Cyclops’ Best Costume and Steve Rogers’ Worst to Marvel Rivals"
+  ],
+  "ts": 1796754888.0,
+  "tarih": "08.12.2026 23:09"
+ },
+ {
+  "id": "f81dc8ad0e7f335797a203d2a80a8048",
+  "baslik_tr": "Sony, fiziksel PlayStation oyunları için son tarihi belirledi",
+  "bd6": true,
+  "ozet": "Yeni bir rapora göre Sony, yayımcıların fiziksel PlayStation oyunları için sipariş verme sürecini 1 Aralık 2027 tarihinde sonlandıracak. Bu tarihten sonra PlayStation platformlarına çıkacak yeni oyunlar yalnızca dijital olacak, ancak daha önce fiziksel olarak çıkmış yapımlar için disk siparişi verilmeye devam edilebilecek.",
+  "link": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/"
+  ],
+  "basliklar": [
+   "PlayStation devs have till December 2027 to make their final physical games, according to new report"
+  ],
+  "ts": 1796754103.0,
+  "tarih": "08.12.2026 23:09"
+ },
+ {
+  "id": "ac331aa2645ed710c8a2b66f381e03a3",
+  "baslik_tr": "PlayStation yıllık özet etkinliği bu hafta oyuncularla buluşuyor",
+  "bd6": true,
+  "ozet": "PlayStation, oyuncuların son on iki ay boyunca en çok oynadıkları oyunları ve istatistiklerini görebileceği yıllık özet etkinliğini bu hafta başlatıyor. PS5 ve PS4 kullanıcıları, en çok oynanan oyun türlerini, toplam oynama sürelerini, kupa kilometre taşlarını ve 2019'a kadar uzanan geçmiş verilerini 8 Ocak'a kadar inceleyebilecekler. Etkinliği inceleyen oyuncular ayrıca özel bir avatara ve özet kartına sahip olabilecekler.",
+  "link": "https://www.polygon.com/playstation-wrap-up-2026-december-10/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/marvels-wolverine-3.jpg",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.polygon.com/playstation-wrap-up-2026-december-10/"
+  ],
+  "basliklar": [
+   "PlayStation’s Answer to Spotify Wrapped Officially Drops This Week"
+  ],
+  "ts": 1796753933.0,
+  "tarih": "08.12.2026 23:09"
+ },
+ {
   "id": "6d95679ef4d99c43fcf32a4d5f7c0ad8",
   "baslik_tr": "Deneyimli geliştirici Bruce Nesmith, Bethesda'nın başarı sırrını açıkladı",
   "bd6": true,
@@ -51,14 +203,27 @@
   "ozet": "Popüler kart oyunu Magic: The Gathering, Star Wars evreniyle ortak bir crossover çalışması yapacağını açıkladı. Universes Beyond serisinin bir parçası olacak bu yeni setin, 2027 yılında oyuncularla buluşması planlanıyor. İlk yayınlanan tanıtım videosunda Tatooine teması ön plana çıkarken, serinin hayranları için geniş kapsamlı paketlerin ve destelerin hazırlanması bekleniyor.",
   "link": "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-is-on-the-way-in-2027-and-it-looks-as-though-this-is-the-first-crossover-of-many/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/magic-the-gathering-star-wars-2027/"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/K7sHtjsnwibZs2SpnEsjV3-1920-80.jpg",
   "puan": 5.93,
   "linkler": [
-   "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-is-on-the-way-in-2027-and-it-looks-as-though-this-is-the-first-crossover-of-many/"
+   "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-is-on-the-way-in-2027-and-it-looks-as-though-this-is-the-first-crossover-of-many/",
+   "https://www.polygon.com/magic-the-gathering-star-wars-2027/",
+   "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027"
   ],
   "basliklar": [
-   "MTG Star Wars revealed for 2027, and it looks like there’s plenty more where that came from"
+   "MTG Star Wars revealed for 2027, and it looks like there’s plenty more where that came from",
+   "Magic: The Gathering Officially Confirms Star Wars Set Releasing in 2027",
+   "Magic the Gathering Is Getting Multiple Star Wars Sets, Starting in 2027"
   ],
   "ts": 1796751060.0,
   "tarih": "08.12.2026 21:08"
@@ -134,7 +299,8 @@
    "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time"
   ],
   "basliklar": [
-   "BAFTA Game Awards longlist includes HORSES, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time"
+   "BAFTA Game Awards longlist includes HORSES, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
+   "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time"
   ],
   "ts": 1796750530.0,
   "tarih": "08.12.2026 21:09"
@@ -207,17 +373,23 @@
    {
     "ad": "Polygon",
     "link": "https://www.polygon.com/fallout-shelter-the-experiment-reality-show/"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/A2s9FCSJw3EuwS8FUyfVUT-1920-80.jpg",
   "puan": 5.9,
   "linkler": [
    "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
-   "https://www.polygon.com/fallout-shelter-the-experiment-reality-show/"
+   "https://www.polygon.com/fallout-shelter-the-experiment-reality-show/",
+   "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/"
   ],
   "basliklar": [
    "First Fallout Shelter: The Experiment trailer sees contestants navigate the Wasteland for $1 million",
-   "Fallout’s New TV Series Officially Gets First Trailer"
+   "Fallout’s New TV Series Officially Gets First Trailer",
+   "Amazon's Fallout reality show is going full Traitors, but in a Vault"
   ],
   "ts": 1796743133.0,
   "tarih": "08.12.2026 19:08"
@@ -426,14 +598,21 @@
   "ozet": "Valve, Portal 2 oyununun ortak oynanış modunu güvenlik açığı yüzünden geçici olarak kapattı. Uzaktan kod çalıştırma açığının Team Fortress 2, Garry's Mod ve Left 4 Dead gibi diğer Source 1 oyunlarını da etkilediği belirtiliyor.",
   "link": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
   "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/Portal-2-Co-op.png?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.81,
   "linkler": [
-   "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now"
+   "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+   "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/"
   ],
   "basliklar": [
-   "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now"
+   "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
+   "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame"
   ],
   "ts": 1796733320.0,
   "tarih": "08.12.2026 17:10"
@@ -625,6 +804,18 @@
    {
     "ad": "PCGamesN",
     "link": "https://www.pcgamesn.com/back-4-blood/2-closed-beta-test-steam-backend"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/back-4-blood-2-steam-leak/"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -632,12 +823,18 @@
   "linkler": [
    "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
    "https://www.gamesradar.com/games/fps/back-4-blood-2-appears-on-steam-database-potentially-pointing-to-a-big-reveal-from-left-4-dead-veterans-at-turtle-rock/",
-   "https://www.pcgamesn.com/back-4-blood/2-closed-beta-test-steam-backend"
+   "https://www.pcgamesn.com/back-4-blood/2-closed-beta-test-steam-backend",
+   "https://www.polygon.com/back-4-blood-2-steam-leak/",
+   "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+   "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards"
   ],
   "basliklar": [
    "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
    "Back 4 Blood 2 appears on Steam database, potentially pointing to a big reveal from Left 4 Dead veterans",
-   "A closed beta for Back 4 Blood 2 has appeared on Steam's backend. Left 4 Dead fans rejoice"
+   "A closed beta for Back 4 Blood 2 has appeared on Steam's backend. Left 4 Dead fans rejoice",
+   "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
+   "Back 4 Blood 2 leaked by SteamDB beta test listing",
+   "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards"
   ],
   "ts": 1796728280.0,
   "tarih": "08.12.2026 15:11"
@@ -4084,189 +4281,5 @@
   ],
   "ts": 1796380460.0,
   "tarih": "04.12.2026 19:21"
- },
- {
-  "id": "3bf6b7631a816a93a0db5e74575b3c3d",
-  "baslik_tr": "Larian stüdyosunun yeni oyunu Divinity, baldurs Gate 3 oyununu chog lineer gosterecek seceneklere sahip olacak",
-  "bd6": true,
-  "ozet": "Larian CEO'su Swen Vincke, stüdyonun yeni oyunu Divinity içerisindeki seçim ve sonuç özgürlüğünün Baldur's Gate 3 yapımını oldukça lineer gösterdiğini açıkladı. Yazım direktörü Adam Smith, Baldur's Gate 3 oyunundaki büyük dönüm noktası kararları yerine yeni yapımda daha derin ve gri tonlu fraksiyon çatışmalarına odaklandıklarını belirtti.",
-  "link": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Divinity-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.25,
-  "linkler": [
-   "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear"
-  ],
-  "basliklar": [
-   "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison"
-  ],
-  "ts": 1796379560.0,
-  "tarih": "04.12.2026 19:21"
- },
- {
-  "id": "bb505262055432d7afa2b93851ec222f",
-  "baslik_tr": "Oyuncular GTA 6 oyununda şimdiden eğlenceli Speedrun kategorileri oluşturmaya başladı",
-  "bd6": true,
-  "ozet": "Oyuncular, GTA 6 oyunu çıkalı kısa süre olmasına rağmen şimdiden yaratıcı Speedrun kategorileri denemeye başladı. Lucia'yı hapishaneden en kısa sürede almbuilding odaklı Lucia% kategorisinde önemli denemeler yapılırken, bazı oyuncular ise suç profilini en hızlı şekilde Professional seviyesinden Irredeemable seviyesine getirmeyi amaçlayan kısa süreli denemeler gerçekleştiriyor. Speedrun.com platformunun resmi liderlik tablolarını henüz açmadığı bilinirken, ilerleyen dönemlerde Any% ve bölümlere özel kategorilerin de eklenmesi bekleniyor.",
-  "link": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg",
-  "puan": 5.1,
-  "linkler": [
-   "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars"
-  ],
-  "basliklar": [
-   "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6"
-  ],
-  "ts": 1796375189.0,
-  "tarih": "04.12.2026 19:22"
- },
- {
-  "id": "00c4c00a6032d8ab92e9d782b01e89dd",
-  "baslik_tr": "Pubg yaratıcısı Brendan Greene'in stüdyosu PlayerUnknown Productions iflas başvurusunda bulundu",
-  "bd6": true,
-  "ozet": "PUBG oyununun yaratıcısı Brendan Greene tarafından kurulan PlayerUnknown Productions stüdyosu iflas başvurusunda bulundu. Ağustos ayında gerçekleşen bu başvuru, şirketin daha önce küçülme ve yeniden yapılanma sürecine girdiğini duyurmasının ardından ortaya çıktı. Stüdyo daha önce gezegen büyüklüğünde oyun alanları yaratmayı hedefleyen teknolojiler ve Prologue: Go Wayback! Adlı bir oyun üzerinde çalışıyordu.",
-  "link": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374"
-   },
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 8.96,
-  "linkler": [
-   "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-   "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374",
-   "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
-   "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/",
-   "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
-  ],
-  "basliklar": [
-   "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-   "PUBG Creator’s Independent Studio Had Grand Ambitions, Now It’s Filed For Bankruptcy",
-   "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
-   "PUBG creator's studio apparently bankrupt 2 months after making its survival game free on Steam",
-   "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August"
-  ],
-  "ts": 1796399310.0,
-  "tarih": "04.12.2026 19:06"
- },
- {
-  "id": "8538477dd1a007d068bd0245dc463c85",
-  "baslik_tr": "Marathon oyununun Symbiosis güncellemesi büyük değişiklikler getiriyor",
-  "bd6": true,
-  "ozet": "Bungie, Marathon oyunu için bugüne kadarki en büyük içerik güncellemesi olan Symbiosis'i duyurdu. Güncellemeyle birlikte yeni PvE Expedition modunun yanı sıra temel Extraction modunda da büyük değişiklikler yapılacak. Rook alt sınıfı güçlendirilerek eşyaları kaybetmeme ve güvenli envanter özellikleri eklendi. Ayrıca enerji kalkanları otomatik yenilenme özelliğine kavuşurken, ekipmanlar, silahlar ve alt sınıflarda da çeşitli denge düzenlemeleri yapıldı.",
-  "link": "https://kotaku.com/marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-change-2001002734",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/Sentinel_Vignette_01_1920x1080-1280x720.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://kotaku.com/marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-change-2001002734"
-  ],
-  "basliklar": [
-   "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change"
-  ],
-  "ts": 1796398255.0,
-  "tarih": "04.12.2026 19:07"
- },
- {
-  "id": "494b26532644d6e78b82e402a9754778",
-  "baslik_tr": "Escape Academy 2: Back 2 School oyununun jeneriğinde T-Pain neden yer alıyor",
-  "bd6": true,
-  "ozet": "Coin Crew Games ekibi, Escape Academy 2: Back 2 School jeneriğinde T-Pain'e yer vermelerinin nedenini açıkladı. Geliştiriciler, daha önceki bir oyun için ünlü isimle seslendirme görüşmeleri yapıldığını ancak anlaşmanın sağlanamadığını belirtti. Bu eğlenceli sürecin anısı olarak T-Pain'e özel teşekkür mesajı eklendiği ifade edildi.",
-  "link": "https://gameinformer.com/2026/12/04/why-is-t-pain-thanked-in-the-credits-of-escape-academy-2-back-2-school",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/03/5bf8faab/ss_65c3343354799bcc97bcd2ebafea8de94f2969a7.1920x1080.jpg.webp",
-  "puan": 5.92,
-  "linkler": [
-   "https://gameinformer.com/2026/12/04/why-is-t-pain-thanked-in-the-credits-of-escape-academy-2-back-2-school"
-  ],
-  "basliklar": [
-   "Why Is T-Pain Thanked In The Credits Of Escape Academy 2: Back 2 School?"
-  ],
-  "ts": 1796398200.0,
-  "tarih": "04.12.2026 19:08"
- },
- {
-  "id": "9d80ad389a6ff01d804c7910c4c40c04",
-  "baslik_tr": "GTA 6 oyunundaki bir mini oyunda Liberty City haritası keşfedildi",
-  "bd6": true,
-  "ozet": "Bir mod geliştiricisi, GTA 6 içinde yer alan Street Trash 3 isimli mini oyunun haritasını normal kamera açısıyla inceledi. Oldukça detaylı tasarlanan bu zombi temalı haritanın serinin ikonik şehri Liberty City'ye benzediği fark edildi. Bu durum, oyuncular arasında ileride bir DLC gelebileceğine dair teorilerin ortaya çıkmasına neden oldu.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/Wu9zic5mx4dwLSMymWQwJJ-1920-80.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
-   "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
-  ],
-  "basliklar": [
-   "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
-   "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City"
-  ],
-  "ts": 1796398148.0,
-  "tarih": "04.12.2026 19:08"
- },
- {
-  "id": "580f2e645d16ab52a43fefa757676702",
-  "baslik_tr": "Rimworld, Unity motorunu bırakarak kendi geliştirdiği Waylith motoruna geçiş yaptı",
-  "bd6": true,
-  "ozet": "Ludeon Studios, Rimworld için oyunun performansını büyük ölçüde artıran 1.7 güncellemesini yayınladı. Oyun, Unity motorundan kendi bünyesinde geliştirdiği Waylith motoruna taşındı. Bu değişiklik sayesinde yükleme süreleri, harita oluşturma ve genel akıcılık iki ila dört kat hızlandı. Güncelleme, 1.6 kayıt dosyalarıyla tam uyumluluk sunarken, modların büyük çoğunluğu da sorunsuz çalışmaya devam ediyor.",
-  "link": "https://www.pcgamesn.com/rimworld/update-1-7-new-engine",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rimworld-update-1-7-new-game-engine-performance-improvements.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.pcgamesn.com/rimworld/update-1-7-new-engine"
-  ],
-  "basliklar": [
-   "Rimworld ditches Unity, and it means a massive upgrade for all players"
-  ],
-  "ts": 1796398024.0,
-  "tarih": "04.12.2026 19:08"
- },
- {
-  "id": "b4cb87a759541ec2d7e5582710d62126",
-  "baslik_tr": "David Gasman, Rayman Legends Retold ve serinin geleceği hakkında konuştu",
-  "bd6": true,
-  "ozet": "Rayman Legends Retold oyununda kahramanı seslendiren David Gasman, yapım sürecini ve karakterin geleceğini değerlendirdi. Seslendirmen, serinin daha karanlık temalara sahip bir macerayı denemesini istiyor. Ubisoft Montpellier ekibinin gelecekteki projeleri için her şeye açık olduğunu belirten Gasman, yapım aşamasında doğaçlama yapmaktan keyif aldığını ifade etti. Oyuncu, serinin genel yapısındaki eğlenceli ve iyimser tondan memnun olduğunu da sözlerine ekledi.",
-  "link": "https://www.pcgamesn.com/rayman-legends/retold-david-gasman-interview",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/rayman-legends-retold-voice.jpg",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.pcgamesn.com/rayman-legends/retold-david-gasman-interview"
-  ],
-  "basliklar": [
-   "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\""
-  ],
-  "ts": 1796396694.0,
-  "tarih": "04.12.2026 19:10"
  }
 ]
