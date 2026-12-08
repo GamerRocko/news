@@ -1,5 +1,171 @@
 [
  {
+  "id": "f34c2571925941c7e236f1e0ac2de951",
+  "baslik_tr": "Epic Games CEO'su Tim Sweeney, Fortnite için yapay zeka tartışmalarını kapattı",
+  "bd6": true,
+  "ozet": "Epic Games CEO'su Tim Sweeney, yeni sezonda yapay zeka kullanımının durdurulacağı yönündeki iddiaları reddetti. Şirket, yapay zekanın verimliliği artırmak için bir araç olduğunu savundu.",
+  "link": "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [
+   {
+    "ad": "GameSpot",
+    "link": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/"
+   }
+  ],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-battle-pass.jpeg",
+  "puan": 8.88,
+  "linkler": [
+   "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
+   "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/"
+  ],
+  "basliklar": [
+   "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
+   "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers"
+  ],
+  "ts": 1796728101.0,
+  "tarih": "08.12.2026 15:06"
+ },
+ {
+  "id": "8239270fb7c6978dda10b0925a31f14d",
+  "baslik_tr": "Rockstar, GTA 6 için yeni görev sorunlarını çözen bir güncelleme yayınladı",
+  "bd6": true,
+  "ozet": "Rockstar, Grand Theft Auto VI için yayınladığı yeni güncellemeyle oyuncuların ilerlemesini engelleyen kritik görev hatalarını düzeltti. Yaklaşık bir gigabyte boyutundaki yama; Fully Catered, Power Play ve The Cartel Heist görevlerindeki sorunları ortadan kaldırıyor. Ayrıca otomatik kayıt hataları, grafik sorunları ve görünmezlik gibi genel Hatalar da giderildi.",
+  "link": "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/"
+   }
+  ],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/gta-patch-3-1280x720.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+   "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/"
+  ],
+  "basliklar": [
+   "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
+   "New GTA 6 update fixes progression blockers and more"
+  ],
+  "ts": 1796731279.0,
+  "tarih": "08.12.2026 15:06"
+ },
+ {
+  "id": "1a1f80a676aebe61813a3f3a81babc9a",
+  "baslik_tr": "Blizzard, World of Warcraft için tüm arayüz ayarlarını sıfırlayacak",
+  "bd6": true,
+  "ozet": "World of Warcraft oyununun son güncellemesinde yaşanan bir hata nedeniyle oyuncuların arayüz ayarları, makroları ve tuş atamaları silindi. Bu sorunu çözmek için Blizzard, tüm kullanıcıların arayüz ayarlarını aralık ayındaki eski bir yedeğe döndüreceğini duyurdu.",
+  "link": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/"
+  ],
+  "basliklar": [
+   "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players"
+  ],
+  "ts": 1796730113.0,
+  "tarih": "08.12.2026 15:09"
+ },
+ {
+  "id": "4c1269996ac5f784c482dabbbc606578",
+  "baslik_tr": "World of Warcraft: Forever için yayınlanan yeni yama Rogue sınıfını güçlendirirken Warrior oyuncularını hayal kırıklığına uğrattı",
+  "bd6": true,
+  "ozet": "World of Warcraft: Forever için gelen yeni yama, Rogue sınıfının yeteneklerinde ciddi güçlendirmeler yaparken Warrior sınıfını tamamen unuttu. Oyuncular bu duruma tepki gösterirken, güncelleme ayrıca Dire Maul sandığı dahil olmak üzere bazı ganimet düzenlemeleri ve hata düzeltmeleri de içeriyor.",
+  "link": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-patch-buffs-rogues-and-brings-various-other-class-changes-but-still-leaves-warriors-in-the-dust/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/QJ7WdCAewE9Hz9wXpm9ssY-1920-80.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-patch-buffs-rogues-and-brings-various-other-class-changes-but-still-leaves-warriors-in-the-dust/"
+  ],
+  "basliklar": [
+   "WoW: Forever patch buffs Rogues and brings various other class changes – but leaves Warriors in dust"
+  ],
+  "ts": 1796729960.0,
+  "tarih": "08.12.2026 15:10"
+ },
+ {
+  "id": "1d379b000df48cf0fce2effc7e38fbad",
+  "baslik_tr": "Nvidia ekran kartı açığı NHN Cloud ağını vurdu ve Umamusume oyununu çevrimdışı bıraktı",
+  "bd6": true,
+  "ozet": "Güney Kore merkezli bulut şirketi NHN Cloud, Nvidia ekran kartı sürücülerindeki bir açığın hackerlar tarafından sömürülmesi sonucu saldırıya uğradı. Bu siber saldırı nedeniyle Cygames, Umamusume: Pretty Derby ve Granblue Fantasy dahil olmak üzere mobil oyunlarını inceleme amacıyla geçici olarak çevrimdışı duruma getirdi. Şirketler veri sızıntısı ihtimaline karşı güvenlik önlemleri alırken, oyunların sunucuları henüz kapalı tutuluyor.",
+  "link": "https://kotaku.com/nvidia-gpu-vulnerability-cygames-umamusume-pretty-derby-offline-hack-2001005694",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/umamusume-hack-1280x720.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://kotaku.com/nvidia-gpu-vulnerability-cygames-umamusume-pretty-derby-offline-hack-2001005694"
+  ],
+  "basliklar": [
+   "Nvidia GPU Vulnerabiilty Brings Down One Of The World’s Biggest Cloud Networks, And Umamusume With It"
+  ],
+  "ts": 1796729413.0,
+  "tarih": "08.12.2026 15:10"
+ },
+ {
+  "id": "2789fa0ca6abc9f9040e1ec8d52e9e00",
+  "baslik_tr": "Square Enix Collective, Japonya dışındaki içeriklerle çalışmak üzere yeniden faaliyete geçti",
+  "bd6": true,
+  "ozet": "Square Enix, A ve AA sınıfı oyunlar için yayıncılık ve yatırım kolu olan Square Enix Collective'i Japonya dışından içerikler sunmak amacıyla yeniden başlattı. Şirket, bu birimin küresel büyüme için stratejik öneme sahip olduğunu belirtti.",
+  "link": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+  "kaynak": "GamesIndustry.biz",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan"
+  ],
+  "basliklar": [
+   "Square Enix Collective returns to \"work with content originating beyond Japan\""
+  ],
+  "ts": 1796729190.0,
+  "tarih": "08.12.2026 15:11"
+ },
+ {
+  "id": "3103d09ac0c9daea8a8ce80f42eedf4c",
+  "baslik_tr": "Steam üzerinde ortaya çıkan gizli beta kayıtları Back 4 Blood 2 oyununun geliştirildiğini doğruladı",
+  "bd6": true,
+  "ozet": "Turtle Rock stüdyosunun geliştirdiği Back 4 Blood 2 oyununa ait kapalı beta kayıtları Steam platformunda görüntülendi. Sızdırılan görseller, helikopterden inen dört yeni kahramanı ve serinin ikonik düşman türü Tallboy karakterinin geri döneceğini gösteriyor. Yaklaşan The Game Awards etkinliğinde oyunun resmi olarak duyurulması ve sürpriz bir beta sürümünün yayınlanması bekleniyor. İlk oyun 2011 yılında çıkış yapmış ve kart sistemi ile Roguelite unsurları nedeniyle eleştirmenlerden karışık yorumlar almıştı.",
+  "link": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+  ],
+  "basliklar": [
+   "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears"
+  ],
+  "ts": 1796728280.0,
+  "tarih": "08.12.2026 15:11"
+ },
+ {
+  "id": "71e7cc3a568154a8e233c3d96b3a7057",
+  "baslik_tr": "Path of Exile 2 1.0 sürümünün yama notları romandan uzun oldu",
+  "bd6": true,
+  "ozet": "Grinding Gear Games, aksiyon RPG türündeki Path of Exile 2 oyununun tam sürümü için 35 bin kelimeden uzun devasa bir yama notu yayınladı. 11 Aralık'ta çıkacak 1.0 güncellemesiyle birlikte ana hikayenin son iki perdesi, yeni bölgeler, boss savaşları ve 120'den fazla yeni eşya türü oyuna ekleniyor. Ayrıca güncelleme ile birlikte yerel eşli oyun desteği ve ölüm özeti gibi yenilikler de oyunculara sunuluyor.",
+  "link": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-patch-notes-are-over-35-000-words-long-introducing-the-last-2-acts-in-the-story-couch-co-op-and-more-for-the-action-rpg/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg",
+  "puan": 5.88,
+  "linkler": [
+   "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-patch-notes-are-over-35-000-words-long-introducing-the-last-2-acts-in-the-story-couch-co-op-and-more-for-the-action-rpg/"
+  ],
+  "basliklar": [
+   "Path of Exile 2 1.0 patch notes are over 35,000 words long, introducing the last 2 acts and more"
+  ],
+  "ts": 1796728155.0,
+  "tarih": "08.12.2026 15:11"
+ },
+ {
   "id": "c068107084f8ffb6a45c96511eb13f3c",
   "baslik_tr": "Onimusha: Way of the Sword satış rakamıyla Capcom'un yüzünü güldürdü",
   "bd6": true,
@@ -706,6 +872,10 @@
    {
     "ad": "GameSpot",
     "link": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/"
+   },
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -714,7 +884,8 @@
    "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
    "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/",
    "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-   "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/"
+   "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
+   "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav"
   ],
   "basliklar": [
    "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
@@ -723,7 +894,8 @@
    "EA’s Iron Man “May Have” Used Generative AI",
    "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
    "EA removes Marvel's Iron Man's confusing gen AI Steam disclosure, making it even more confusing",
-   "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI"
+   "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
+   "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav"
   ],
   "ts": 1796666260.0,
   "tarih": "07.12.2026 21:06"
@@ -4127,157 +4299,5 @@
   ],
   "ts": 1796332525.0,
   "tarih": "04.12.2026 13:07"
- },
- {
-  "id": "67ee0efe10ab9fd31fe5409b02167b3a",
-  "baslik_tr": "Taktiksel Roguelite oyunu Shadowstone satranç benzeri yapısıyla dikkat çekiyor",
-  "bd6": true,
-  "ozet": "Secret Door ekibi tarafından geliştirilen taktiksel Roguelite türündeki Shadowstone, kart oyunlarından ziyade satranca benzeyen yapısıyla öne çıkıyor. Altıgen ızgara tabanlı savaş alanında konumlanmanın büyük önem taşıdığı oyun için bir Steam demosu yayımlandı. Tek başına veya en fazla dört oyuncuyla oynanabilen yapımda karakter yeteneklerinin birleştirilmesi ve stratejik ekip çalışması kritik rol oynamaktadır. Ayrıca oyuna yeni bir paladin karakterinin ekleneceği açıklandı.",
-  "link": "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/QmrvJMEzMSdCeftVAcEted-1920-80.jpg",
-  "puan": 4.38,
-  "linkler": [
-   "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game/"
-  ],
-  "basliklar": [
-   "Tactical roguelite Shadowstone is 'more like chess rather than a card game'"
-  ],
-  "ts": 1796332222.0,
-  "tarih": "04.12.2026 13:07"
- },
- {
-  "id": "7c7bd5cf1349d6e67a7fd4c6fb52612f",
-  "baslik_tr": "Cassette Beasts 2002 oyununun çıkış tarihi açıklandı",
-  "bd6": true,
-  "ozet": "Yaratık toplama serisinin yeni oyunu Cassette Beasts 2002, 4 Mart 2027 tarihinde çıkış yapacak. Oyuncular, ilk oyundaki karakterlerini aktarabilecekleri yapımda 57 binden fazla füzyon kombinasyonunu deneyimleyebilecek. Tamamen seslendirilmiş 12 yoldaşın yer alacağı oyun, Steam üzerinden istek listesine eklenebiliyor.",
-  "link": "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/WsA5ra4DUUTJFfCjtztMtF-1920-80.png",
-  "puan": 4.67,
-  "linkler": [
-   "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
-  ],
-  "basliklar": [
-   "Cassette Beasts 2002 finally gets a launch date"
-  ],
-  "ts": 1796333371.0,
-  "tarih": "04.12.2026 11:06"
- },
- {
-  "id": "5d044f8da0357ab0580ca32359afa771",
-  "baslik_tr": "Kedi kaçıran goblinlerin peşine düşeceğiniz boomer shooter türündeki Street Witch duyuruldu",
-  "bd6": true,
-  "ozet": "Kedisi The Dark Princess kaçırılan cadı Megan'ın intikam mücadelesini konu alan Street Witch duyuruldu. 90'lı yılların klasik nişancı oyunlarından ilham alan yapımda silahların ve düşmanların tasarımı için gerçek dünyadaki nesne ve kişilerin dijitalleştirilmiş fotoğrafları ile videoları kullanılıyor. Mart 2027 tarihinde çıkış yapacak olan oyun Steam üzerinden istek listesine eklenebiliyor.",
-  "link": "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/7jeV8RTuxU7GH3ZjrbGvLH-1920-80.png",
-  "puan": 4.67,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/"
-  ],
-  "basliklar": [
-   "Street Witch is a pill-popping, spell-slinging, door-kicking boomer shooter where you hunt down the goblins that kidnapped your cat, and it is literally '90s to its bones"
-  ],
-  "ts": 1796333255.0,
-  "tarih": "04.12.2026 11:06"
- },
- {
-  "id": "c149f081bd1df5f72446472114a3cbb9",
-  "baslik_tr": "Mutfak temalı roguelike deste kart oyunu Arcane Eats için yeni fragman yayınlandı",
-  "bd6": true,
-  "ozet": "Mutfak temalı roguelike deste kart oyunu Arcane Eats için yeni bir fragman yayınlandı. Oyun, oyuncuların hayali müşteriler için malzeme kartlarını birleştirerek yemekler hazırlamasını sağlıyor. 2027 yılında çıkması planlanan yapımın ücretsiz Steam demosu şu anda erişilebilir durumda.",
-  "link": "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/RLiDU4zrwWtjLQq74SKBA4-1920-80.png",
-  "puan": 4.67,
-  "linkler": [
-   "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/"
-  ],
-  "basliklar": [
-   "Tuck into the delicious new trailer for Arcane Eats, a roguelike deckbuilder with a culinary twist"
-  ],
-  "ts": 1796333222.0,
-  "tarih": "04.12.2026 11:06"
- },
- {
-  "id": "5a5f82289a1e73558cab7f5dc17f42af",
-  "baslik_tr": "Nintendo Switch oyunları da artan RAM maliyetlerinden etkilenmeye başladı",
-  "bd6": true,
-  "ozet": "Yapay zeka veri merkezlerinin artan talebi nedeniyle RAM ve SSD fiyatlarındaki yükseliş, fiziksel Nintendo Switch oyun kartuşlarını da etkilemeye başladı. Şirket, yapımcıları indirme gerektiren oyun kartı seçeneklerine yönlendiriyor. Depolama maliyetlerinin artması ve üreticilerin yapay zeka pazarına odaklanması bu durumda etkili olurken, bellek arzı sıkıntısının önümüzdeki yıllarda da devam etmesi bekleniyor.",
-  "link": "https://www.ign.com/articles/ramageddon-seems-to-be-coming-for-physical-switch-games-now-too",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2025/06/09/switch-2-games-on-sale-ign-1749483472293.png",
-  "puan": 4.67,
-  "linkler": [
-   "https://www.ign.com/articles/ramageddon-seems-to-be-coming-for-physical-switch-games-now-too"
-  ],
-  "basliklar": [
-   "RAMageddon Seems to Be Coming for Physical Switch Games Now, Too"
-  ],
-  "ts": 1796333174.0,
-  "tarih": "04.12.2026 11:06"
- },
- {
-  "id": "d9d5fde95a21ae008cb004345b006f3f",
-  "baslik_tr": "Mount & Blade hayranlarına hitap eden yeni RTS oyunu Sword & Banner duyuruldu ve demosu çıktı",
-  "bd6": true,
-  "ozet": "Mount & Blade serisini andıran strateji unsurlarıyla dikkat çeken yeni RTS oyunu Sword & Banner duyuruldu. Bitrot Games tarafından geliştirilen yapım, oyunculara geniş bir dünya haritası üzerinde ordularını yönetme ve taktiksel savaşlara katılma imkanı sunuyor. Geleneksel kuşbakışı savaş mekaniklerine sahip oyunun oynanabilir demosu Steam üzerinden oyuncuların erişimine açıldı.",
-  "link": "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/J7NAzy26sphEqu5FTwpPAi-1920-80.png",
-  "puan": 4.67,
-  "linkler": [
-   "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/"
-  ],
-  "basliklar": [
-   "Upcoming RTS Sword & Banner tickles all the Mount & Blade-loving parts of my brain, and you can try the demo right now"
-  ],
-  "ts": 1796333159.0,
-  "tarih": "04.12.2026 11:07"
- },
- {
-  "id": "1b02b257c1f41885c0096fd6e3ca4730",
-  "baslik_tr": "MindsEye oyununun tartışmalı Blacklisted görevi sessizce kaldırıldı",
-  "bd6": true,
-  "ozet": "Build a Rocket Boy stüdyosunun geliştirdiği MindsEye oyunundan Blacklisted adlı DLC görevi sessizce kaldırıldı. YouTuber Cyber Boi ile yaşanan yasal süreçlerin hemen ardından yapılan bu hamle, görevde yer alan maskeli karakterin bu YouTuber'a benzetilmesi nedeniyle dikkat çekti. Geliştirici ekip konuya dair herhangi bir açıklama yapmadı.",
-  "link": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/XJKt9MC3p93A2vonpRvZVe-1920-80.jpg",
-  "puan": 4.66,
-  "linkler": [
-   "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
-  ],
-  "basliklar": [
-   "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it"
-  ],
-  "ts": 1796333058.0,
-  "tarih": "04.12.2026 11:07"
- },
- {
-  "id": "66a0f3de31e150f9902bd77353838f4a",
-  "baslik_tr": "Fırıncılık simülasyonu ve zindan tarayıcısı birleşimi Acornia: Mirror Worlds duyuruldu",
-  "bd6": true,
-  "ozet": "Tinykin geliştiricilerinin yeni oyunu Acornia: Mirror Worlds duyuruldu. Oyun, hamur işlerini silaha dönüştüren sincap Alva'nın maceralarını konu alıyor. Oyuncular köyü yönetirken aynı zamanda zindanlarda savaşacak. Oyun, 4 Mart 2027 tarihinde çıkış yapacak ve gelecek yılın başında bir demosu yayınlanacak.",
-  "link": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/UgVFfmpRC672ub9phhTSp7-1920-80.png",
-  "puan": 4.66,
-  "linkler": [
-   "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/"
-  ],
-  "basliklar": [
-   "Become a croissant-spitting squirrel in Acornia: Mirror Worlds, a baking sim dungeon crawler where pastries are your weapons"
-  ],
-  "ts": 1796333000.0,
-  "tarih": "04.12.2026 11:07"
  }
 ]
