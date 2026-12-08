@@ -134,14 +134,27 @@
   "ozet": "Turtle Rock stüdyosunun geliştirdiği Back 4 Blood 2 oyununa ait kapalı beta kayıtları Steam platformunda görüntülendi. Sızdırılan görseller, helikopterden inen dört yeni kahramanı ve serinin ikonik düşman türü Tallboy karakterinin geri döneceğini gösteriyor. Yaklaşan The Game Awards etkinliğinde oyunun resmi olarak duyurulması ve sürpriz bir beta sürümünün yayınlanması bekleniyor. İlk oyun 2011 yılında çıkış yapmış ve kart sistemi ile Roguelite unsurları nedeniyle eleştirmenlerden karışık yorumlar almıştı.",
   "link": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
   "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/fps/back-4-blood-2-appears-on-steam-database-potentially-pointing-to-a-big-reveal-from-left-4-dead-veterans-at-turtle-rock/"
+   },
+   {
+    "ad": "PCGamesN",
+    "link": "https://www.pcgamesn.com/back-4-blood/2-closed-beta-test-steam-backend"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.89,
   "linkler": [
-   "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak"
+   "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+   "https://www.gamesradar.com/games/fps/back-4-blood-2-appears-on-steam-database-potentially-pointing-to-a-big-reveal-from-left-4-dead-veterans-at-turtle-rock/",
+   "https://www.pcgamesn.com/back-4-blood/2-closed-beta-test-steam-backend"
   ],
   "basliklar": [
-   "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears"
+   "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+   "Back 4 Blood 2 appears on Steam database, potentially pointing to a big reveal from Left 4 Dead veterans",
+   "A closed beta for Back 4 Blood 2 has appeared on Steam's backend. Left 4 Dead fans rejoice"
   ],
   "ts": 1796728280.0,
   "tarih": "08.12.2026 15:11"
@@ -191,14 +204,21 @@
   "ozet": "Eski Blizzard CCO'su Rob Pardo, mali sıkıntılar nedeniyle Bonfire Studios stüdyosunu kapatma kararı aldıklarını duyurdu. Stüdyonun ilk oyunu olan Arkheron, Erken Erişim çıkışının ardından yeterli oyuncu sayısına ve gelire ulaşamadığı için 31 Aralık 2026 tarihinde sunucularını kapatacak. Ekip, oyun ve ek içerikler için tam para iadesi yapılacağını açıkladı.",
   "link": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
   "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/arkheron.webp?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.88,
   "linkler": [
-   "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money"
+   "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+   "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes"
   ],
   "basliklar": [
-   "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money"
+   "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+   "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes"
   ],
   "ts": 1796720940.0,
   "tarih": "08.12.2026 13:06"
@@ -433,14 +453,21 @@
   "ozet": "Gaijin Entertainment, gizli askeri belge sızıntılarıyla ünlenen resmi War Thunder forumunu kapatma kararı aldı. Şirket, forumun 28 Aralık'ta salt okunur moda geçirileceğini ve 8 Şubat 2027'de tamamen kaldırılacağını duyurdu. Forum içeriklerinin silinecek olması ve yerine Discord'un geçecek olması toplulukta tepkiyle karşılandı.",
   "link": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/war-thunder-forums-known-for-leaking-military-secrets-shutting-down-2001005697"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-1920-80.jpg",
   "puan": 5.67,
   "linkler": [
-   "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/"
+   "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
+   "https://kotaku.com/war-thunder-forums-known-for-leaking-military-secrets-shutting-down-2001005697"
   ],
   "basliklar": [
-   "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year"
+   "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+   "End Of An Era: The War Thunder Forums Known For Leaking Military Secrets Are Shutting Down"
   ],
   "ts": 1796681231.0,
   "tarih": "08.12.2026 03:45"
@@ -921,7 +948,8 @@
   ],
   "basliklar": [
    "UK Government launches enquiry into the state of the games industry",
-   "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry"
+   "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+   "UK Parliament launches inquiry into the state of the games industry"
   ],
   "ts": 1796665940.0,
   "tarih": "07.12.2026 21:06"
