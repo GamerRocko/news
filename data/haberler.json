@@ -1,5 +1,24 @@
 [
  {
+  "id": "af87c0319bf091a62728f6299f7d33e7",
+  "baslik_tr": "CD Projekt Red çalışan verimliliği için dahili yapay zeka araçları geliştiriyor",
+  "bd6": true,
+  "ozet": "CD Projekt Red, üretim süreçlerini hızlandırmak amacıyla şirket içi yapay zeka araçları geliştirdiğini açıkladı. Şirketin finans müdürü Piotr Nielubowicz, oyuncuların gördüğü ve deneyimlediği hikaye, grafik, animasyon ile müzik gibi unsurların tamamen insanlar tarafından üretilmeye devam edeceğini belirtti. Öte yandan stüdyo, 2027 yılı sonuna kadar çalışan sayısını artırmayı planlıyor ve The Witcher 4, Cyberpunk 2 ile Sirius gibi projeler üzerinde çalışmayı sürdürüyor.",
+  "link": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
+  "kaynak": "GamesIndustry.biz",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people"
+  ],
+  "basliklar": [
+   "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\""
+  ],
+  "ts": 1796810380.0,
+  "tarih": "09.12.2026 13:06"
+ },
+ {
   "id": "6fb942071b75118259b305de07922efa",
   "baslik_tr": "Valorant oyununa Arcane stüdyosu Fortiche imzalı kısa film geliyor",
   "bd6": true,
@@ -617,7 +636,8 @@
    "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it"
   ],
   "basliklar": [
-   "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it"
+   "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+   "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it"
   ],
   "ts": 1796757090.0,
   "tarih": "08.12.2026 23:08"
@@ -701,6 +721,10 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg",
@@ -708,12 +732,14 @@
   "linkler": [
    "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
    "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
-   "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs"
+   "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs",
+   "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
   ],
   "basliklar": [
    "PlayStation devs have till December 2027 to make their final physical games, according to new report",
    "PlayStation Officially Sets Final Deadline for Physical Game Discs",
-   "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs"
+   "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs",
+   "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away"
   ],
   "ts": 1796754103.0,
   "tarih": "08.12.2026 23:09"
@@ -771,6 +797,10 @@
    {
     "ad": "PC Gamer",
     "link": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/"
+   },
+   {
+    "ad": "GamesIndustry.biz",
+    "link": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_103bb6df9ddfd8e93cbe28ad2066e4a2bfbce54e-1920x1080.jpg",
@@ -778,12 +808,14 @@
   "linkler": [
    "https://www.polygon.com/obamas-south-of-midnight-tv-show-announced/",
    "https://gameinformer.com/2026/12/08/south-of-midnight-tv-series-adaptation-in-the-works-at-obama-founded-production-company",
-   "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/"
+   "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
+   "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions"
   ],
   "basliklar": [
    "The Obamas’ First Video Game Adaptation Officially Targets One of 2025's Most Underrated Games",
    "South Of Midnight TV Series Adaptation In The Works At Obama-Founded Production Company",
-   "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'"
+   "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
+   "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions"
   ],
   "ts": 1796752711.0,
   "tarih": "08.12.2026 21:06"
@@ -4256,32 +4288,6 @@
    "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 4-10)"
   ],
   "ts": 1796421715.0,
-  "tarih": "05.12.2026 01:06"
- },
- {
-  "id": "79ec28e852dab22f9d7582b3ed97f990",
-  "baslik_tr": "Epic Games, Fortnite oyununun yeni hazine saatlerini duyurdu",
-  "bd6": true,
-  "ozet": "Epic Games, Fortnite oyununda Bölüm 7'nin sonuna yaklaşılırken Pirate Shop Access jetonunu bulma şansını artıran özel bonus hazine saatleri etkinliğini duyurdu. Bu nadir jetonu sandıklardan çıkaran oyuncular, iki hafta boyunca mağazadaki içeriklere tamamen ücretsiz erişim kazanıyor. Etkinlik kapsamında düşme oranları üçe katlanırken, cumartesi günü ise Out of Time canlı etkinliği gerçekleşecek.",
-  "link": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end"
-   }
-  ],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fortnite-treasure-hunters-map.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
-   "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end"
-  ],
-  "basliklar": [
-   "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
-   "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End"
-  ],
-  "ts": 1796421563.0,
   "tarih": "05.12.2026 01:06"
  }
 ]
