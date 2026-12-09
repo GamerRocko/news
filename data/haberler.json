@@ -1,19 +1,185 @@
 [
  {
+  "id": "83117cb20321d68ecdefcefb5d109790",
+  "baslik_tr": "GTA 6 oyunundaki gizemli radyo mesaji oyuncuları korkutuyor",
+  "bd6": true,
+  "ozet": "GTA 6 oyuncuları, CircoLoco Records radyosunda çalınan şarkıyı kesen korkunç ve çözülmemiş bir mesaj keşfetti. Haritanın sınırları dışındaki gizli bir kasabaya işaret eden bu gizemli anonsun ardındaki sır henüz çözülemedi.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Vzfuw5FNSSuZ4qitibKnSX-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/"
+  ],
+  "basliklar": [
+   "GTA 6 is a horror game now that its spookiest unsolved mystery is beaming through car radios"
+  ],
+  "ts": 1796777817.0,
+  "tarih": "09.12.2026 05:05"
+ },
+ {
+  "id": "c06455c0bf7485e26ec0b9a0143a36c9",
+  "baslik_tr": "Samsung dram fiyatlarını iddiaya göre yüzde 20 oranında artırdı",
+  "bd6": true,
+  "ozet": "Güney Kore kaynaklı haberlere göre Samsung, dördüncü çeyrekte DRAM fiyatlarında yaklaşık yüzde 20'lik bir artış gerçekleştirdi. Özellikle yapay zeka bellekleri olarak öne çıkan sunucu DRAM ve yüksek bant genişlikli bellek türlerinde fiyat artışlarının oldukça yüksek olduğu belirtiliyor.",
+  "link": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Fwp5FuJFvR6crHHitFXJXE-1920-80.jpg",
+  "puan": 4.8,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/"
+  ],
+  "basliklar": [
+   "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone"
+  ],
+  "ts": 1796747474.0,
+  "tarih": "09.12.2026 05:06"
+ },
+ {
+  "id": "3cea249769a5094b5339c47619a6b16b",
+  "baslik_tr": "Blizzard vet stüdyosu bonfires studios kapatılıyor",
+  "bd6": true,
+  "ozet": "Eski Blizzard çalışanı ROB Pardo'nun kurduğu Bonfire Studios, ilk oyunu Arkheron'un çıkışından sadece on bir gün sonra stüdyoyu kapatma kararı aldı. Steam Erken Erişim ve konsollar için piyasaya sürülen PvP oyunu, yetersiz gelir nedeniyle stüdyoyu ayakta tutamadı. Ekip, oyun için geri ödemelerin yapılacağını ve sunucuların 31 Aralık 2026 tarihinde kapatılacağını açıkladı.",
+  "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/battle-royale/ex-blizzard-leads-new-studio-to-close-11-days-after-debut-games-release-our-early-access-launch-fell-well-short-of-the-player-population-and-revenue-we-needed/"
+   }
+  ],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt660e0bd01d6022d6/6b182fc51bb25a006324eee4/arkheronfeatured.jpg?width=720&quality=80&disable=upscale",
+  "puan": 4.79,
+  "linkler": [
+   "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+   "https://www.gamesradar.com/games/battle-royale/ex-blizzard-leads-new-studio-to-close-11-days-after-debut-games-release-our-early-access-launch-fell-well-short-of-the-player-population-and-revenue-we-needed/"
+  ],
+  "basliklar": [
+   "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+   "Ex-Blizzard lead's new studio to close 11 days after debut game's Early Access release"
+  ],
+  "ts": 1796747025.0,
+  "tarih": "09.12.2026 05:06"
+ },
+ {
+  "id": "a56da7cdc17039de2bdb26fb6709ac29",
+  "baslik_tr": "ARC Raiders ve Marathon oyunlarına bugün saf PvE modu ekleniyor",
+  "bd6": true,
+  "ozet": "Extraction nişancı oyunları türündeki ARC Raiders ve Marathon, oyuncu talepleri doğrultusunda bünyelerine kalıcı PvE modları ekliyor. ARC Raiders, PvP'yi devre dışı bırakan Ceasefire harita koşulunu içeren 2.9.0 güncellemesini yayınlarken; Bungie ve Sony ortaklığındaki Marathon ise yeni Expedition modu ve Tick Queen boss savaşını içeren Symbiosis güncellemesini oyuna getiriyor.",
+  "link": "https://www.gamesradar.com/games/fps/arc-raiders-and-marathon-are-both-adding-pve-today-if-youre-wondering-how-extraction-shooters-are-doing/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/64LbJdiSjPgsfHVnHWr6yK-1920-80.jpg",
+  "puan": 4.77,
+  "linkler": [
+   "https://www.gamesradar.com/games/fps/arc-raiders-and-marathon-are-both-adding-pve-today-if-youre-wondering-how-extraction-shooters-are-doing/"
+  ],
+  "basliklar": [
+   "Arc Raiders and Marathon both add PvE today, if you're wondering how extraction shooters are doing"
+  ],
+  "ts": 1796746503.0,
+  "tarih": "09.12.2026 05:06"
+ },
+ {
+  "id": "7eb7cc0817bfcf3119163720ba310212",
+  "baslik_tr": "Warframe ve Overwatch yeni dedektif karakterleri nedeniyle sosyal medyada kapıştı",
+  "bd6": true,
+  "ozet": "Overwatch ve Warframe oyunlarına çok yakın tarihlerde dedektif temalı yeni karakterlerin eklenecek olması, iki yapımın geliştiricileri ve oyuncuları arasında eğlenceli bir rekabete yol açtı. Overwatch yeni kahramanı Hudson'ı tanıtırken, Warframe kreatif direktörü Rebb Ford ise bu hamleye benzer bir karakter olan Brysko ile karşılık verdi.",
+  "link": "https://kotaku.com/warframe-tau-brysko-overwatch-hudson-detective-release-date-2001006196",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/overwarframe.jpg",
+  "puan": 4.77,
+  "linkler": [
+   "https://kotaku.com/warframe-tau-brysko-overwatch-hudson-detective-release-date-2001006196"
+  ],
+  "basliklar": [
+   "Warframe And Overwatch Hilariously End Up In A Battle Of Rival Detectives"
+  ],
+  "ts": 1796746451.0,
+  "tarih": "09.12.2026 05:06"
+ },
+ {
+  "id": "01daa87a824aa7c32c6322552a8439dc",
+  "baslik_tr": "Cyberpunk 2077 oyununun yeni güncellemesi çift silah kullanımını zayıflattı",
+  "bd6": true,
+  "ozet": "Cyberpunk 2077 için yayınlanan son güncelleme, çatışma ve mod sistemlerinde değişiklikler getirirken çift silah kullanımını yavaşlattı. Zaten zayıf bulunduğu düşünülen bu mekaniğin daha da zayıflatılması oyuncuların tepkisini çekti. Güncellemeyle birlikte Boar Carver Knife silahsı ikonik statü kazanırken, konsollarda mod verilerini temizleme seçeneği de eklendi.",
+  "link": "https://www.gamesradar.com/games/cyberpunk/new-cyberpunk-2077-patch-inexplicably-nerfs-dual-wielding-which-players-called-remarkably-awful-already/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/TkoGsTQHLWzDaToA5fKE66-1920-80.jpg",
+  "puan": 4.76,
+  "linkler": [
+   "https://www.gamesradar.com/games/cyberpunk/new-cyberpunk-2077-patch-inexplicably-nerfs-dual-wielding-which-players-called-remarkably-awful-already/"
+  ],
+  "basliklar": [
+   "New Cyberpunk 2077 patch nerfs dual-wielding, which players called \"remarkably awful already\""
+  ],
+  "ts": 1796746308.0,
+  "tarih": "09.12.2026 05:06"
+ },
+ {
+  "id": "7dee907b0dcad7394f392f3a73fc5035",
+  "baslik_tr": "Onimusha: Way of the Sword 3 ayda 2 milyon kopya satış barajını aştı",
+  "bd6": true,
+  "ozet": "Capcom tarafından geliştirilen Onimusha: Way of the Sword, çıkışından bu yana geçen üç aylık sürede 2 milyon kopya satış rakamını geride bıraktı. Yapımcılar, oyunun çıkışının üzerinden üç ay geçmesine rağmen hâlâ çok sayıda oyuncunun oynamaya devam etmesinden dolayı büyük bir şaşkınlık ve mutluluk duyduklarını belirtti. Öte yandan yapım, The Game Awards töreninde en iyi aksiyon oyunu kategorisinde ödül için yarışacak.",
+  "link": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1920-80.jpg",
+  "puan": 4.75,
+  "linkler": [
+   "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/"
+  ],
+  "basliklar": [
+   "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'"
+  ],
+  "ts": 1796745905.0,
+  "tarih": "09.12.2026 05:07"
+ },
+ {
+  "id": "2bd295f4f09c8dc7e275e8e62537ab06",
+  "baslik_tr": "Grand Theft Auto VI için yayınlanan yeni güncelleme hataları gideriyor",
+  "bd6": true,
+  "ozet": "Rockstar Games, Grand Theft Auto VI için yeni bir güncelleme yayınladı. Bu yama; bozulan hikaye görevlerini, otomatik kayıt sorunlarını, oyuncu modellerindeki hataları ve grafik problemlerini ortadan kaldırıyor.",
+  "link": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/08/b7942c26/1a2561c9fdf79-screenshotUrl.JPG.webp",
+  "puan": 4.57,
+  "linkler": [
+   "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model"
+  ],
+  "basliklar": [
+   "Grand Theft Auto VI: Latest Update Fixes Broken Story Missions, Autosave And Player Model Bugs, And More"
+  ],
+  "ts": 1796740852.0,
+  "tarih": "09.12.2026 05:07"
+ },
+ {
   "id": "9428a3f9e65f957441479dacb82f92d6",
   "baslik_tr": "Warframe direktörü, ekran kartı kıtlığı sürerse oyunun 2012 donanımında bile çalışacağını belirtti",
   "bd6": true,
   "ozet": "Yapay zeka merkezleri yüzünden ekran kartı fiyatları artmaya devam ederken, Warframe yaratıcı yönetmeni Rebecca Ford oyunun optimizasyonuna güveniyor. Ford, Nvidia ve AMD gibi üreticiler oyuncu pazarından tamamen çekilse bile Warframe oyununun 2012 yılına ait donanımlarda bile sorunsuz çalışabileceğini ifade etti.",
   "link": "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/nxYXfgLqXRTg86fQX7u4Qm-1920-80.jpg",
   "puan": 5.97,
   "linkler": [
-   "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/"
+   "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/",
+   "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/"
   ],
   "basliklar": [
-   "Warframe director says the game will run on \"your 2012 hardware\" if it has to amid GPU shortages"
+   "Warframe director says the game will run on \"your 2012 hardware\" if it has to amid GPU shortages",
+   "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'"
   ],
   "ts": 1796774609.0,
   "tarih": "09.12.2026 03:16"
@@ -4117,186 +4283,5 @@
   ],
   "ts": 1796414844.0,
   "tarih": "05.12.2026 01:07"
- },
- {
-  "id": "a4380f7c720cf45dc61339dab09b9172",
-  "baslik_tr": "Godot Engine geliştiricileri konsol port araçlarını artık doğrudan kullanabilecek",
-  "bd6": true,
-  "ozet": "W4 Games, konsol port teknolojisini Godot Foundation'a bağışladı. Bu bağış sayesinde Godot Engine kullanan geliştiriciler, konsol port araçlarına artık W4 Games aracı olmadan doğrudan ve ücretsiz olarak erişebilecek. Godot Foundation yakın gelecekte PlayStation 5 ve Xbox Series X/S desteği sunmayı planlarken, Nintendo Switch için de aktif olarak çalışıyor. W4 Games ise geliştiricilere profesyonel destek sunan önerilen kurumsal hizmet ortağı olarak kalmaya devam edecek. Geçiş süreci 2027 yılında başlaması planlanıyor.",
-  "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
-  "kaynak": "Game Developer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte91aad09ff6b9f8d/68c97392119dea5dcdb4bf43/godot_logo.jpg?width=720&quality=80&disable=upscale",
-  "puan": 5.51,
-  "linkler": [
-   "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
-  ],
-  "basliklar": [
-   "Developers using Godot Engine can now port to console without going through W4 Games"
-  ],
-  "ts": 1796407750.0,
-  "tarih": "05.12.2026 01:07"
- },
- {
-  "id": "45c64cab8330109d8472e210738c2c59",
-  "baslik_tr": "CircoLoco Records, GTA 6 müziklerini Vice City Dreamin albümüyle mart 2027'de yayınlayacak",
-  "bd6": true,
-  "ozet": "Rockstar ortağı CircoLoco Records, GTA 6 müziklerini Vice City Dreamin' albümüyle mart 2027'de dinleyicilerle buluşturacak. Albüm, oyunun radyo istasyonundaki elektronik ve dans müziklerini tüm büyük akış servislerinde sunacak.",
-  "link": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg",
-  "puan": 5.39,
-  "linkler": [
-   "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/"
-  ],
-  "basliklar": [
-   "GTA 6 Officially Gets a Brand New Release in March 2027"
-  ],
-  "ts": 1796404404.0,
-  "tarih": "05.12.2026 01:07"
- },
- {
-  "id": "1a7c59912239a384ca27a36b7e09454c",
-  "baslik_tr": "Ea şirketinin Iron Man fragmanı neden erken yayınlandı?",
-  "bd6": true,
-  "ozet": "Geçtiğimiz günlerde ortaya çıkan EA imzasını taşıyan Iron Man oyununa ait fragmanın asıl olarak önümüzdeki hafteki The Game Awards etkinliğinde gösterilmesi planlanıyordu. Ağustos ayındaki sızıntı sebebiyle pazarlama planlarında büyük değişiklik yapıldı ve fragman etkinlikten önce paylaşıldı. Motive Studio tarafından geliştirilen yapım uzun süredir sessizliğini koruyordu.",
-  "link": "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/EA-iron-man-1280x720.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231",
-   "https://kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305",
-   "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
-   "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
-  ],
-  "basliklar": [
-   "EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked",
-   "Motive’s Iron Man Looks Pretty Sick In Its First Trailer",
-   "Marvel's Iron Man Locks In 2027 Release With First Trailer",
-   "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak"
-  ],
-  "ts": 1796414455.0,
-  "tarih": "04.12.2026 23:06"
- },
- {
-  "id": "82f6c9e1140babf755b3ef41b85300d9",
-  "baslik_tr": "Carly Rae Jepsen, Grand Theft Auto 6 oyununu oynadığı anları paylaştı",
-  "bd6": true,
-  "ozet": "Pop şarkıcısı Carly Rae Jepsen, şarkısının yer aldığı Grand Theft Auto 6 oyununu oynamak için doğum gününde bir PS5 konsolu edindi. Şarkıcı, oyunun erken aşamalarındaki bir sokak yarışı sekansını oynarken çekilen videosunu hayranlarıyla paylaştı.",
-  "link": "https://kotaku.com/grand-theft-auto-6-gta-6-carly-rae-jepsen-run-away-with-me-video-playthrough-2001004238",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2026/11/gtacrj-1280x720.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://kotaku.com/grand-theft-auto-6-gta-6-carly-rae-jepsen-run-away-with-me-video-playthrough-2001004238",
-   "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions"
-  ],
-  "basliklar": [
-   "Watch Carly Rae Jepsen, A ‘Late In Life Gamer,’ Play Through Her Incredible GTA 6 Needle Drop",
-   "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions"
-  ],
-  "ts": 1796412645.0,
-  "tarih": "04.12.2026 23:06"
- },
- {
-  "id": "5ac4b7ae782a808a8c0762387607b505",
-  "baslik_tr": "Level-5 stüdyosu, Professor Layton and the New World of Steam oyunu için oyunculara sıkı içerik kısıtlamaları getirdi",
-  "bd6": true,
-  "ozet": "Level-5 stüdyosu, Professor Layton and the New World of Steam oyununun çıkışının ardından genel halk ve oyuncuların internette paylaşabileceği içerikler konusunda oldukça katı kurallar yayımladı. Şirket; birinci bölüm sonrasındaki video ve görselleri, bulmaca çözümlerini, gizli içerikleri ve oyunun itibarını zedeleyebilecek paylaşımları yasakladı. Bu durum, oyun dünyasında tepki ve şaşkınlıkla karşılandı.",
-  "link": "https://kotaku.com/come-off-it-level-5-you-cant-police-what-we-post-about-the-new-professor-layton-2001004221",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2025/12/maxresdefault.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://kotaku.com/come-off-it-level-5-you-cant-police-what-we-post-about-the-new-professor-layton-2001004221",
-   "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash"
-  ],
-  "basliklar": [
-   "Come Off It, Level-5, You Can’t Police What We Post About The New Professor Layton",
-   "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash"
-  ],
-  "ts": 1796410804.0,
-  "tarih": "04.12.2026 23:06"
- },
- {
-  "id": "5a02df3c1ea5268ee16ae67db3e3c4dd",
-  "baslik_tr": "Darktide tasarım direktörü Meltagun silahını eklemekten korktuğunu açıkladı",
-  "bd6": true,
-  "ozet": "Warhammer 40k evreninin simge silahı Meltagun, ücretsiz bir güncellemeyle Darktide oyununa ekleniyor. Tasarım direktörü Victor Magnuson, ikonik bir silahı eklemenin büyük sorumluluk taşıdığını ve bu süreçte endişe duyduklarını belirtti. Buna rağmen sonuçtan çok memnun olduklarını söyleyen Magnuson, bu silahın bugüne kadar yaptıkları en favori silah haline geldiğini ifade etti. Kısa menzilli ancak son derece yüksek hasar veren bu güçlü silah, 7 aralık tarihinde oyun severlerle buluşacak.",
-  "link": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/"
-  ],
-  "basliklar": [
-   "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'"
-  ],
-  "ts": 1796410800.0,
-  "tarih": "04.12.2026 23:06"
- },
- {
-  "id": "7736694a9b5c30e2fc18508caafea1d4",
-  "baslik_tr": "Darktide oyununun yeni Sister Novitiate sınıfı, takım arkadaşlarını kırbaçlayarak güçlendirmelerine olanak tanıyor",
-  "bd6": true,
-  "ozet": "Fatshark geliştirici ekibi, Darktide için gelecek yeni Sister Novitiate sınıfını tanıttı. 7 Aralık'ta oyuna eklenecek olan bu yeni sınıf, Neural Whip adlı silahıyla takım arkadaşlarını kırbaçlayarak onlara saldırı hızı ve dayanıklılık bonusu kazandırabilecek. Masaüstü oyunundan esinlenen bu yetenek, müttefikleri geçici olarak güçlendirirken sersemliğe karşı da bağışıklık sağlayacak.",
-  "link": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/"
-  ],
-  "basliklar": [
-   "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'"
-  ],
-  "ts": 1796410800.0,
-  "tarih": "04.12.2026 23:07"
- },
- {
-  "id": "da14da2fb7e6829a6fab3ef57f138ed0",
-  "baslik_tr": "Devolver Direct 2026 etkinliğinde duyurulan skating exploration oyunu North Shore tanıtıldı",
-  "bd6": true,
-  "ozet": "Devolver Direct 2026 sunumunda duyurulan North Shore, 19. Yüzyıl Kanadası'nın donmuş sularında geçen bir paten keşif oyunu olarak karşımıza çıkıyor. Ravine Studios tarafından geliştirilen yapımda oyuncular, momentum ve sürtünmeye dayalı gerçekçi paten mekanikleriyle tehlikeli ve doğaüstü bir dünyayı keşfedecekler. Çocukluğun hayal gücünü yetişkinliğin sert gerçekleriyle harmanlayan oyun, bulmacalar ve boss savaşları içeriyor. Çıkış tarihi henüz açıklanmayan North Shore, Steam üzerinden istek listesine eklenebiliyor.",
-  "link": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg",
-  "puan": 5.81,
-  "linkler": [
-   "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/"
-  ],
-  "basliklar": [
-   "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters"
-  ],
-  "ts": 1796409277.0,
-  "tarih": "04.12.2026 23:07"
  }
 ]
