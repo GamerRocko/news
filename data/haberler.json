@@ -1,5 +1,164 @@
 [
  {
+  "id": "04dc8c2920eb17f3c271c47da6945645",
+  "baslik_tr": "Sincapların şehir kurma oyunu Nutopia duyuruldu",
+  "bd6": true,
+  "ozet": "Irregular Shapes tarafından geliştirilen Nutopia, oyuncuların sincap kolonilerini yöneterek ağaçları korumasını sağlayan yeni bir şehir kurma oyunudur. Yapımda kaynak üretimi konveyör bantlar yerine yerçekimi ve bilye parkuru mekanikleriyle sağlanıyor.",
+  "link": "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Nutopia.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.97,
+  "linkler": [
+   "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia"
+  ],
+  "basliklar": [
+   "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia"
+  ],
+  "ts": 1796918030.0,
+  "tarih": "10.12.2026 19:06"
+ },
+ {
+  "id": "5bc5c7b18b3a416cc4e9ebdb3f723b39",
+  "baslik_tr": "007 First Light oyununa You Only Live Once adında ücretsiz indirilebilir içerik geldi",
+  "bd6": true,
+  "ozet": "IO Interactive tarafından geliştirilen 007 First Light için yeni ve ücretsiz bir indirilebilir içerik yayınlandı. You Only Live Once adını taşıyan bu paket; hiç ölmeden bitirmeyi gerektiren zorlu bir modu, Roguelite esintili Double or Die modunu, G2 Glasses adlı yeni aletle birlikte çeşitli zorluk ayarlarını ve silah kaplamalarını oyuna ekliyor.",
+  "link": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles"
+   }
+  ],
+  "gorsel": "https://gameinformer.com/s3/files/styles/body_default/public/2026/12/10/a91c709a/007_first_light_-_you_only_live_once_free_dlc_1-33_screenshot.jpg.webp",
+  "puan": 5.97,
+  "linkler": [
+   "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more",
+   "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles"
+  ],
+  "basliklar": [
+   "Free 007 First Light 'YOLO' DLC Adds New Gadget, Roguelike And Permadeath Modes, And More",
+   "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles"
+  ],
+  "ts": 1796917980.0,
+  "tarih": "10.12.2026 19:06"
+ },
+ {
+  "id": "50d234b93fa63fcfb3c77bbcf5cc222d",
+  "baslik_tr": "PlayStation Studios yöneticisine göre artan oyun bütçeleri endüstri için tehlikeli bir noktaya ulaştı",
+  "bd6": true,
+  "ozet": "PlayStation Studios baş teknoloji sorumlusu Luis Villegas, devasa bütçelerin endüstriyi tehlikeye attığını belirterek çözümün daha küçük ölçekli yapımlar hazırlamak ve yapay zekayı süreçlere dahil etmek olduğunu ifade etti. Yapay zekanın çalışanların yerini almaktan ziyade tekrar eden görevleri ortadan kaldırarak yaratıcı üretkenliği artırmayı amaçladığını vurgulayan Villegas, Sony ve PlayStation cephesinin bu teknolojiyi verimliliği yükseltmek amacıyla benimsediğini aktardı.",
+  "link": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/L2WH4mt4ZkrLgBJUyxkcQM-1920-80.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/"
+  ],
+  "basliklar": [
+   "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry"
+  ],
+  "ts": 1796916751.0,
+  "tarih": "10.12.2026 19:06"
+ },
+ {
+  "id": "52062b857872a554e45e9d5380ef117a",
+  "baslik_tr": "Mansour adlı geliştirici PS5 konsolunun en son yazılımını kırdığını iddia etti",
+  "bd6": true,
+  "ozet": "Sony tarafından kısa süre önce yayınlanan PlayStation 5 konsolunun 14.40 yazılım sürümünün bir geliştirici tarafından kırıldığı iddia edildi. Mansour adlı geliştirici, kstuff yazılımını yeniden yazarak bu başarıya ulaştığını ve konsolda bazı oyunları çalıştırdığını gösteren kısa videolar paylaştı. Diğer yazılımcılar bunun önemli bir gelişme olduğunu belirtirken, Sony'nin güvenlik önlemleri nedeniyle bu durumun konsol kırılma sahnesinin sonu olabileceği de ifade ediliyor.",
+  "link": "https://www.gamesradar.com/games/ps5s-latest-firmware-has-been-jailbroken-its-claimed-in-what-hackers-are-calling-the-finale-for-cracking-the-system/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/RwtEqGmFfTtB4YhLnsGrzX-1920-80.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.gamesradar.com/games/ps5s-latest-firmware-has-been-jailbroken-its-claimed-in-what-hackers-are-calling-the-finale-for-cracking-the-system/"
+  ],
+  "basliklar": [
+   "PS5's latest firmware has been jailbroken, it's claimed, just 1 week after the last update"
+  ],
+  "ts": 1796916155.0,
+  "tarih": "10.12.2026 19:07"
+ },
+ {
+  "id": "4f7e6979b2efe884d2b78b81754f83b0",
+  "baslik_tr": "PlayStation yöneticisi Luis Villegas yapay zeka araçlarının çalışanları değil süreçleri geliştirmek için kullanıldığını açıkladı",
+  "bd6": true,
+  "ozet": "PlayStation CTO'su Luis Villegas, yapay zeka araçlarının çalışanları işten çıkarmak için değil, onlarca yıllık iş süreçlerini optimize etmek ve verimliliği artırmak amacıyla kullanıldığını belirtti. Şirket, yapay zekayı yüz modelleme ve hile tespiti gibi tekrara dayalı işlerde değerlendirerek geliştiricilerin yaratıcı görevlere odaklanmasını sağlıyor. Ayrıca Villegas, 200 milyon doları aşan oyun bütçelerinin ve aşırı uzun oyun sürelerinin endüstri için tehlikeli bir noktaya ulaştığına dikkat çekerek oyun kapsamlarının yeniden gözden geçirilmesi gerektiğini vurguladı.",
+  "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+  "kaynak": "GamesIndustry.biz",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people"
+  ],
+  "basliklar": [
+   "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\""
+  ],
+  "ts": 1796914800.0,
+  "tarih": "10.12.2026 19:08"
+ },
+ {
+  "id": "5f940d75f57fde044d6496ed03c7c8c0",
+  "baslik_tr": "Sonic 4 fragmanındaki detay sevilen bir karakterin filme geleceğini gösteriyor",
+  "bd6": true,
+  "ozet": "Sonic 4 filminin fragmanında Maddie karakterinin giydiği gümüşi beyaz kazak, hayranların popüler kazak teorisi üzerinden Silver karakterinin filmde görüneceğine dair ipuçları veriyor. Geçmiş filmlerdeki kazak renklerinin jenerik sonrası sahnelerde görünen karakterleri önceden işaret etmesi, yeni yapımda da benzer bir sürpriz beklentisini artırıyor.",
+  "link": "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-continues-the-maddie-sweater-theory-and-its-probably-spoiled-a-major-cameo/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/kLpEFJwuQK3YRBbfGa7EWg-1920-80.jpg",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-continues-the-maddie-sweater-theory-and-its-probably-spoiled-a-major-cameo/"
+  ],
+  "basliklar": [
+   "Sonic 4 continues the Maddie sweater theory, and it's probably spoiled a major cameo"
+  ],
+  "ts": 1796913899.0,
+  "tarih": "10.12.2026 19:08"
+ },
+ {
+  "id": "896b248d85083cec602fd69b0357acd7",
+  "baslik_tr": "House House stüdyosu Untitled Goose Game oyununu Xbox mağazasından kaldırdı",
+  "bd6": true,
+  "ozet": "House House geliştiricisi, BDS boykotuna destek amacıyla Untitled Goose Game oyununu Xbox mağazasından kaldırdı. Stüdyo daha önce yeni oyunu Big Walk'u da Xbox platformuna getirmeyeceğini açıklamıştı. Benzer şekilde daha önce Maddy Makes Games de Celeste ve Towerfall oyunlarını platformdan çekmişti.",
+  "link": "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2019/11/fvmluq72tus0tmfnuh45-1280x720.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036"
+  ],
+  "basliklar": [
+   "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott"
+  ],
+  "ts": 1796913060.0,
+  "tarih": "10.12.2026 19:08"
+ },
+ {
+  "id": "0c9dd9e2121afe8e6b21de8f6ac032ad",
+  "baslik_tr": "Crazy Taxi serisi prequel çizgi romanıyla genişliyor",
+  "bd6": true,
+  "ozet": "Sega ve IDW Publishing iş birliğiyle üç sayfalık bir Crazy Taxi: World Tour Prelude çizgi roman serisi duyuruldu. Caleb Goellner tarafından yazılan ve Dae Yeon Kim tarafından çizilen bu seri, 2027 çıkışlı yeni oyunun öncesini konu alıyor ve ilk sayısı 17 Mart 2027'de raflardaki yerini alacak.",
+  "link": "https://www.ign.com/articles/crazy-taxi-world-tour-prelude-comic-announced-by-idw-publishing",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/09/mixcollage-09-dec-2026-03-35-pm-4986-1796848525261.jpg",
+  "puan": 5.74,
+  "linkler": [
+   "https://www.ign.com/articles/crazy-taxi-world-tour-prelude-comic-announced-by-idw-publishing"
+  ],
+  "basliklar": [
+   "Crazy Taxi: World Tour Prelude Comic Announced by IDW Publishing"
+  ],
+  "ts": 1796911200.0,
+  "tarih": "10.12.2026 19:08"
+ },
+ {
   "id": "42de45bbcd44887992b73ebc934b5050",
   "baslik_tr": "Ampere Analysis raporuna göre GTA 6 çıkışı sonrası yüzbinlerce PS4 sahibi PS5 konsoluna geçti",
   "bd6": true,
@@ -63,14 +222,21 @@
   "ozet": "The Game Awards 2026 etkinliği bu gece sabaha karşı gerçekleştiriliyor ve gecede yeni oyun duyurularının yanı sıra ödüller de sahiplerini buluyor. Etkinlikte The Witcher 4 ve sızdırılan Star Wars Kotor Remake gibi yapımların yanı sıra yeni teknoloji gösterimleri de bekleniyor. Bu yılki ödüllerde ise piyasaya çıkış tarihi nedeniyle tartışma yaratan Grand Theft Auto 6 oyununun büyük ödülleri toplaması öngörülüyor.",
   "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
   "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.85,
   "linkler": [
-   "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements"
+   "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+   "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
   ],
   "basliklar": [
-   "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything"
+   "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "The Game Awards 2026 live report – all the trailer and announcement leaks and rumors in the build-up to the stream"
   ],
   "ts": 1796907300.0,
   "tarih": "10.12.2026 17:07"
@@ -101,14 +267,21 @@
   "ozet": "Nvidia yöneticisi Jensen Huang, Amerika Birleşik Devletleri Menkul Kıymetler ve Borsa Komisyonu belgelerine göre maaşında yaklaşık yüzde 99.9 oranında bir kesintiyi kabul etti. Yaşanan skandalların ardından görevine geri dönen Huang, 2028 yılının başlarına kadar yıllık yalnızca 1 dolar maaş alacak ve bu süre zarfında prim ya da yeni hisse ödülü alamayacak.",
   "link": "https://www.gamesradar.com/hardware/nvidia-cuts-ceo-jensen-huangs-salary-to-usd1-per-year-until-early-2028-a-99-9-percent-reduction-from-his-previous-usd1-5-million-base-pay/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/JKAKYbtwzWJs2LhofuBemD-1920-80.jpg",
   "puan": 5.83,
   "linkler": [
-   "https://www.gamesradar.com/hardware/nvidia-cuts-ceo-jensen-huangs-salary-to-usd1-per-year-until-early-2028-a-99-9-percent-reduction-from-his-previous-usd1-5-million-base-pay/"
+   "https://www.gamesradar.com/hardware/nvidia-cuts-ceo-jensen-huangs-salary-to-usd1-per-year-until-early-2028-a-99-9-percent-reduction-from-his-previous-usd1-5-million-base-pay/",
+   "https://www.ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1"
   ],
   "basliklar": [
-   "Nvidia cuts CEO Jensen Huang's salary to $1 per year until early 2028 – a 99.9% reduction in pay"
+   "Nvidia cuts CEO Jensen Huang's salary to $1 per year until early 2028 – a 99.9% reduction in pay",
+   "After Multiple Affairs, an Alleged China Spy Scandal, and a Temporary Resignation, Nvidia Cuts Jensen Huang's Salary to $1"
   ],
   "ts": 1796906744.0,
   "tarih": "10.12.2026 17:07"
@@ -162,17 +335,35 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode"
+   },
+   {
+    "ad": "Game Informer",
+    "link": "https://gameinformer.com/2026/12/10/control-resonant-update-adds-new-outfits-photo-mode-story-mode-qssr-for-ps5-and-more"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr"
+   },
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant.jpg",
   "puan": 5.99,
   "linkler": [
    "https://www.polygon.com/control-resonant-big-update-free-demo/",
-   "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode"
+   "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
+   "https://gameinformer.com/2026/12/10/control-resonant-update-adds-new-outfits-photo-mode-story-mode-qssr-for-ps5-and-more",
+   "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+   "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode"
   ],
   "basliklar": [
    "Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free",
-   "Control Resonant Gets Photo Mode, Story Mode, New Cosmetics, and QSSR for PS5 in 1.5 Update"
+   "Control Resonant Gets Photo Mode, Story Mode, New Cosmetics, and QSSR for PS5 in 1.5 Update",
+   "Control Resonant Update Adds New Outfits, Photo Mode, Story Mode, QSSR For PS5, And More",
+   "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+   "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode"
   ],
   "ts": 1796904078.0,
   "tarih": "10.12.2026 15:06"
@@ -661,7 +852,8 @@
    "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754"
   ],
   "basliklar": [
-   "GTA 6 Has Taken Over This Retirement Home"
+   "GTA 6 Has Taken Over This Retirement Home",
+   "GTA 6 Has Taken Over This Retirement Home: ‘I Didn’t Think That Playing This Virtual Game Would Make Me Forget My Movements Of Sadness’"
   ],
   "ts": 1796855445.0,
   "tarih": "10.12.2026 05:07"
@@ -3833,18 +4025,24 @@
    {
     "ad": "Polygon",
     "link": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/"
+   },
+   {
+    "ad": "GameSpot",
+    "link": "https://www.gamespot.com/articles/the-game-awards-2026-how-to-watch-start-times-and-what-to-expect/"
    }
   ],
   "gorsel": "https://kotaku.com/app/uploads/2025/12/miss-piggy-1280x720.jpg",
   "puan": 5.99,
   "linkler": [
    "https://kotaku.com/what-to-expect-from-the-game-awards-2026-2001005562",
-   "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/"
+   "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/",
+   "https://www.gamespot.com/articles/the-game-awards-2026-how-to-watch-start-times-and-what-to-expect/"
   ],
   "basliklar": [
    "What To Expect From The Game Awards 2026",
    "Star Wars Jedi 3, Persona 6, And Maybe FF17: What To Expect From The Game Awards 2026",
-   "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show"
+   "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
+   "The Game Awards 2026: How To Watch, Start Times, And What To Expect"
   ],
   "ts": 1796680800.0,
   "tarih": "08.12.2026 01:06"
@@ -4217,215 +4415,5 @@
   ],
   "ts": 1796666400.0,
   "tarih": "07.12.2026 21:06"
- },
- {
-  "id": "ecc66d7a8b95ec1d893ba6367990d38e",
-  "baslik_tr": "Ea'in Iron Man oyununun Steam sayfasındaki yapay zeka açıklaması kafa karıştırdı",
-  "bd6": true,
-  "ozet": "EA Motive tarafından geliştirilen Marvel's Iron Man oyununun Steam sayfasında yer alan açıklama, yapay zekanın geliştirme sürecinde kullanılmış olabileceğini belirtti. Açıklamada üretken yapay zekanın içerik oluşturmada kullanılmış olabileceği ancak tüm içeriklerin insan liderliğindeki yaratıcı bir sürecin sonucu olduğu ifade edildi. Valve, geliştiricilerin oyun içi varlıklar için üretken yapay zeka kullanıp kullanmadıklarını açıklamasını zorunlu kılıyor.",
-  "link": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/"
-   },
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-   "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/",
-   "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-   "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-   "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-   "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used/"
-  ],
-  "basliklar": [
-   "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-   "Marvel's Iron Man Steam AI disclosure suggests EA doesn't know if or where it used AI",
-   "EA says its Iron Man game 'may have' used generative AI, and I'm pretty sure that means it did",
-   "EA’s Iron Man “May Have” Used Generative AI",
-   "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
-   "EA removes Marvel's Iron Man's confusing gen AI Steam disclosure, making it even more confusing",
-   "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
-   "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-   "EA adds AI disclosure back to Marvel's Iron Man on Steam, doesn't explain takedown or how it's used"
-  ],
-  "ts": 1796666260.0,
-  "tarih": "07.12.2026 21:06"
- },
- {
-  "id": "9726d7e14cf3399864f0338b2c567d5d",
-  "baslik_tr": "İngiltere hükümeti video oyunu endüstrisinin durumu için inceleme başlattı",
-  "bd6": true,
-  "ozet": "İngiltere hükümetinin Dijital, Kültür, Medya ve Spor Komitesi, video oyunları endüstrisinin mevcut durumunu incelemek üzere bir soruşturma başlattı. Komite, küçük stüdyolara verilecek destekleri, uluslararası alandaki rekabet gücünü, yetenek geliştirme süreçlerini ve oyuncuların çevrim içi korunmasını değerlendirmek için kanıt topluyor.",
-  "link": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
-   "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry"
-  ],
-  "basliklar": [
-   "UK Government launches enquiry into the state of the games industry",
-   "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
-   "UK Parliament launches inquiry into the state of the games industry"
-  ],
-  "ts": 1796665940.0,
-  "tarih": "07.12.2026 21:06"
- },
- {
-  "id": "f207ccd9329c9cec0c2bc9865e9f527c",
-  "baslik_tr": "Phantom Blade Zero bestecisi Caisheng Bo oyunun müzik sürecini anlattı",
-  "bd6": true,
-  "ozet": "Phantom Blade Zero oyununun bestecisi Caisheng Bo, the Game Awards 2026'da en iyi müzik dalında aday gösterilen yapımın müziklerini nasıl hazırladığını anlattı. Geleneksel Çin enstrümanlarını djent ve metalcore riff'leriyle harmanlayan Bo, serinin yaratıcısı Soulframe ile olan uzun geçmişinden ve boss dövüşleri için geliştirdiği benzersiz beste tekniklerinden bahsetti.",
-  "link": "https://gameinformer.com/interview/2026/12/07/phantom-blade-zero-how-composer-caisheng-bo-created-the-award-nominated-score",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2025/08/26/6310a9bb/PBZ%20.jpg.webp",
-  "puan": 5.97,
-  "linkler": [
-   "https://gameinformer.com/interview/2026/12/07/phantom-blade-zero-how-composer-caisheng-bo-created-the-award-nominated-score"
-  ],
-  "basliklar": [
-   "Phantom Blade Zero: How Composer Caisheng Bo Created The Award-Nominated Score For One Of The Year's Best Action Games"
-  ],
-  "ts": 1796665800.0,
-  "tarih": "07.12.2026 21:07"
- },
- {
-  "id": "f28a07f251b8df66aae7e31dcaf3629c",
-  "baslik_tr": "Square Enix'in yeni Dragon Quest yan oyunu Steam'de rekor kırdı",
-  "bd6": true,
-  "ozet": "Square Enix tarafından geliştirilen yeni Dragon Quest yan oyunu Dragon Quest Monsters: The Withered World, Steam platformunda eş zamanlı oyuncu sayısıyla serinin tarihindeki en yüksek ikinci zirveye ulaştı. Ancak oyun, fiyatı yüksek bulunan indirilebilir içerikler ve temel paketteki yetersiz içerik miktarı nedeniyle oyunculardan karışık incelemeler alıyor. Özellikle deneyim puanı kazanmayı kolaylaştıran bazı kolaylık özelliklerinin ücretli paketlere kilitlenmesi eleştirilerin odağında yer alıyor.",
-  "link": "https://www.gamesradar.com/games/jrpg/square-enixs-latest-dragon-quest-spin-off-hits-the-series-second-highest-steam-player-peak-but-struggles-with-mixed-reviews-over-greedy-dlc-and-short-content/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/dyaLSj5oafdU6coh3c9izb-1920-80.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.gamesradar.com/games/jrpg/square-enixs-latest-dragon-quest-spin-off-hits-the-series-second-highest-steam-player-peak-but-struggles-with-mixed-reviews-over-greedy-dlc-and-short-content/"
-  ],
-  "basliklar": [
-   "Square Enix's latest Dragon Quest spin-off hits the series' second-highest Steam player peak"
-  ],
-  "ts": 1796665152.0,
-  "tarih": "07.12.2026 21:07"
- },
- {
-  "id": "3d15ff2856397376f3268e5bc13aa79c",
-  "baslik_tr": "Rockstar eski çalışanı, GTA 3 oyununun çıkışına bir ay kala stabil 30fps performansına ulaştığını açıkladı",
-  "bd6": true,
-  "ozet": "Rockstar North eski teknik direktörü Obbe Vermeij, Grand Theft Auto 3 geliştirme sürecine dair açıklamalarda bulundu. Vermeij, oyunun çıkışına yalnızca bir ay kala render motoruna eklediği yeni bir kod sayesinde stabil 30fps değerine ulaşılabildiğini belirtti. Oyunun yapım aşamasında sürekli performans dalgalanmaları yaşadıklarını ve yapının son ana kadar zorluklarla ilerlediğini ifade etti.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-3-couldnt-run-at-30fps-until-a-month-before-launch-former-rockstar-lead-says-felt-like-the-game-was-held-together-by-elastic-bands-and-sticky-tape/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/SMbfTnEX9byrujXwspXieE-1920-80.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-3-couldnt-run-at-30fps-until-a-month-before-launch-former-rockstar-lead-says-felt-like-the-game-was-held-together-by-elastic-bands-and-sticky-tape/"
-  ],
-  "basliklar": [
-   "GTA 3 only started running at a consistent 30fps a month before Rockstar was done with it, lead says"
-  ],
-  "ts": 1796664984.0,
-  "tarih": "07.12.2026 21:07"
- },
- {
-  "id": "0c0dbd45ba17eece9c37111f247f2c19",
-  "baslik_tr": "Overwatch oyununun yeni dedektif kahramanı Hudson karakterinin tasarım süreci açıklandı",
-  "bd6": true,
-  "ozet": "Blizzard, Overwatch oyununun 2026 yılındaki son kahramanı olan robot dedektif Hudson'ın geliştirme sürecini ve arka planını paylaştı. Geliştirici ekip, karakteri tasarlarken klasik film noir sinemasından ve sert dedektif temasından ilham aldıklarını belirtti. 8 Aralık'ta oyuna eklenecek olan karakter, kayıp Omnic'leri arayan hikayenin merkezinde yer alacak.",
-  "link": "https://kotaku.com/overwatch-hudson-reveal-trailer-kit-liam-obrien-abilities-cinematic-2001005567",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/hudson-top-1280x701.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://kotaku.com/overwatch-hudson-reveal-trailer-kit-liam-obrien-abilities-cinematic-2001005567"
-  ],
-  "basliklar": [
-   "The Story Behind Bringing Overwatch’s New Detective Hero To Life"
-  ],
-  "ts": 1796664634.0,
-  "tarih": "07.12.2026 21:08"
- },
- {
-  "id": "18255256bae18b8443c594c1c59d1e52",
-  "baslik_tr": "Nintendo, Switch 2 oyunları ve donanımları için yeni tatil indirimlerini duyurdu",
-  "bd6": true,
-  "ozet": "Nintendo, resmi sitesinde tatil dönemi için yeni indirimler duyurdu. 13 Aralık - 19 Aralık tarihleri arasında geçerli olacak kampanya kapsamında Switch 2 ve Switch Sports Resort paketi 530 dolardan 500 dolara düşecek ve pakette 90 günlük Nintendo Switch Online üyeliği de yer alacak. Ayrıca bazı Switch 2 ve orijinal Switch fiziksel oyunlarında 20 dolar indirim yapılacak. Öte yandan, 11 Aralık'tan itibaren New York ve San Francisco'daki Nintendo Store mağazalarından 100 dolar ve üzeri alışveriş yapanlara ücretsiz süs eşyası verilecek.",
-  "link": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/mariooooo-1280x720.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-   "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/"
-  ],
-  "basliklar": [
-   "Nintendo Reveals Its Holiday Deals On Switch 2 Games And Hardware",
-   "Nintendo Officially Reveals Major Switch 2 Holiday Sale"
-  ],
-  "ts": 1796659250.0,
-  "tarih": "07.12.2026 19:06"
- },
- {
-  "id": "a94423be5100d40b5339acde64b5e515",
-  "baslik_tr": "Valve, Portal 2 ortak oynanış eşleşmesini gizemli bir şekilde kapattı",
-  "bd6": true,
-  "ozet": "Valve, Steam üzerinde Portal 2 oyununun iki kişilik ortak oynanış eşleşme özelliğini herhangi bir açıklama yapmadan devre dışı bıraktı. Topluluk üyeleri bu hamlenin, uzaktan kod çalıştırma açığı kullanan korsanlara karşı geçici bir önlem olabileceğini düşünüyor. Şimdilik sadece Portal 2 için uygulanan bu kısıtlamanın ardından oyuncular, şirketin sorunu kalıcı bir yamayla çözmek yerine özelliği kapatmayı tercih etmesinden endişe duyuyor.",
-  "link": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2022/04/18j1erop9hyhzjpg-e1788096089169-1280x726.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
-   "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/",
-   "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit"
-  ],
-  "basliklar": [
-   "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
-   "Valve disables Portal 2 co-op matchmaking amid Source engine hacking scare",
-   "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack"
-  ],
-  "ts": 1796657456.0,
-  "tarih": "07.12.2026 19:08"
  }
 ]
