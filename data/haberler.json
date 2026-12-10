@@ -1,5 +1,62 @@
 [
  {
+  "id": "8dcda8a1026b8cb6d9ff2264eb91e970",
+  "baslik_tr": "Nvidia, Reflex 2 teknolojisini ilk olarak The Finals oyunuyla kullanıma sundu",
+  "bd6": true,
+  "ozet": "Nvidia, gecikmeyi önemli ölçüde azaltmayı vadettiği yeni Reflex 2 teknolojisini resmen piyasaya sürdü. Şimdilik yalnızca The Finals oyununda yer alan bu teknoloji, RTX ekran kartlarında fare ve kamera hareketlerindeki gecikmeyi yüzde 74'e kadar düşürebiliyor. Sistem, 'Frame Warp' adı verilen öngörülü bir yöntemle, kareler işlenmek üzereyken en son girdi verilerine göre kamera pozisyonunu ayarlıyor. Görsel bozulmaları önlemek için ise derinlik ve renk verilerini kullanan özel bir algoritma devreye giriyor. Nvidia, en iyi görsel kalite ve performans için teknolojinin saniyede 70 karenin üzerinde kullanılmasını tavsiye ediyor.",
+  "link": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/eGamKtyphm56YS2LYUXS5m-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/"
+  ],
+  "basliklar": [
+   "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon"
+  ],
+  "ts": 1796896800.0,
+  "tarih": "10.12.2026 13:06"
+ },
+ {
+  "id": "8727b60b12a63e138415e137df83112b",
+  "baslik_tr": "Tencent, Vantage Studios yatırımıyla Ubisoft ortaklığını genişletiyor",
+  "bd6": true,
+  "ozet": "Tencent, Assassin's Creed, Far Cry ve Rainbow Six gibi markaları bünyesinde barındıran Vantage Studios şirketindeki payını artırmak için Ubisoft ile yeni bir anlaşma imzaladı. Yaklaşık 487 milyon dolar değerindeki bu yatırım, Ubisoft'un borç yükünü hafifletmeyi ve finansal yapısını güçlendirmeyi amaçlıyor. Bu hamleyle birlikte Tencent'in Vantage Studios içerisindeki hisse oranı yüzde 29.56 seviyesine ulaştı ve şirkete oy hakları tanındı. Ubisoft CEO'su Yves Guillemot, şirketin yeniden kârlılığa dönme sürecinde yeni operasyonel modelin olumlu sonuçlar vermeye başladığını belirtti.",
+  "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios"
+  ],
+  "basliklar": [
+   "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry"
+  ],
+  "ts": 1796895230.0,
+  "tarih": "10.12.2026 13:06"
+ },
+ {
+  "id": "1beebdec7a218ebf0b34cb36715a3cdb",
+  "baslik_tr": "Batman: The Dark Knight Returns çizgi romanının yaratıcısı Frank Miller yaşamını yitirdi",
+  "bd6": true,
+  "ozet": "Batman: The Dark Knight Returns ve Sin City gibi önemli eserleriyle tanınan yazar ve çizer Frank Miller, 69 yaşında hastanede hayatını kaybetti. Eserleri Daredevil, 300 ve RoboCop gibi yapımların yanı sıra Assassin's Creed Odyssey ve Arkham serisi dahil birçok video oyununu doğrudan etkilemişti.",
+  "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/G7MsBeTFv5BfuivrZGPBv6-1920-80.jpg",
+  "puan": 3.0,
+  "linkler": [
+   "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/"
+  ],
+  "basliklar": [
+   "Frank Miller, creator of Batman: The Dark Knight Returns, has died"
+  ],
+  "ts": 1796783039.0,
+  "tarih": "10.12.2026 13:06"
+ },
+ {
   "id": "6a08a177c8d0ce0f2f5a7fde705e8515",
   "baslik_tr": "British Heart Foundation, CPR eğitimi için GTA 6 şarkısını öneriyor",
   "bd6": true,
@@ -539,6 +596,10 @@
    {
     "ad": "GamesRadar",
     "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/gta-6-online-summer-2027/"
    }
   ],
   "gorsel": "https://kotaku.com/app/uploads/2026/01/gta6-1280x720.jpg",
@@ -547,13 +608,15 @@
    "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
    "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
    "https://www.eurogamer.net/gta-6-online-summer-2027",
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+   "https://www.polygon.com/gta-6-online-summer-2027/"
   ],
   "basliklar": [
    "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
    "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
    "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-   "GTA 6 Online reportedly at least 6 months away"
+   "GTA 6 Online reportedly at least 6 months away",
+   "GTA 6 Online is reportedly still months away"
   ],
   "ts": 1796844655.0,
   "tarih": "09.12.2026 23:06"
@@ -1622,17 +1685,23 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
   "puan": 4.26,
   "linkler": [
    "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-   "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
+   "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+   "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026"
   ],
   "basliklar": [
    "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-   "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal"
+   "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+   "Microsoft Leaks Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Ahead of The Game Awards 2026"
   ],
   "ts": 1796738922.0,
   "tarih": "09.12.2026 07:06"
@@ -4335,62 +4404,5 @@
   ],
   "ts": 1796644368.0,
   "tarih": "07.12.2026 15:06"
- },
- {
-  "id": "6ccecfc74cf5a96c6b05676fbb8096fb",
-  "baslik_tr": "Larian stüdyosunun yeni Divinity oyunu için ellerinden gelenin en iyisini yapacakları belirtildi",
-  "bd6": true,
-  "ozet": "Larian Studios tarafından geliştirilen yeni Divinity oyunu, PC Gamer listesinde en çok istenen yapımlar arasında yer aldı. Stüdyonun kurucusu ve yöneticisi Swen Vincke, ekibin bu projeyi özel kılmak için ellerinden gelenin en iyisini yapacağını ifade etti. Baldur’s Gate 3 ile büyük bir başarı yakalayan geliştirici ekip, şimdi stüdyonun köklü serisi Divinity'yi yeni öğrendikleri derslerle birlikte geri döndürmeye hazırlanıyor.",
-  "link": "https://www.gamesradar.com/games/action-rpg/baldurs-gate-3-boss-says-well-do-our-utter-best-to-make-larians-next-rpg-divinity-something-special/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/FPheaHQoGz5GtQDyxh2Lvc-1920-80.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesradar.com/games/action-rpg/baldurs-gate-3-boss-says-well-do-our-utter-best-to-make-larians-next-rpg-divinity-something-special/"
-  ],
-  "basliklar": [
-   "Baldur's Gate 3 boss says \"we'll do our utter best\" to make Larian's next RPG Divinity \"something special\""
-  ],
-  "ts": 1796644341.0,
-  "tarih": "07.12.2026 15:06"
- },
- {
-  "id": "3a37a9ecc4fd61d2341900cd9d145650",
-  "baslik_tr": "Sony, stok sıkıntısı nedeniyle PlayStation 5 için yenilenmiş konsol ön siparişleri almaya başladı",
-  "bd6": true,
-  "ozet": "Sony'nin resmi mağazasında sıfır PlayStation 5 konsollarının tükenmesi üzerine şirket, yenilenmiş konsollar için ön siparişler almaya başladı. 18 Aralık'ta çıkması beklenen yenilenmiş cihazlar bir yıllık üretici garantisiyle geliyor. Uzmanlar, yapay zeka şirketlerinin veri merkezleri için bellek ve depolama birimlerini toplaması nedeniyle yaşanan donanım kıtlığının 2028 yılına kadar sürebileceğini tahmin ediyor.",
-  "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store"
-  ],
-  "basliklar": [
-   "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles"
-  ],
-  "ts": 1796643530.0,
-  "tarih": "07.12.2026 15:06"
- },
- {
-  "id": "eaa7deaab44d534dd25e909b5e6cd35d",
-  "baslik_tr": "Fire Emblem: Fortune’s Weave oyununun ücretsiz güncellemesi Anna karakterini orduya katma imkanı sunuyor",
-  "bd6": true,
-  "ozet": "Intelligent Systems geliştiricileri, Fire Emblem: Fortune’s Weave için 16 Aralık'ta iki yeni güncelleme yayınlamaya hazırlanıyor. Ücretsiz sunulacak 1.2.0 sürümü, oyuncuların daha önce orduya katamadığı Anna karakterini Bölüm 3'te gruba dahil etmesine olanak tanıyor. Güncellemeyle birlikte envanter menüsünden kıyafet değiştirme, yeni aksesuarlar, savaş tahminlerinde renk düzenlemeleri ve karakter yetenek arayüzünde iyileştirmeler gibi çeşitli yaşam kalitesi geliştirmeleri de oyuna ekleniyor.",
-  "link": "https://www.polygon.com/fire-emblem-fortunes-weave-free-dlc-update-anna-fix/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anna-fire-emblem.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.polygon.com/fire-emblem-fortunes-weave-free-dlc-update-anna-fix/"
-  ],
-  "basliklar": [
-   "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission"
-  ],
-  "ts": 1796642957.0,
-  "tarih": "07.12.2026 15:07"
  }
 ]
