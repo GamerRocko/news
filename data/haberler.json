@@ -1,5 +1,24 @@
 [
  {
+  "id": "6a08a177c8d0ce0f2f5a7fde705e8515",
+  "baslik_tr": "British Heart Foundation, CPR eğitimi için GTA 6 şarkısını öneriyor",
+  "bd6": true,
+  "ozet": "British Heart Foundation, GTA 6 oyununda yer alan Carly Rae Jepsen'in Run Away With Me şarkısının dakikada 119 vuruşluk temposu sayesinde kalp masajı yapmak için ideal olduğunu açıkladı. Şarkının yer aldığı oyun sahneleri ve şarkıcının PS5 alarak oyunu oynaması sosyal medyada geniş yankı uyandırdı.",
+  "link": "https://www.ign.com/articles/the-british-heart-foundation-gta-6-cpr",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/09/vintage-vice-city-pack-exclusive-looks-05-1796830879480.jpg",
+  "puan": 4.41,
+  "linkler": [
+   "https://www.ign.com/articles/the-british-heart-foundation-gta-6-cpr"
+  ],
+  "basliklar": [
+   "The British Heart Foundation Is Using One of GTA 6's Best Moments to Teach CPR"
+  ],
+  "ts": 1796831177.0,
+  "tarih": "10.12.2026 07:30"
+ },
+ {
   "id": "6c9ce8cd18686a0b8616ab080e70b1d7",
   "baslik_tr": "Wartales oyununun yeni ücretsiz güncellemesi at yetiştirme özelliğini ve Knights of Fardensa indirilebilir içeriğini getirdi",
   "bd6": true,
@@ -4366,25 +4385,6 @@
    "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission"
   ],
   "ts": 1796642957.0,
-  "tarih": "07.12.2026 15:07"
- },
- {
-  "id": "89dbacba4197777a62eb76f10818f1ce",
-  "baslik_tr": "Magic: The Gathering sızıntısı Kamigawa: Titanbreach için yeni Terraform mekaniğini ortaya çıkardı",
-  "bd6": true,
-  "ozet": "2027 yılında çıkacak Magic: The Gathering seti Kamigawa: Titanbreach hakkında önemli sızıntılar ortaya çıktı. X üzerinde paylaşılan bilgilere göre set, oyuncuların destelerinden daha fazla arazi kartı çıkarmasını sağlayacak yeni bir Terraform mekaniği içerebilir. Nethroi adlı efsanevi kartın metninde yer alan bu özellik, oyuncuların ellerindeki kartı sürgün ederek arazi tokenı üretmesine imkan tanıyor. Henüz resmi olarak doğrulanmayan bu mekaniğin oyunun farklı formatlarında büyük bir potansiyele sahip olabileceği belirtiliyor.",
-  "link": "https://www.polygon.com/magic-mtg-kamigawa-titanbreach-leak-terraform-new-mechanic/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mtg-kamigawa-titanbreach-promotional-art.jpg",
-  "puan": 5.91,
-  "linkler": [
-   "https://www.polygon.com/magic-mtg-kamigawa-titanbreach-leak-terraform-new-mechanic/"
-  ],
-  "basliklar": [
-   "Magic’s First Kamigawa: Titanbreach Leak Hints at a Wild New Mechanic"
-  ],
-  "ts": 1796642557.0,
   "tarih": "07.12.2026 15:07"
  }
 ]
