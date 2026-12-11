@@ -1,5 +1,133 @@
 [
  {
+  "id": "5c3bd96b9ee9cbff38fdc17f9e0bea95",
+  "baslik_tr": "ESA, ABD hükümetine video oyunları sektörü için vergi teşviki çağrısında bulundu",
+  "bd6": true,
+  "ozet": "Entertainment Software Association (ESA), ABD hükümetinden film ve televizyon yapımları için önerilen vergi teşviklerinin video oyunları sektörünü de kapsayacak şekilde genişletilmesini talep etti. Esa CEO'su Stanley Pierre-Louis, federal düzeydeki teşvik eksikliğinin ABD'deki stüdyolar için rekabet zorluğu yarattığını belirtti.",
+  "link": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+  "kaynak": "GamesIndustry.biz",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/esa-site-img-2.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry"
+  ],
+  "basliklar": [
+   "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry"
+  ],
+  "ts": 1796985730.0,
+  "tarih": "11.12.2026 14:05"
+ },
+ {
+  "id": "adee808456f8a8811ce34701a09198b8",
+  "baslik_tr": "The Game Awards sahnesindeki Filistin çağrısının ardından Microsoft insan hakları açıklaması yaptı",
+  "bd6": true,
+  "ozet": "The Game Awards töreninde Big Walk geliştiricisi House House ekibinden Strasser'ın Xbox ve Game Pass boykotu çağrısı ve Filistin'e destek mesajı vermesinin ardından Microsoft bir açıklama yaptı. Şirket sözcüsü insan haklarını önemsediklerini, İsrail Savunma Bakanlığı ile bazı bulut ve yapay zeka hizmetlerini sonlandırdıklarını belirtti. Törende ayrıca Yacht Club Games ekibi de benzer bir destek mesajı paylaştı.",
+  "link": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+   "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+  ],
+  "basliklar": [
+   "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
+   "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\""
+  ],
+  "ts": 1796985430.0,
+  "tarih": "11.12.2026 14:05"
+ },
+ {
+  "id": "b686f65cc80fbd1b79d80d868a2e609b",
+  "baslik_tr": "ProbablyMonsters bünyesindeki Games From Beyond yeni fantastik rol yapma oyunu Dawnfire'ı duyurdu",
+  "bd6": true,
+  "ozet": "Muhtemel bağımsız stüdyolardan biri olan ProbablyMonsters bünyesinde kurulan Games From Beyond ekibi, renkli bir evrende geçen ve tek başına ya da arkadaşlarla oynanabilen yeni fantezi rol yapma oyunu Dawnfire'ı duyurdu. The Game Awards 2026 gecesinde tanıtılan yapım; PlayStation 5, Xbox Series X/S, Nintendo Switch 2 ve PC platformları için önümüzdeki yıl çıkış yapacak. Oyuncular, Grim olarak bilinen karanlık güçle mücadele eden Runeguard karakterlerini kontrol edecekler.",
+  "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/probablymonsters-reveals-dawnfire-a-colorful-fantasy-looter-rpg-you",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/36e2a22b/dawnfire_02.jpg.webp",
+  "puan": 5.09,
+  "linkler": [
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/probablymonsters-reveals-dawnfire-a-colorful-fantasy-looter-rpg-you"
+  ],
+  "basliklar": [
+   "ProbablyMonsters Reveals Dawnfire, A Colorful Fantasy Looter RPG You Can Play Solo Or With Two Friends"
+  ],
+  "ts": 1796960880.0,
+  "tarih": "11.12.2026 14:06"
+ },
+ {
+  "id": "f1a81fddb41088537ebeb57624aaab39",
+  "baslik_tr": "That's No Moon stüdyosu yeni oyunu Crossfire hakkında detayları paylaştı",
+  "bd6": true,
+  "ozet": "Eski Naughty Dog ve Infinity Ward geliştiricilerinin kurduğu That's No Moon stüdyosu, tek oyunculu taktiksel nişancı oyunu Crossfire için hazırlanan Xenobots tehdidini ve Adaptive Cover sistemini tanıttı. Oyunda Xenobot Affliction nedeniyle kontrolden çıkan askerler ana karakterler Layla ve Cross'u avlamaya çalışacak. Unreal Engine 5 ile geliştirilen yapım, zorlu oynanışı ve oyuncunun hareketlerine göre tepki veren yapay zekasıyla dikkat çekiyor.",
+  "link": "https://gameinformer.com/preview/2026/12/10/crossfire-reveals-the-existential-threat-that-drives-its-narrative",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/crossfires-director-is-happy-gta-6-shows-that-people-like-building-a-relationship-with-an-npc-2001007126"
+   }
+  ],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/8f461a11/crossfire01.jpg.webp",
+  "puan": 5.08,
+  "linkler": [
+   "https://gameinformer.com/preview/2026/12/10/crossfire-reveals-the-existential-threat-that-drives-its-narrative",
+   "https://kotaku.com/crossfires-director-is-happy-gta-6-shows-that-people-like-building-a-relationship-with-an-npc-2001007126"
+  ],
+  "basliklar": [
+   "Crossfire Preview - Crossfire Reveals The Existential Threat That Drives Its Narrative",
+   "Crossfire‘s Director Is Happy GTA 6 Shows That People Like Building A Relationship With An NPC"
+  ],
+  "ts": 1796960640.0,
+  "tarih": "11.12.2026 14:07"
+ },
+ {
+  "id": "8811d3a49e9af74b62fcd01cdf81692d",
+  "baslik_tr": "Ocak ayında çıkacak olan Until Dawn 2 için yeni bir fragman yayınlandı",
+  "bd6": true,
+  "ozet": "Sony tarafından geliştirilen korku devam oyunu Until Dawn 2 için yeni bir fragman paylaşıldı. Firesprite Games tarafından geliştirilen yapım, 28 Ocak tarihinde PlayStation 5 için çıkış yapacak ve Dead True adlı bir hayalet avcısı ekibinin maceralarını konu alacak.",
+  "link": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.08,
+  "linkler": [
+   "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026"
+  ],
+  "basliklar": [
+   "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival"
+  ],
+  "ts": 1796960620.0,
+  "tarih": "11.12.2026 14:07"
+ },
+ {
+  "id": "b77c719fc1ccdf95c762209fb658ece0",
+  "baslik_tr": "CD Projekt Red yeni bir Cyberpunk dizisi duyurdu",
+  "bd6": true,
+  "ozet": "CD Projekt Red, the Game Awards 2026 etkinliğinde Night City Stories adlı yeni bir Cyberpunk televizyon projesini duyurdu. Sekiz bağımsız animasyon hikâyesinden oluşan antoloji dizisi, farklı animasyon stüdyolarının görsel tarzlarını bir araya getirecek. Netflix ortaklığıyla hazırlanan yapım 2027 yılında izleyicilerle buluşacak. Öte yandan stüdyo, 2028'de çıkması planlanan The Witcher 4 ve Cyberpunk 2 projeleri üzerinde çalışmaya devam ediyor.",
+  "link": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.06,
+  "linkler": [
+   "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026"
+  ],
+  "basliklar": [
+   "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories"
+  ],
+  "ts": 1796960160.0,
+  "tarih": "11.12.2026 14:07"
+ },
+ {
   "id": "317c417aa54e97beb6463a1e9c87ec70",
   "baslik_tr": "Dungeon Masters dördüncü sezonunda Icewind Dale bölgesine konuk oluyor",
   "bd6": true,
@@ -139,14 +267,21 @@
   "ozet": "Animasyon dizisi Secret Level'ın ikinci sezonunda yer alacak oyunlar duyuruldu. İlk sezonda Halo için olumsuz yanıt alan yapımcılar, bu kez Microsoft'un onay verdiğini ve Master Chief'in dizide boy göstereceğini açıkladı. Yeni sezonda ayrıca Warcraft, Slay the Spire, Warhammer Age of Sigmar, Little Nightmares, Centipede, Metal Slug, Brawl Stars, Replaced ve Pong gibi yapımlar yer alacak. Dizinin ikinci sezonu 2027 yazında Amazon Prime üzerinden yayınlanacak.",
   "link": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/Q8g2yxfo6GrySoLQSt25b4-1920-80.jpg",
   "puan": 5.25,
   "linkler": [
-   "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/"
+   "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
+   "https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more"
   ],
   "basliklar": [
-   "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo"
+   "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
+   "Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More"
   ],
   "ts": 1796962062.0,
   "tarih": "11.12.2026 13:08"
@@ -203,14 +338,27 @@
   "ozet": "Ken Levine'in stüdyosu Ghost Story tarafından geliştirilen Judas oyununun 2027 yılında çıkacağı açıklandı. The Game Awards 2026 etkinliğinde gösterilen yeni fragmanda, karakter odaklı hikaye yapısı, SOL el ile kullanılan çevresel yetenekler ve silah mekanikleri gösterildi.",
   "link": "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/MN3hFtBpD5J6P89JuJRgqj-1920-80.jpg",
   "puan": 5.58,
   "linkler": [
-   "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/"
+   "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
+   "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+   "https://www.ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027"
   ],
   "basliklar": [
-   "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027"
+   "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
+   "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
+   "Ken Levine's Judas Gets Brand New Gameplay Trailer, Releasing in 2027"
   ],
   "ts": 1796964198.0,
   "tarih": "11.12.2026 11:06"
@@ -248,14 +396,27 @@
   "ozet": "The Game Awards 2026 gecesinde Persona serisinin müziklerine yer verilen bir orkestra gösterisi sırasında Persona 6 oyunundan yeni bir kesit paylaşıldı. Gösterilen kısa videoda bir koridorda yürüyen kamera ve kapıdaki yansıma yer alırken, oyun hakkında henüz çok fazla detay bulunmuyor. Atlus, şubat ayında Persona 4 Revival yapımını çıkaracak.",
   "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/we-got-another-quick-glimpse-of-persona-6-at-the-game-awards-2026",
   "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/persona/latest-persona-6-reveal-at-least-shows-us-what-looks-like-the-main-character/"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/persona-6-game-awards-2026"
+   }
+  ],
   "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/c09563a3/P6screen.jpg.webp",
   "puan": 5.56,
   "linkler": [
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/we-got-another-quick-glimpse-of-persona-6-at-the-game-awards-2026"
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/we-got-another-quick-glimpse-of-persona-6-at-the-game-awards-2026",
+   "https://www.gamesradar.com/games/persona/latest-persona-6-reveal-at-least-shows-us-what-looks-like-the-main-character/",
+   "https://www.eurogamer.net/persona-6-game-awards-2026"
   ],
   "basliklar": [
-   "We Got Another Brief Glimpse Of Persona 6 At The Game Awards"
+   "We Got Another Brief Glimpse Of Persona 6 At The Game Awards",
+   "Latest Persona 6 reveal at least shows us what looks like the main character",
+   "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes"
   ],
   "ts": 1796963580.0,
   "tarih": "11.12.2026 11:07"
@@ -411,17 +572,29 @@
    {
     "ad": "Game Informer",
     "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/armored-core-prisoners-vigil-brings-more-mech-action-in-2027"
+   },
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/action/the-next-fromsoftware-game-is-a-new-armored-core-with-a-new-approach-to-co-op-and-its-coming-in-2027/"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/armored-core-prisoners-vigil-1796959940168.jpg",
   "puan": 8.68,
   "linkler": [
    "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/armored-core-prisoners-vigil-brings-more-mech-action-in-2027"
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/armored-core-prisoners-vigil-brings-more-mech-action-in-2027",
+   "https://www.gamesradar.com/games/action/the-next-fromsoftware-game-is-a-new-armored-core-with-a-new-approach-to-co-op-and-its-coming-in-2027/",
+   "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/"
   ],
   "basliklar": [
    "FromSoftware's Armored Core Prisoner's Vigil Gets 2027 Release Window",
-   "Armored Core Returns With Prisoner's Vigil In 2027"
+   "Armored Core Returns With Prisoner's Vigil In 2027",
+   "FromSoftware brings us a new Armored Core with \"a new approach to co-op,\" and it's coming in 2027",
+   "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer"
   ],
   "ts": 1796960016.0,
   "tarih": "11.12.2026 09:06"
@@ -648,6 +821,14 @@
    {
     "ad": "GamesRadar",
     "link": "https://www.gamesradar.com/games/resident-evil/resident-evil-veronica-is-out-fall-2027-capcom-confirms-alongside-a-gorgeous-gruesome-new-trailer/"
+   },
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/resident-evil-code-veronica-remake-trailer-game-awards-claire-2001007054"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/capcom-debuts-resident-evil-veronica-cutscenes-and-gameplay"
    }
   ],
   "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/8e48ed08/veronica_01.jpg.webp",
@@ -657,14 +838,18 @@
    "https://www.gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release/",
    "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
    "https://www.polygon.com/resident-evil-veronica-tga-trailer/",
-   "https://www.gamesradar.com/games/resident-evil/resident-evil-veronica-is-out-fall-2027-capcom-confirms-alongside-a-gorgeous-gruesome-new-trailer/"
+   "https://www.gamesradar.com/games/resident-evil/resident-evil-veronica-is-out-fall-2027-capcom-confirms-alongside-a-gorgeous-gruesome-new-trailer/",
+   "https://kotaku.com/resident-evil-code-veronica-remake-trailer-game-awards-claire-2001007054",
+   "https://www.ign.com/articles/capcom-debuts-resident-evil-veronica-cutscenes-and-gameplay"
   ],
   "basliklar": [
    "Resident Evil Veronica, Capcom's Next RE Remake, Launches Fall 2027",
    "Resident Evil: Veronica Trailer Teases Fall Release",
    "Resident Evil: Veronica is coming fall 2027",
    "Resident Evil Veronica Game Awards Trailer Shows Off Claire Redfield's Island Nightmare",
-   "Resident Evil Veronica is out fall 2027, Capcom confirms alongside a gorgeous, gruesome new trailer"
+   "Resident Evil Veronica is out fall 2027, Capcom confirms alongside a gorgeous, gruesome new trailer",
+   "Here’s Your First Look At Resident Evil: Veronica Gameplay",
+   "Capcom Debuts Resident Evil Veronica Cutscenes and Gameplay"
   ],
   "ts": 1796961660.0,
   "tarih": "11.12.2026 07:06"
@@ -4524,120 +4709,5 @@
   ],
   "ts": 1796749213.0,
   "tarih": "09.12.2026 01:09"
- },
- {
-  "id": "24c4ba8a959ec08f25d4cb1c86fa70ad",
-  "baslik_tr": "Rockstar, 19 günün ardından GTA 6 için para açığını kapattı",
-  "bd6": true,
-  "ozet": "Rockstar, GTA 6 için milyonlar kazanmayı sağlayan popüler stash bag para açığını yayınlanan son yamayla birlikte ortadan kaldırdı. Oyuncuların kolayca para çoğaltmasına izin veren bu hata, çıkışından yaklaşık üç hafta sonra düzeltildi.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-  "puan": 5.36,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/"
-  ],
-  "basliklar": [
-   "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit"
-  ],
-  "ts": 1796749200.0,
-  "tarih": "09.12.2026 01:09"
- },
- {
-  "id": "1c6b94ba6d3ed49a82ed2c35072ddf3b",
-  "baslik_tr": "GamesRadar+ ve Turtle Beach iş birliğiyle oyunculara özel hediye çekilişi düzenleniyor",
-  "bd6": true,
-  "ozet": "GamesRadar+, Turtle Beach ortaklığıyla Stealth Flip Wireless kontrolcü ve Vulcan II XP Air klavyeden oluşan 340 dolar değerindeki donanım paketini iki şanslı oyuncuya hediye ediyor. ABD veya İngiltere'de yaşayan GamesRadar+ üyelerinin katılabileceği çekiliş 31 Aralık tarihinde sona eriyor.",
-  "link": "https://www.gamesradar.com/hardware/accessories/win-a-turtle-beach-headset-and-keyboard-bundle-worth-usd340-gbp260/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/SVPNe2aapxrbBfxcZdLeS6-1920-80.jpg",
-  "puan": 5.36,
-  "linkler": [
-   "https://www.gamesradar.com/hardware/accessories/win-a-turtle-beach-headset-and-keyboard-bundle-worth-usd340-gbp260/"
-  ],
-  "basliklar": [
-   "Win a Turtle Beach Headset & Keyboard Bundle worth $340/£260"
-  ],
-  "ts": 1796749200.0,
-  "tarih": "09.12.2026 01:09"
- },
- {
-  "id": "75087dc28ee3e3bc8cbdf42acabf51ea",
-  "baslik_tr": "Meta tarafından kapatılmanın eşiğinden dönen Camouflaj bağımsız stüdyo olarak geri döndü",
-  "bd6": true,
-  "ozet": "Batman: Arkham Shadow ve Marvel's Iron Man VR oyunlarıyla tanınan stüdyo Camouflaj, Meta'nın neredeyse tüm ekibi işten çıkarmasından yaklaşık bir yıl sonra bağımsız bir stüdyo olarak yeniden kuruldu. Kurucu Ryan Payton, Meta ile anlaşarak şirketin mülkiyetini ve temel teknolojisini geri aldı. Nisan 2026'da tamamlanan sürecin ardından otuzdan fazla kişiyi istihdam eden stüdyo, VR Games Showcase sırasında Enhance'in Lumines Arise oyununun Meta Quest 3 versiyonunu duyurdu.",
-  "link": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
-  "kaynak": "Game Developer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta0b621bcaa1ab069/6968f26c43f6fbd76ed89eee/batman_arkham_shadow.jpg?width=720&quality=80&disable=upscale",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta"
-  ],
-  "basliklar": [
-   "Camouflaj rises from the ashes after near-shutdown at Meta"
-  ],
-  "ts": 1796757948.0,
-  "tarih": "08.12.2026 23:07"
- },
- {
-  "id": "8532c3086add8c1c6e2aa78dfc7220b6",
-  "baslik_tr": "Ubisoft geliştiricileri yeni Rayman oyununa yapay zeka karşıtı mesaj sakladı",
-  "bd6": true,
-  "ozet": "Ubisoft geliştiricileri, yeni Rayman oyununa şirketin yapay zeka yatırımlarını eleştiren gizli bir mesaj yerleştirdi. PlayStation 5 ve PC sürümlerinde bir kodla açılabilen metinde, yapay zekanın insanların yerini alamayacağı vurgulanıyor ve uzaktan çalışma kararları eleştiriliyor.",
-  "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
-  "kaynak": "Game Developer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt41902b81da0887d4/6b183bb7b4fd7e1f542a7bdb/raymanlegendsretold.jpg?width=720&quality=80&disable=upscale",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title"
-  ],
-  "basliklar": [
-   "Ubisoft developers sneak anti-AI message into new Rayman title"
-  ],
-  "ts": 1796757370.0,
-  "tarih": "08.12.2026 23:07"
- },
- {
-  "id": "fc7c4f5eb67b8063efe4b6abe758259c",
-  "baslik_tr": "Paradox yapımcıları Stellaris, Victoria 3 ve Afterworld gibi oyunlarında yapay zeka kullanımını açıkladı",
-  "bd6": true,
-  "ozet": "Crusader Kings 3 oyunundaki yapay zeka tartışmalarının ardından Paradox Interactive ve bünyesindeki stüdyolardan geliştiriciler, Stellaris, Victoria 3 ve Afterworld gibi yapımlarda yapay zekayı hangi amaçlarla kullandıklarını detaylandırdı. Şirket yetkilileri, yapay zekanın hata ayıklama, prototip oluşturma, programlama ve seslendirme gibi alanlarda bir araç olarak kullanıldığını belirtti. Geliştiriciler ayrıca süreçlerde daha şeffaf olacaklarını ve Steam üzerinde gerekli bilgilendirmelerin yapılacağını vurguladı.",
-  "link": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.89,
-  "linkler": [
-   "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it"
-  ],
-  "basliklar": [
-   "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
-   "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it"
-  ],
-  "ts": 1796757090.0,
-  "tarih": "08.12.2026 23:08"
- },
- {
-  "id": "e74058b2f5d34ea469044ebd16ffbd80",
-  "baslik_tr": "Rain World tasarımlarındaki yapay zeka iddialarına The Yetee ve Akupara Games'ten tepki",
-  "bd6": true,
-  "ozet": "Rain World oyuncuları yeni satışa sunulan ürünlerde yapay zeka sanatı izleri olduğunu öne sürerek endişe bildirdi. Yayıncı Akupara Games ve ortak The Yetee iddiaları reddederek yapay zeka kullanılmadığını açıkladı. Eserin sanatçısı Thanuki süreci detaylıca paylaşarak suçlamaları yalanladı. Geliştirici Videocult ise topluluğun tepkilerine karşı sert bir açıklama yaparak oyuncuları eleştirdi.",
-  "link": "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/09/rain-world.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227"
-  ],
-  "basliklar": [
-   "The Yetee Addresses Rain World Merchandise Controversy With A Blunt ‘F*ck AI’"
-  ],
-  "ts": 1796756459.0,
-  "tarih": "08.12.2026 23:08"
  }
 ]
