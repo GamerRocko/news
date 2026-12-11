@@ -1,5 +1,157 @@
 [
  {
+  "id": "71a57b5e3ce752d7ea512150123217b5",
+  "baslik_tr": "Hitman World of Assassination toplam 88 milyon oyuncuya ulaştı",
+  "bd6": true,
+  "ozet": "IO Interactive tarafından geliştirilen Hitman World of Assassination, 88 milyon oyuncu sınırını aşarak 28 milyon kopya satışını geride bıraktı. Stüdyo, 2027 yılında oyuna dört yeni Elusive Target ekleneceğini duyurdu. Bu görevlerin ilkinde Giancarlo Esposito yer alacak ve şirket nihai hedef olarak 100 milyon oyuncuya ulaşmayı amaçlıyor.",
+  "link": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+  "kaynak": "GamesIndustry.biz",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.97,
+  "linkler": [
+   "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold"
+  ],
+  "basliklar": [
+   "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold"
+  ],
+  "ts": 1796997100.0,
+  "tarih": "11.12.2026 17:06"
+ },
+ {
+  "id": "503ba1fce89d5f2164dda393e58da660",
+  "baslik_tr": "Epic Games, yapay zeka araçlarıyla dolu Unreal Engine 5.9 sürümünü yayınladı",
+  "bd6": true,
+  "ozet": "Epic, Unreal Engine 5.9 sürümünü yayınlayarak motoru deneysel yapay zeka araçlarıyla donattı. Yeni sürüm, geliştiricilerin metin komutlarıyla konsept sanat, 3D model ve animasyon üretmesine olanak tanıyan Unreal Canvas ve MetaHuman Animator gibi yapay zeka entegrasyonları içeriyor. Ayrıca WebAssembly ve WebGPU desteği sayesinde oyunların tarayıcıda çalıştırılabilmesi ve yerleşik 3D gaussian splat entegrasyonu gibi yenilikler de sunuluyor.",
+  "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-1920-80.jpg",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/"
+  ],
+  "basliklar": [
+   "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool"
+  ],
+  "ts": 1796994772.0,
+  "tarih": "11.12.2026 17:06"
+ },
+ {
+  "id": "fa99524572ae93aa93684b177c6c1629",
+  "baslik_tr": "Başarılı bir yılı geride bırakan Capcom, the Game Awards 2026 gecesinden ödül alamadan ayrıldı",
+  "bd6": true,
+  "ozet": "Yıl boyunca çıkardığı yapımlarla dikkat çeken Capcom, on üç adaylıkla katıldığı the Game Awards 2026 töreninde hiç ödül kazanamadı. Resident Evil Requiem, Pragmata, Onimusha: Way of the Sword ve Monster Hunter Stories 3 gibi oyunlarıyla adaylık elde eden şirket, ödül kategorilerinde GTA 6 ve diğer rakip oyunların gerisinde kaldı. Şirket cephesinde gecenin tek tesellisi yeni oyun duyuruları oldu.",
+  "link": "https://www.gamesradar.com/games/resident-evil/after-a-year-of-non-stop-hits-for-capcom-the-publisher-went-home-empty-handed-at-the-game-awards-despite-13-nominations-between-resident-evil-requiem-pragmata-and-more/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/hmMWkUoTMHUo8pAkn2p8M8-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesradar.com/games/resident-evil/after-a-year-of-non-stop-hits-for-capcom-the-publisher-went-home-empty-handed-at-the-game-awards-despite-13-nominations-between-resident-evil-requiem-pragmata-and-more/"
+  ],
+  "basliklar": [
+   "After a banner year for Capcom, the publisher went home empty-handed at The Game Awards"
+  ],
+  "ts": 1796993920.0,
+  "tarih": "11.12.2026 17:06"
+ },
+ {
+  "id": "efed869c040f3b3e207eb8139b7facbe",
+  "baslik_tr": "Valve, Deadlock oyununun noel güncellemesinde toksik oyunculara kömür dağıtıyor",
+  "bd6": true,
+  "ozet": "Deadlock oyununun yeni noel güncellemesiyle birlikte oyunculara özel ödül yolları ve gizli üs dekorasyonları eklendi. Geliştiriciler, kural dışı davranışlarda bulunan ve toksik olan oyuncuların yaramaz listesinde yer alacağını duyurdu. Bu durumdaki oyuncular etkinlik hediyelerini alamayacak ve ağaçlarının altında kömür bulacak.",
+  "link": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/"
+  ],
+  "basliklar": [
+   "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'"
+  ],
+  "ts": 1796992283.0,
+  "tarih": "11.12.2026 17:07"
+ },
+ {
+  "id": "3c6c54ab588292ea75a4073bcb6decef",
+  "baslik_tr": "Crystal Dynamics, yeni yüzüklerin efendisi oyunu The Lord of the Rings: Legolas yapımını duyurdu",
+  "bd6": true,
+  "ozet": "Crystal Dynamics stüdyosu, üçüncü şahıs bakış açısına sahip yeni köken hikayesi The Lord of the Rings: Legolas oyununu duyurdu. Yayınlanan fragmanda elf karakterinin dev örümceklerle ve uçan yaratıklarla mücadele ettiği görüldü. Henüz çıkış tarihi açıklanmayan oyunun yapımcısı Crystal Dynamics, aynı zamanda yeni bir Tomb Raider projesi üzerinde de çalışıyor.",
+  "link": "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/lotr-legolas-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft"
+  ],
+  "basliklar": [
+   "I hope Crystal Dynamics' just-revealed Lord of the Rings: Legolas captures how deeply embarrassing Legolas is, rather than just reskinning Lara Croft"
+  ],
+  "ts": 1796992200.0,
+  "tarih": "11.12.2026 17:07"
+ },
+ {
+  "id": "481e5c29a429329f9eb0cb70b59960a3",
+  "baslik_tr": "Kablosuz ses kalitesiyle dikkat çeken Maono PD200W mikrofon indirime girdi",
+  "bd6": true,
+  "ozet": "Yüksek ses kalitesi ve kablosuz kullanım avantajı sunan Maono PD200W mikrofon, Amazon üzerinde yüzde 25 indirimle satışa sunuldu. Shure modellerine kıyasla daha uygun bir alternatif olan bu dinamik mikrofon; USB, XLR ve 2.4 GHz kablosuz bağlantı seçenekleriyle birlikte 60 saate varan pil ömrü vadediyor.",
+  "link": "https://www.pcgamer.com/hardware/microphones/go-wireless-with-this-shure-rivalling-podcast-grade-mic-we-loved-in-our-review-last-week-now-with-a-25-percent-discount/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/oyZxDvYg5osaDdd6BYhQT9-1920-80.jpg",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/microphones/go-wireless-with-this-shure-rivalling-podcast-grade-mic-we-loved-in-our-review-last-week-now-with-a-25-percent-discount/"
+  ],
+  "basliklar": [
+   "Go wireless with this Shure-rivalling podcast-grade mic we loved in our review last week, now with a 25% discount"
+  ],
+  "ts": 1796991410.0,
+  "tarih": "11.12.2026 17:07"
+ },
+ {
+  "id": "aa55e1fbe9f315a1f8cdfa7ce7364b0b",
+  "baslik_tr": "WoW: Forever ilk baskınlarının yakın dövüş hasarını %25 oranında azalttı",
+  "bd6": true,
+  "ozet": "WoW: Forever geliştiricileri, ilk baskınlarındaki aşırı yüksek hasar ve can değerleri nedeniyle düzenlemeye gitti. Yeni Hyjal ve Barrow Deeps baskınlarındaki bazı patronların canı %10 ila %20 arasında düşürülürken, tüm yakın dövüş hasarları %25 oranında azaltıldı.",
+  "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/MZFtBqATCrmK4emph47sxC-1920-80.png",
+  "puan": 5.74,
+  "linkler": [
+   "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/"
+  ],
+  "basliklar": [
+   "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'"
+  ],
+  "ts": 1796990560.0,
+  "tarih": "11.12.2026 17:08"
+ },
+ {
+  "id": "d4411e8e9363c10a6cb434498866d0ce",
+  "baslik_tr": "Final Fantasy 7 Revelation oyununda sefiros'a karşi seviye 4 Limit Break yetenekleri ve yuvarlak masa sovalyeleri geri donuyor",
+  "bd6": true,
+  "ozet": "Square Enix, serinin son oyunu olan Final Fantasy 7 Revelation'ın 8 nisan 2027 tarihinde çıkacağını duyurdu. Yeni fragmanla birlikte hayranların favorisi olan Yuvarlak Masa Şövalyeleri çağrısı ve Cloud'un Omnislash yeteneğinin de aralarında bulunduğu Seviye 4 Limit Break sisteminin geri döneceği onaylandı. Oyuncular airship aracı The Highwind ile geniş bir haritayı keşfedebilecek ve Wutai ile Unutulmaz Başkent gibi ikonik bölgeleri ziyaret edebilecek.",
+  "link": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/ff-1796988124658.png",
+  "puan": 5.71,
+  "linkler": [
+   "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round"
+  ],
+  "basliklar": [
+   "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table"
+  ],
+  "ts": 1796989690.0,
+  "tarih": "11.12.2026 17:08"
+ },
+ {
   "id": "bb2c85c91d3e4de8bb85393de3451f4b",
   "baslik_tr": "The Game Awards etkinliğinde GTA 6 oyununun son bölümünün spoiler verilmesi hayranları kızdırdı",
   "bd6": true,
@@ -25,14 +177,21 @@
   "ozet": "Star Wars: Knights of the Old Republic Remake projesinde ana karakterleri Ben Starr ve Alix Wilton Regan seslendirecek. Ayrıca orijinal oyunun kadrosundan birçok isim ve Bastila Shan rolüyle Jennifer Hale yapım için geri dönüyor.",
   "link": "https://www.gamesradar.com/games/rpg/fittingly-star-wars-knights-of-the-old-republic-remake-calls-on-a-mass-effect-and-dragon-age-veteran-to-bring-the-iconic-bioware-rpgs-protagonist-to-life/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/GtHSCeqZQ34EDfa9i3sM8C-1920-80.jpg",
   "puan": 5.9,
   "linkler": [
-   "https://www.gamesradar.com/games/rpg/fittingly-star-wars-knights-of-the-old-republic-remake-calls-on-a-mass-effect-and-dragon-age-veteran-to-bring-the-iconic-bioware-rpgs-protagonist-to-life/"
+   "https://www.gamesradar.com/games/rpg/fittingly-star-wars-knights-of-the-old-republic-remake-calls-on-a-mass-effect-and-dragon-age-veteran-to-bring-the-iconic-bioware-rpgs-protagonist-to-life/",
+   "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends"
   ],
   "basliklar": [
-   "Fittingly, Star Wars: KOTOR Remake calls on a Mass Effect and Dragon Age actor to voice its protagonist"
+   "Fittingly, Star Wars: KOTOR Remake calls on a Mass Effect and Dragon Age actor to voice its protagonist",
+   "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake"
   ],
   "ts": 1796987858.0,
   "tarih": "11.12.2026 15:06"
@@ -127,14 +286,21 @@
   "ozet": "Keanu Reeves, the Game Awards 2026 etkinliğinde Cyberpunk: Night City Stories animasyon antoloji dizisinde Johnny Silverhand rolünü tekrar seslendireceğini doğruladı. Sekiz bölümden oluşacak olan Netflix yapımı, Night City'deki farklı hikayeleri ve görsel stilleri ekrana taşıyacak. CD Projekt Red ortaklığıyla hazırlanan yapımın 2027 yılında izleyiciyle buluşması planlanıyor.",
   "link": "https://www.ign.com/articles/keanu-reeves-reprises-role-as-johnny-silverhand-in-first-trailer-for-cyberpunk-night-city-stories",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/entertainment/anime-shows/cyberpunk-night-city-stories-trailer/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/keanu-reeves-johnny-silverhand-night-city-stories-1796959264878.png",
   "puan": 4.91,
   "linkler": [
-   "https://www.ign.com/articles/keanu-reeves-reprises-role-as-johnny-silverhand-in-first-trailer-for-cyberpunk-night-city-stories"
+   "https://www.ign.com/articles/keanu-reeves-reprises-role-as-johnny-silverhand-in-first-trailer-for-cyberpunk-night-city-stories",
+   "https://www.gamesradar.com/entertainment/anime-shows/cyberpunk-night-city-stories-trailer/"
   ],
   "basliklar": [
-   "Keanu Reeves Reprises Role as Johnny Silverhand in First Trailer for Cyberpunk: Night City Stories"
+   "Keanu Reeves Reprises Role as Johnny Silverhand in First Trailer for Cyberpunk: Night City Stories",
+   "Cyberpunk: Night City Stories is an animated anthology that brings back Johnny Silverhand"
   ],
   "ts": 1796959408.0,
   "tarih": "11.12.2026 15:07"
@@ -188,17 +354,23 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+   },
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/co-op/microsoft-responds-after-big-walk-dev-urges-people-to-boycott-xbox-games-to-support-palestine-we-take-human-rights-seriously-including-how-our-technology-is-used-around-the-world/"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.94,
   "linkler": [
    "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
-   "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+   "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+   "https://www.gamesradar.com/games/co-op/microsoft-responds-after-big-walk-dev-urges-people-to-boycott-xbox-games-to-support-palestine-we-take-human-rights-seriously-including-how-our-technology-is-used-around-the-world/"
   ],
   "basliklar": [
    "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
-   "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\""
+   "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+   "Microsoft responds after Big Walk dev urges people to \"boycott Xbox games\" to support Palestine"
   ],
   "ts": 1796985430.0,
   "tarih": "11.12.2026 14:05"
@@ -4582,164 +4754,5 @@
   ],
   "ts": 1796746308.0,
   "tarih": "09.12.2026 05:06"
- },
- {
-  "id": "7dee907b0dcad7394f392f3a73fc5035",
-  "baslik_tr": "Onimusha: Way of the Sword 3 ayda 2 milyon kopya satış barajını aştı",
-  "bd6": true,
-  "ozet": "Capcom tarafından geliştirilen Onimusha: Way of the Sword, çıkışından bu yana geçen üç aylık sürede 2 milyon kopya satış rakamını geride bıraktı. Yapımcılar, oyunun çıkışının üzerinden üç ay geçmesine rağmen hâlâ çok sayıda oyuncunun oynamaya devam etmesinden dolayı büyük bir şaşkınlık ve mutluluk duyduklarını belirtti. Öte yandan yapım, The Game Awards töreninde en iyi aksiyon oyunu kategorisinde ödül için yarışacak.",
-  "link": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1920-80.jpg",
-  "puan": 4.75,
-  "linkler": [
-   "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/"
-  ],
-  "basliklar": [
-   "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'"
-  ],
-  "ts": 1796745905.0,
-  "tarih": "09.12.2026 05:07"
- },
- {
-  "id": "2bd295f4f09c8dc7e275e8e62537ab06",
-  "baslik_tr": "Grand Theft Auto VI için yayınlanan yeni güncelleme hataları gideriyor",
-  "bd6": true,
-  "ozet": "Rockstar Games, Grand Theft Auto VI için yeni bir güncelleme yayınladı. Bu yama; bozulan hikaye görevlerini, otomatik kayıt sorunlarını, oyuncu modellerindeki hataları ve grafik problemlerini ortadan kaldırıyor.",
-  "link": "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/08/b7942c26/1a2561c9fdf79-screenshotUrl.JPG.webp",
-  "puan": 4.57,
-  "linkler": [
-   "https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model"
-  ],
-  "basliklar": [
-   "Grand Theft Auto VI: Latest Update Fixes Broken Story Missions, Autosave And Player Model Bugs, And More"
-  ],
-  "ts": 1796740852.0,
-  "tarih": "09.12.2026 05:07"
- },
- {
-  "id": "9428a3f9e65f957441479dacb82f92d6",
-  "baslik_tr": "Warframe direktörü, ekran kartı kıtlığı sürerse oyunun 2012 donanımında bile çalışacağını belirtti",
-  "bd6": true,
-  "ozet": "Yapay zeka merkezleri yüzünden ekran kartı fiyatları artmaya devam ederken, Warframe yaratıcı yönetmeni Rebecca Ford oyunun optimizasyonuna güveniyor. Ford, Nvidia ve AMD gibi üreticiler oyuncu pazarından tamamen çekilse bile Warframe oyununun 2012 yılına ait donanımlarda bile sorunsuz çalışabileceğini ifade etti.",
-  "link": "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/nxYXfgLqXRTg86fQX7u4Qm-1920-80.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/",
-   "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/"
-  ],
-  "basliklar": [
-   "Warframe director says the game will run on \"your 2012 hardware\" if it has to amid GPU shortages",
-   "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'"
-  ],
-  "ts": 1796774609.0,
-  "tarih": "09.12.2026 03:16"
- },
- {
-  "id": "b50c9df916a8a66901c98aa7ef14adf1",
-  "baslik_tr": "Magic: The Gathering oyununa Star Wars temalı birden fazla set geliyor",
-  "bd6": true,
-  "ozet": "Magic: The Gathering, popüler evreni konu alan birden fazla Star Wars setinin geleceğini duyurdu. Marvel projelerinde olduğu gibi uzun soluklu bir iş birliği olacak bu serinin ilk seti gelecek yıl hem masaüstü sürümüyle hem de dijitalde Magic: The Gathering Arena üzerinden oyuncularla buluşacak.",
-  "link": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg",
-  "puan": 5.85,
-  "linkler": [
-   "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/"
-  ],
-  "basliklar": [
-   "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming"
-  ],
-  "ts": 1796770937.0,
-  "tarih": "09.12.2026 03:16"
- },
- {
-  "id": "50d097fe6531831b6eed97184222b1ee",
-  "baslik_tr": "Teardown oyununa yıkılabilir yarış deneyimi sunan yeni Rally modu güncellemesi geldi",
-  "bd6": true,
-  "ozet": "Teardown oyununun yeni Rally modu güncellemesi, oyunculara yıkılabilir voxel dünyasında yarışma imkânı sunuyor. Ralli arabaları ve canavar kamyonlarla yapılacak yarışlarda 12 oyuncuya kadar destek sağlanıyor. Güncellemeyle birlikte sekiz parkur ve dört farklı oyun modu eklenirken, oyuncular araçtan inip rakiplerine sabotaj yapabiliyor.",
-  "link": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.83,
-  "linkler": [
-   "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing"
-  ],
-  "basliklar": [
-   "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing"
-  ],
-  "ts": 1796770500.0,
-  "tarih": "09.12.2026 03:17"
- },
- {
-  "id": "cd2471955052856c66eb7264a77eff25",
-  "baslik_tr": "Hideo Kojima, Metal Gear serisinden önce tuhaf oyunlar yapmayı hayal ediyormuş",
-  "bd6": true,
-  "ozet": "Hideo Kojima, 1998 yılında verdiği bir röportajda, Metal Gear Solid piyasaya çıkmadan önce bile tamamen tuhaf ve sıra dışı projeler tasarlamayı hedeflediğini belirtti. Ünlü yapımcı, serinin başarısının ardından Konami döneminde yıllarca Metal Gear oyunları üzerinde çalışmak zorunda kalmış olsa da, kariyerinin erken dönemlerinden itibaren kendine özgü tuhaf oyunlar yaratma fırsatını kolladığını ifade etti.",
-  "link": "https://www.gamesradar.com/games/metal-gear/if-metal-gear-sells-well-theyll-let-me-make-a-weird-game-hideo-kojima-hoped-before-konami-sentenced-him-to-17-years-of-metal-gear-solid-sequels/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/UZ5WWHD35Q77mnsZMgSkCA-1920-80.jpg",
-  "puan": 5.82,
-  "linkler": [
-   "https://www.gamesradar.com/games/metal-gear/if-metal-gear-sells-well-theyll-let-me-make-a-weird-game-hideo-kojima-hoped-before-konami-sentenced-him-to-17-years-of-metal-gear-solid-sequels/"
-  ],
-  "basliklar": [
-   "\"If Metal Gear sells well, they'll let me make a weird game,\" Hideo Kojima hoped"
-  ],
-  "ts": 1796770166.0,
-  "tarih": "09.12.2026 03:17"
- },
- {
-  "id": "38afe93a05eb87f7fecdf8c81cb4b024",
-  "baslik_tr": "Stranger Than Heaven oyununun müzik yönetimi simülasyonu detaylandırıldı",
-  "bd6": true,
-  "ozet": "Like a Dragon ekibinin geliştirdiği Stranger Than Heaven oyununun, serinin hayran olduğu yönetim simülasyonu unsurlarını barındırdığı açıklandı. 15 Ocak'ta çıkacak olan oyun, oyuncuların müzikal kompozisyonlar oluşturmasına ve bir eğlence mekânının yöneticisi olarak gösteriler düzenlemesine olanak tanıyor. Baş karakter Makoto Daito, dünyadan sesler kaydedip bunları bestelere dönüştürebiliyor. Oyuncular müzisyenleri keşfedip geliştirerek, şarkıların tarzını ve düzenlemesini ayarlayabiliyor. Ayrıca projede gerçek hayattaki sanatçılar Satoshi Fujihara ve Tori Kelly de sesleriyle yer alıyor.",
-  "link": "https://kotaku.com/like-a-dragon-but-stranger-than-heavens-musical-management-sim-2001006249",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/showbiz-1.jpg",
-  "puan": 5.78,
-  "linkler": [
-   "https://kotaku.com/like-a-dragon-but-stranger-than-heavens-musical-management-sim-2001006249"
-  ],
-  "basliklar": [
-   "Stranger Than Heaven’s Musical Management Sim Is What I’m Most Excited About"
-  ],
-  "ts": 1796769052.0,
-  "tarih": "09.12.2026 03:17"
- },
- {
-  "id": "9e367a6db74b36a1f3ba585833cfb3be",
-  "baslik_tr": "Bungie ürün müdürü, Destiny'nin geleceğine yönelik oyuncu tepkilerinin haklı olduğunu belirtti",
-  "bd6": true,
-  "ozet": "Bungie ürün müdürü Josh Deane, Jake Lucky'ye verdiği röportajda Destiny ve Marathon'un yaşadığı süreçten dolayı oyuncuların duyduğu hayal kırıklığının tamamen haklı olduğunu söyledi. Stüdyonun yönetim hataları ve işten çıkarmalarla sarsıldığını belirten Deane, Destiny'yi eski ihtişamına kavuşturmanın hayatî bir misyon haline geldiğini vurguladı.",
-  "link": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
-  "puan": 5.76,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/"
-  ],
-  "basliklar": [
-   "Bungie's head of product says frustration over Destiny's fate is 'justified'"
-  ],
-  "ts": 1796768370.0,
-  "tarih": "09.12.2026 03:17"
  }
 ]
