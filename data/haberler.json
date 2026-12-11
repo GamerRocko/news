@@ -1,5 +1,206 @@
 [
  {
+  "id": "c69df864b254f55a0ccdad0d74213b7a",
+  "baslik_tr": "Capcom, yeni Ace Attorney oyununun geliştirilmekte olduğunu duyurdu",
+  "bd6": true,
+  "ozet": "Capcom, The Game Awards etkinliğinde serinin yeni oyununun geliştirildiğini resmi olarak duyurdu. Phoenix Wright, gizemli bir barmen ve Yargıç karakterlerinin yer alacağı yapımda Kaiji Tang, Stephen Fu ve Cory Yee seslendirme kadrosunda bulunuyor. Serinin yaratıcısı Shu Takumi de projede yer alıyor. Henüz çıkış tarihi açıklanmayan yeni oyun PlayStation 5, Xbox Series X/S, PC ve Nintendo Switch 2 için gelecek.",
+  "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-next-chapter-in-the-ace-attorney-saga-is-officially-in",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/capcom-announces-ace-attorney-next-chapter-in-development"
+   }
+  ],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/cb895461/ace_01.jpg.webp",
+  "puan": 8.77,
+  "linkler": [
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-next-chapter-in-the-ace-attorney-saga-is-officially-in",
+   "https://www.ign.com/articles/capcom-announces-ace-attorney-next-chapter-in-development"
+  ],
+  "basliklar": [
+   "The Next Ace Attorney Chapter Is Officially In Development",
+   "Capcom Announces Ace Attorney Next Chapter in Development"
+  ],
+  "ts": 1796962560.0,
+  "tarih": "11.12.2026 09:06"
+ },
+ {
+  "id": "016b750c6c564f42c7ec8615f397520d",
+  "baslik_tr": "Injustice 3 duyuruldu ve ilk fragmanı yayınlandı",
+  "bd6": true,
+  "ozet": "NetherRealm Studios, The Game Awards etkinliğinde serinin son oyunu Injustice 3'ü resmi olarak duyurdu. Oyun; PS5, Xbox Series X|S, Nintendo Switch 2 ve PC için 27 Nisan 2027 tarihinde çıkış yapacak. Yapımın hikaye modunda Superman ile Batman arasındaki mücadele ele alınırken, Batman ve Superman figürlü Koleksiyoner Sürüm dahil olmak üzere farklı paket seçenekleri sunulacak.",
+  "link": "https://www.ign.com/articles/injustice-3-finally-officially-revealed-with-debut-trailer-first-look-at-playable-characters-and-more",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/injustice-3-revealed-batman-versus-superman/"
+   }
+  ],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/batwoman-1796964475988.jpg",
+  "puan": 8.73,
+  "linkler": [
+   "https://www.ign.com/articles/injustice-3-finally-officially-revealed-with-debut-trailer-first-look-at-playable-characters-and-more",
+   "https://www.polygon.com/injustice-3-revealed-batman-versus-superman/"
+  ],
+  "basliklar": [
+   "Injustice 3 Finally Officially Revealed With Debut Trailer, First Look at Playable Characters, and More",
+   "Injustice 3 Officially Revealed With All the DC Heroes Fans Asked For"
+  ],
+  "ts": 1796961472.0,
+  "tarih": "11.12.2026 09:06"
+ },
+ {
+  "id": "f13be85f8dd742f950b394821b1a7360",
+  "baslik_tr": "FromSoftware imzalı Armored Core PRISONER'S Vigil için 2027 yılı açıklandı",
+  "bd6": true,
+  "ozet": "FromSoftware, the Game Awards 2026 etkinliğinde serinin yeni oyunu Armored Core PRISONER'S Vigil'i duyurdu. Çıkış tarihi olarak 2027 yılı işaret edilen yapımın çok oyunculu çapraz platform desteğine sahip olacağı da açıklandı.",
+  "link": "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [
+   {
+    "ad": "Game Informer",
+    "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/armored-core-prisoners-vigil-brings-more-mech-action-in-2027"
+   }
+  ],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/armored-core-prisoners-vigil-1796959940168.jpg",
+  "puan": 8.68,
+  "linkler": [
+   "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/armored-core-prisoners-vigil-brings-more-mech-action-in-2027"
+  ],
+  "basliklar": [
+   "FromSoftware's Armored Core Prisoner's Vigil Gets 2027 Release Window",
+   "Armored Core Returns With Prisoner's Vigil In 2027"
+  ],
+  "ts": 1796960016.0,
+  "tarih": "11.12.2026 09:06"
+ },
+ {
+  "id": "7106e554e78b267ec5c4c30a2359e2d7",
+  "baslik_tr": "Ready or Not evreninde geçen tek oyunculu yan oyun Warrants duyuruldu",
+  "bd6": true,
+  "ozet": "FreeRange Games ve Void Interactive, Ready or Not serisinin taktiksel tek oyunculu yan oyunu Warrants: A Ready or Not Story'yi duyurdu. Los Sueños şehrinde geçecek olan yapımda oyuncular, sivil kıyafetli bir memur olarak farklı zamanlarda şüphelileri ziyaret edip delil arayacak. Yaklaşık 10 saatlik oynanış süresi sunması beklenen oyun 2027 yılında çıkış yapacak.",
+  "link": "https://www.ign.com/articles/warrants-a-ready-or-not-story-a-single-player-spinoff-of-ready-or-not-announced",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [
+   {
+    "ad": "Game Informer",
+    "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/warrants-is-a-single-player-fps-ready-or-not-story-launching-next"
+   }
+  ],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/ready-or-not-1796958352344.jpg",
+  "puan": 8.63,
+  "linkler": [
+   "https://www.ign.com/articles/warrants-a-ready-or-not-story-a-single-player-spinoff-of-ready-or-not-announced",
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/warrants-is-a-single-player-fps-ready-or-not-story-launching-next"
+  ],
+  "basliklar": [
+   "Warrants: A Ready or Not Story, a Single-Player Spinoff of Ready or Not, Announced",
+   "Warrants Is A Single-Player FPS 'Ready Or Not Story' Launching Next Year"
+  ],
+  "ts": 1796958359.0,
+  "tarih": "11.12.2026 09:06"
+ },
+ {
+  "id": "cf437dab3bba2627dc86b1a360bbd712",
+  "baslik_tr": "Toys for Bob yeni açık dünya oyunu Spyro: A Realm Beyond'u 2027'de çıkaracak",
+  "bd6": true,
+  "ozet": "Toys for Bob, the Game Awards 2026 etkinliğinde yeni Spyro: A Realm Beyond oyununu duyurdu. Açık dünya yapısına sahip olan bu ilk yeni oyun, uçuş ve keşif odaklı bir oynanış sunuyor. Emestria adlı yabancı bir diyarda geçen yapımda Spyro, The Scavs adlı kötü güçle mücadele ediyor. Oyun, 2 Nisan 2027 tarihinde PlayStation 5, Xbox Series X|S, Game Pass, PC ve Switch 2 için çıkış yapacak.",
+  "link": "https://www.ign.com/articles/spyro-a-realm-beyond-is-coming-april-2027-new-trailer-shows-off-the-open-world-adventure",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/adventure/spyro-a-realm-beyond-gets-april-release-date-as-toys-for-bob-promises-a-huge-open-world-adventure/"
+   }
+  ],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/spyro-reveal-hero-02-1920x1080-branded-final-1796954357667.png",
+  "puan": 8.61,
+  "linkler": [
+   "https://www.ign.com/articles/spyro-a-realm-beyond-is-coming-april-2027-new-trailer-shows-off-the-open-world-adventure",
+   "https://www.gamesradar.com/games/adventure/spyro-a-realm-beyond-gets-april-release-date-as-toys-for-bob-promises-a-huge-open-world-adventure/"
+  ],
+  "basliklar": [
+   "Spyro: A Realm Beyond Is Coming April 2027, New Trailer Shows Off the Open-World Adventure",
+   "Spyro: A Realm Beyond gets April release date as Toys for Bob promises a huge open-world adventure"
+  ],
+  "ts": 1796957969.0,
+  "tarih": "11.12.2026 09:06"
+ },
+ {
+  "id": "85ae1a79d801461b8fc3b0dd9669d474",
+  "baslik_tr": "Tomb Raider: Legacy of Atlantis oyunu için yeni bir fragman yayınlandı",
+  "bd6": true,
+  "ozet": "The Game Awards etkinliğinde Tomb Raider: Legacy of Atlantis için oynanış odaklı yeni bir fragman gösterildi. Seri hakkında yapılan açıklamada, serinin yeni oyunu Tomb Raider Catalyst'in 2028 yılına ertelendiği hatırlatıldı.",
+  "link": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [
+   {
+    "ad": "Game Informer",
+    "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/tomb-raider-legacy-of-atlantis-trailer-reveals-dual-timeline-story"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/tomb-raider-legacy-of-atlantis-story-1796869345818.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 8.59,
+  "linkler": [
+   "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/tomb-raider-legacy-of-atlantis-trailer-reveals-dual-timeline-story"
+  ],
+  "basliklar": [
+   "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
+   "Tomb Raider: Legacy of Atlantis Trailer Reveals Dual Timeline Story And Croft Manor"
+  ],
+  "ts": 1796957230.0,
+  "tarih": "11.12.2026 09:07"
+ },
+ {
+  "id": "65f792910e5b524de6168d89eea2ab6e",
+  "baslik_tr": "the Game Awards 2026 etkinliğinde God of War Laufey için yeni bir fragman yayınlandı",
+  "bd6": true,
+  "ozet": "Sony Santa Monica geliştiricisi tarafından hazırlanan God of War Laufey oyununun yeni hikaye fragmanı the Game Awards 2026 etkinliğinde gösterildi. Fragmanda, Kratos ile sürpriz bir buluşma yaşanırken oyunun 20 Mayıs 2027 çıkış tarihi de yinelendi. Oyunda akrobatik hareketler, yay kullanımı ve hızlı savaş mekanikleri dikkat çekiyor.",
+  "link": "https://www.gamesradar.com/games/god-of-war/new-god-of-war-laufey-trailer-reveals-a-surprise-kratos-reunion-and-some-extremely-non-kratos-like-gameplay/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [
+   {
+    "ad": "Game Informer",
+    "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/god-of-war-laufey-trailer-reveals-new-story-and-gameplay-footage"
+   }
+  ],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/zGxXZrJMVNPvZw7ta6BdC5-1920-80.jpg",
+  "puan": 8.57,
+  "linkler": [
+   "https://www.gamesradar.com/games/god-of-war/new-god-of-war-laufey-trailer-reveals-a-surprise-kratos-reunion-and-some-extremely-non-kratos-like-gameplay/",
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/god-of-war-laufey-trailer-reveals-new-story-and-gameplay-footage"
+  ],
+  "basliklar": [
+   "New God of War Laufey trailer reveals a surprise Kratos reunion and some non Kratos-like gameplay",
+   "God of War Laufey Trailer Reveals New Story and Gameplay Footage"
+  ],
+  "ts": 1796956915.0,
+  "tarih": "11.12.2026 09:07"
+ },
+ {
+  "id": "7c230679765a3ac03a0381903d119b36",
+  "baslik_tr": "Doja Cat, TGA etkinliğinde GTA 6 ödülünü açıkladı",
+  "bd6": true,
+  "ozet": "Ünlü rapçi Doja Cat, James Bond oyunu 007 First Light'taki rolünü tanıtmak için katıldığı The Game Awards etkinliğinde en iyi müzik ödülünü kazanan Grand Theft Auto 6'yı duyurdu. Daha önce oyunda şarkısının yer almaması nedeniyle Rockstar Games'e sosyal medyada sitem eden sanatçı, ödülü törende profesyonel bir şekilde sahiplerine takdim etti.",
+  "link": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.polygon.com/doja-cat-the-game-awards-gta-6/"
+  ],
+  "basliklar": [
+   "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel"
+  ],
+  "ts": 1796967077.0,
+  "tarih": "11.12.2026 09:07"
+ },
+ {
   "id": "eeb9c2ee6a232fc8997464acaea6509a",
   "baslik_tr": "Crystal Dynamics tarafından geliştirilen yeni The Lord of the Rings: Legolas oyunu duyuruldu",
   "bd6": true,
@@ -86,17 +287,29 @@
    {
     "ad": "GameSpot",
     "link": "https://www.gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release/"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/resident-evil-veronica-tga-trailer/"
    }
   ],
   "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/8e48ed08/veronica_01.jpg.webp",
   "puan": 8.99,
   "linkler": [
    "https://gameinformer.com/the-game-awards-2026/2026/12/10/resident-evil-veronica-capcoms-next-re-remake-launches-fall-2027",
-   "https://www.gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release/"
+   "https://www.gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release/",
+   "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+   "https://www.polygon.com/resident-evil-veronica-tga-trailer/"
   ],
   "basliklar": [
    "Resident Evil Veronica, Capcom's Next RE Remake, Launches Fall 2027",
-   "Resident Evil: Veronica Trailer Teases Fall Release"
+   "Resident Evil: Veronica Trailer Teases Fall Release",
+   "Resident Evil: Veronica is coming fall 2027",
+   "Resident Evil Veronica Game Awards Trailer Shows Off Claire Redfield's Island Nightmare"
   ],
   "ts": 1796961660.0,
   "tarih": "11.12.2026 07:06"
@@ -182,7 +395,8 @@
    "Tales of the Abyss Reprise Is the Remake of Bandai Namco's RPG Classic",
    "Tales of the Abyss Reprise Reimagines A Modern Classic In 2027",
    "The next Tales RPG is \"under development,\" producer says after a 5-year wait since Tales of Arise",
-   "Tales of the Abyss remaster announced: Bandai Namco finally gives JRPG fans their white whale"
+   "Tales of the Abyss remaster announced: Bandai Namco finally gives JRPG fans their white whale",
+   "Tales of the Abyss remake announced: Bandai Namco finally gives JRPG fans their white whale"
   ],
   "ts": 1796952950.0,
   "tarih": "11.12.2026 07:06"
@@ -1311,6 +1525,10 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/the-game-awards-2026-live"
+   },
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -1323,7 +1541,13 @@
    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/",
    "https://www.ign.com/articles/the-game-awards-2026-live",
    "https://www.polygon.com/the-game-awards-2026-all-winners/",
-   "https://www.polygon.com/the-game-awards-2026-all-news-trailers-reveals/"
+   "https://www.polygon.com/the-game-awards-2026-all-news-trailers-reveals/",
+   "https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191",
+   "https://www.ign.com/articles/the-game-awards-2026-everything-announced",
+   "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+   "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
+   "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
+   "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
   ],
   "basliklar": [
    "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
@@ -1334,7 +1558,15 @@
    "The Game Awards 2026: Everything Announced Live",
    "The Game Awards 2026 live coverage – all the news, announcements, and trailers as they happen",
    "The Game Awards 2026 Full Winners List",
-   "The Game Awards 2026: All the Winners, News, and Big Reveals"
+   "The Game Awards 2026: All the Winners, News, and Big Reveals",
+   "Everything We Saw At The 2026 Game Awards",
+   "The Game Awards 2026: Everything Announced",
+   "The Game Awards 2026: All the biggest announcements and reveals",
+   "Grand Theft Auto 6 dominates The Game Awards 2026",
+   "GTA 6 Wins Best Game Direction at The Game Awards 2026",
+   "Everything announced at The Game Awards 2026",
+   "The Game Awards 2026 Winners: The Full List",
+   "'GTA 6' wins Game of the Year in near sweep at The Game Awards"
   ],
   "ts": 1796907300.0,
   "tarih": "10.12.2026 17:07"
@@ -3129,7 +3361,8 @@
    "https://www.polygon.com/back-4-blood-2-announced-turtle-rock-studios/",
    "https://www.ign.com/articles/the-simpsons-hit-run-remaster-announced-for-ps5-xbox-series-xs-nintendo-switch-2-and-pc",
    "https://www.gamespot.com/articles/the-simpsons-hit-and-run-returns-in-summer-2027/",
-   "https://www.gamesradar.com/games/action/fromsoftware-returns-to-the-game-awards-with-a-new-release-date-for-the-duskbloods/"
+   "https://www.gamesradar.com/games/action/fromsoftware-returns-to-the-game-awards-with-a-new-release-date-for-the-duskbloods/",
+   "https://www.ign.com/articles/back-4-blood-2-announced-game-awards"
   ],
   "basliklar": [
    "Injustice 3 screenshots featuring Batman, Superman, and more allegedly leak ahead of The Game Awards",
@@ -3158,7 +3391,10 @@
    "Back 4 Blood 2 Officially Revealed and Coming in 2027",
    "The Simpsons: Hit & Run Remaster Announced for PS5, Xbox Series X|S, Nintendo Switch 2, and PC",
    "The Simpsons: Hit And Run Returns In Summer 2027",
-   "FromSoftware returns to The Game Awards with a new release date for The Duskbloods"
+   "FromSoftware returns to The Game Awards with a new release date for The Duskbloods",
+   "Back 4 Blood 2 Officially Announced at The Game Awards 2026",
+   "Injustice 3 Pits Superman Against The Biggest Roster Of DC Heroes Yet",
+   "Injustice 3 is now official, which means it's time to watch Batman lay another beatdown on Supes"
   ],
   "ts": 1796816979.0,
   "tarih": "09.12.2026 15:06"
@@ -3408,6 +3644,10 @@
    {
     "ad": "Game Informer",
     "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-star-wars-knights-of-the-old-republic-remake-trailer-has-leaked"
+   },
+   {
+    "ad": "GameSpot",
+    "link": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
@@ -3419,7 +3659,11 @@
    "https://www.gamesradar.com/games/rpg/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer-ahead-of-the-game-awards-alongside-new-details-like-re-imagined-rpg-combat-and-more/",
    "https://www.polygon.com/kotor-star-wars-knights-of-the-old-republic-remake-trailer-leak/",
    "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-star-wars-knights-of-the-old-republic-remake-trailer-has-leaked"
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-star-wars-knights-of-the-old-republic-remake-trailer-has-leaked",
+   "https://gameinformer.com/the-game-awards-2026/2026/12/10/update-first-trailer-for-star-wars-knights-of-the-old-republic",
+   "https://www.polygon.com/star-wars-knights-of-the-old-republic-remake-the-game-awards-2026/",
+   "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
+   "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/"
   ],
   "basliklar": [
    "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
@@ -3428,7 +3672,11 @@
    "Xbox leaks Star Wars: Knights of the Old Republic Remake trailer ahead of The Game Awards",
    "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
    "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
-   "The Star Wars: Knights Of The Old Republic Remake Trailer Has Leaked And It Seems To Feature Real-Time Combat"
+   "The Star Wars: Knights Of The Old Republic Remake Trailer Has Leaked And It Seems To Feature Real-Time Combat",
+   "Update: First Trailer For Star Wars: Knights Of The Old Republic Remake Officially Released After Leaking Earlier Today",
+   "Star Wars: Knights of the Old Republic Remake Gets Official Reveal After Numerous Leaks",
+   "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
+   "Star Wars: Knights Of The Old Republic Remake Is Real, And Looks Fantastic"
   ],
   "ts": 1796738922.0,
   "tarih": "09.12.2026 07:06"
@@ -4412,164 +4660,5 @@
   ],
   "ts": 1796743062.0,
   "tarih": "08.12.2026 19:08"
- },
- {
-  "id": "a7012b015d5833e7433c3cca7fd1cb26",
-  "baslik_tr": "Nickelodeon, sevilen serileri buluşturan yeni oyununu duyurdu",
-  "bd6": true,
-  "ozet": "Nintendo'nun popüler serisine benzerliğiyle dikkat çeken Nickelodeon Cozy Adventures duyuruldu. Fairplay Labs tarafından geliştirilen yapımda oyuncular, Reptar'ın kazara dağıttığı Nick Camp'i yeniden inşa etmeye çalışacak. SpongeBob, Avatar: The Last Airbender ve Teenage Mutant Ninja Turtles gibi tanınmış karakterleri barındıran oyun; keşif, kampı onarma, yemek pişirme ve zanaat gibi unsurlar içerecek. Yapım, ilkbahar 2027'de Nintendo Switch, Nintendo Switch 2, PlayStation 5, Windows PC ve Xbox Series X için çıkış yapacak.",
-  "link": "https://www.polygon.com/nickelodeon-cozy-adventures-game-trailer-reveal/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/08/nickelodeon-cozy-adventures-is-a-nicktoons-themed-spin-on-animal-crossing"
-   }
-  ],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nickelodeon-cozy-adventure-4.jpg",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.polygon.com/nickelodeon-cozy-adventures-game-trailer-reveal/",
-   "https://gameinformer.com/2026/12/08/nickelodeon-cozy-adventures-is-a-nicktoons-themed-spin-on-animal-crossing"
-  ],
-  "basliklar": [
-   "Animal Crossing Is Officially Getting Some Competition From Nickelodeon and Spongebob",
-   "Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing"
-  ],
-  "ts": 1796742130.0,
-  "tarih": "08.12.2026 19:08"
- },
- {
-  "id": "1b8eee15b9c97fc1fab19c656d88fbab",
-  "baslik_tr": "IGN Entertainment şubat ayında bağımsız oyunlar için yeni bir etkinlik düzenleyecek",
-  "bd6": true,
-  "ozet": "IGN Entertainment, Valve'ın şubat ayı Steam Next Fest etkinliğini iptal etmesinin ardından, bağımsız oyunlara odaklanan yeni bir şubat etkinliği duyurdu. IGN Fan Fest kapsamında düzenlenecek bu ücretsiz etkinlik; IGN, Eurogamer ve Rock Paper Shotgun editörlerinden oluşan bir ekip tarafından seçilen oyunlara ev sahipliği yapacak. Yeni bağımsız yapımların duyurulacağı, fragmanların ve demoların sergileneceği özel yayınlar şubat ayında gerçekleştirilecek.",
-  "link": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Copy-of-IGN-Fan-Fest-2027---Sponsorship-Opportunities.png?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun"
-  ],
-  "basliklar": [
-   "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun"
-  ],
-  "ts": 1796742020.0,
-  "tarih": "08.12.2026 19:08"
- },
- {
-  "id": "6a94e6aedb841350028506f267532237",
-  "baslik_tr": "Unreal Engine, anlatı tasarımcılarının portfolyolarını geliştirmesine nasıl yardımcı oluyor",
-  "bd6": true,
-  "ozet": "Anlatı tasarımcıları, sektördeki değişimler ve artan beklentiler doğrultusunda Unreal Engine gibi oyun motorlarında uzmanlaşarak becerilerini genişletiyor. Bir yazarın Unreal Engine kullanarak prototip oluşturma, Blueprints sistemiyle oyun mantığı geliştirme ve yerelleştirme süreçlerindeki deneyimleri aktarılıyor.",
-  "link": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
-  "kaynak": "Game Developer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltdfa5500129954884/6b16d743d73037e5d99080df/unrealenginefeatured.jpg?width=720&quality=80&disable=upscale",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece"
-  ],
-  "basliklar": [
-   "How Unreal Engine helped this narrative designer build a strong portfolio piece"
-  ],
-  "ts": 1796742000.0,
-  "tarih": "08.12.2026 19:09"
- },
- {
-  "id": "78775190c79860e82e8ac0b1fb91f258",
-  "baslik_tr": "Warframe yaratıcı yönetmeni Rebecca Ford kararlı olmanın önemini vurguladı",
-  "bd6": true,
-  "ozet": "Warframe, büyük bir dönüm noktası olan Tau güncellemesiyle oyunculara kara film temalı yeni bir hikaye sunmaya hazırlanıyor. Oyunun yaratıcı yönetmeni Rebecca Ford, stüdyonun cesur ve net kararlar alarak ilerlediğini, kusursuz bir seçim yapmaktan ziyade kararlı olmanın çok daha önemli olduğunu belirtti. Yeni genişleme paketinde mafya benzeri yapılar, detektif temalı yeni bir karakter ve suç dramalarından ilham alan unsurlar yer alacak.",
-  "link": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/qbTrR7fMHdaxL7xfRUsk83-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/"
-  ],
-  "basliklar": [
-   "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'"
-  ],
-  "ts": 1796742000.0,
-  "tarih": "08.12.2026 19:09"
- },
- {
-  "id": "d30db3c35e9e58cb5ab95ba402048c9c",
-  "baslik_tr": "Persona 4 Revival oyununun Nintendo Switch 2 versiyonu neden üç ay gecikti?",
-  "bd6": true,
-  "ozet": "Persona 4 Revival, diğer platformlar için erken bir tarihte çıkış yaparken Nintendo Switch 2 sürümü donanım optimizasyonu zorlukları nedeniyle 20 Mayıs'a ertelendi. Yapımcı Kazuhisa Wada ve yönetmen Daisuke Yajima, projeye başlandığında konsol hakkında hiçbir bilgiye sahip olmadıklarını belirtti. Geliştiriciler, Unreal Engine özelliklerini ve sis efektlerini konsola uyarlamanın zorluğunu vurguladı. Oyun, 18 Şubat'ta PlayStation 5, Xbox Series X/S ve PC için piyasaya çıkacak.",
-  "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal"
-  ],
-  "basliklar": [
-   "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently"
-  ],
-  "ts": 1796735080.0,
-  "tarih": "08.12.2026 17:06"
- },
- {
-  "id": "d1e29b44db628c4f1e15c507bd9e1ddb",
-  "baslik_tr": "Helldivers 2 için yayınlanan Wings of Annihilation güncellemesi yeni görevler ve düşmanlar getiriyor",
-  "bd6": true,
-  "ozet": "Arrowhead, Helldivers 2 için yeni görevler, düşmanlar ve büyük şehirler sunan Wings of Annihilation güncellemesini yayınladı. Güncelleme, Automaton donanma saldırısını, cyborg köpekleri, büyük filo gemilerini ve daha yıkılabilir metropolleri oyuna ekliyor.",
-  "link": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/helldivers-2-major-update-wings-of-annihilation-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities"
-  ],
-  "basliklar": [
-   "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities"
-  ],
-  "ts": 1796734800.0,
-  "tarih": "08.12.2026 17:06"
- },
- {
-  "id": "4d8fc8d2c47f2f071f50d5da715b7c9c",
-  "baslik_tr": "İngiltere'deki sosyal medya yasağı oyunları muaf tutsa da Twitch ve Discord 16 yaş altına yasaklanıyor",
-  "bd6": true,
-  "ozet": "Birleşik Krallık tarafından 26 Mayıs 2027 tarihinde yürürlüğe girecek olan sosyal medya yasağı video oyunlarını kapsamayacak. Ancak oyun dünyasının popüler platformlarından Twitch, Discord ve YouTube 16 yaş altındaki kullanıcılara kapatılacak. DCMS tarafından yapılan açıklamaya göre kullanıcı etkileşimi, beğeni ve öneri algoritmaları içeren platformlar yasağa tabi tutulacak. UKIE temsilcileri oyunların sosyal medya gibi düzenlenmemesi için yürütülen çalışmalara değinirken, kural ihlali durumunda Ofcom ağır yaptırımlar uygulayabilecek. Ayrıca İngiltere Parlamentosu, yerel oyun sektörünü desteklemek amacıyla yeni bir inceleme başlattı.",
-  "link": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.85,
-  "linkler": [
-   "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s"
-  ],
-  "basliklar": [
-   "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s"
-  ],
-  "ts": 1796734550.0,
-  "tarih": "08.12.2026 17:09"
- },
- {
-  "id": "9d403ddd85bd6390e817c14a60442612",
-  "baslik_tr": "Rockstar, GTA 6 için oyuncuların saatlerce ilerleme kaybetmesine yol açan otomatik kayıt hatasını giderdi",
-  "bd6": true,
-  "ozet": "Rockstar Games, GTA 6 oyuncularının saatler süren ilerlemelerini kaybetmelerine neden olan kronik otomatik kayıt hatasını çözmek için yeni bir yama yayınladı. Şirket daha önce de bu sorunu çözmeyi denemiş ancak hata devam etmişti. Xbox ve PlayStation platformları için çıkarılan 930.087.001 numaralı yama ile sorunun kalıcı olarak giderilmesi amaçlanıyor.",
-  "link": "https://www.polygon.com/gta-6-grand-theft-auto-autosave-bug-dec-8-patch/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_15-1.jpg",
-  "puan": 5.85,
-  "linkler": [
-   "https://www.polygon.com/gta-6-grand-theft-auto-autosave-bug-dec-8-patch/"
-  ],
-  "basliklar": [
-   "GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Progress"
-  ],
-  "ts": 1796734550.0,
-  "tarih": "08.12.2026 17:09"
  }
 ]
