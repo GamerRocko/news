@@ -1,5 +1,43 @@
 [
  {
+  "id": "32fcd5cac239251715a4f00855d64a8c",
+  "baslik_tr": "CD Projekt, geliştirme sürecinde yapay zeka araçları kullansa da oyunlardaki yaratıcı unsurların insanlar tarafından yapılmaya devam edeceğini belirtti",
+  "bd6": true,
+  "ozet": "CD Projekt Red finans direktörü Piotr Nielubowicz, stüdyonun yapay zeka tabanlı geliştirme araçları üzerinde çalıştığını ancak hikaye, grafik, animasyon ve müzik gibi oyuncuların deneyimlediği her şeyin insanlar tarafından yaratılmaya devam edeceğini açıkladı. 2027 sonuna kadar çalışan sayısını artırmayı hedefleyen şirket, gelecekteki olası marka satın alımlarını değerlendirdiğini fakat kendilerinin bir hedef olmayacağını ve yollarına bağımsız devam edeceklerini belirtti.",
+  "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1920-80.jpg",
+  "puan": 5.96,
+  "linkler": [
+   "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/"
+  ],
+  "basliklar": [
+   "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development"
+  ],
+  "ts": 1797108102.0,
+  "tarih": "12.12.2026 23:59"
+ },
+ {
+  "id": "25c69939dc35f0bad0576c218c495fa7",
+  "baslik_tr": "Grand Theft Auto VI 2026 Game Awards törenine damgasını vurdu",
+  "bd6": true,
+  "ozet": "Grand Theft Auto VI, the Game Awards 2026 töreninde aday gösterildiği dokuz kategorinin sekizini kazandı. Oyun yalnızca bir kategoride The Legend of Zelda: Ocarina of Time yapımına kaybetti. Törenin diğer kazananları arasında Big Walk ve Pokémon Pokopia yer aldı.",
+  "link": "https://www.gamedeveloper.com/console/untitled",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt3ee3fae644ddfd7b/6a43b5a9327edd6b0d6abe0e/GTA_VI.png?width=720&quality=80&disable=upscale",
+  "puan": 3.0,
+  "linkler": [
+   "https://www.gamedeveloper.com/console/untitled"
+  ],
+  "basliklar": [
+   "Grand Theft Auto VI dominates the 2026 Game Awards"
+  ],
+  "ts": 1797007932.0,
+  "tarih": "12.12.2026 23:59"
+ },
+ {
   "id": "664569bfc8a33ac955d24ec70842e0ed",
   "baslik_tr": "505 Games tarafından iptal edilen Armed Fantasia için geliştiricilerden umut verici açıklama",
   "bd6": true,
@@ -4393,43 +4431,5 @@
   ],
   "ts": 1796911200.0,
   "tarih": "10.12.2026 19:08"
- },
- {
-  "id": "42de45bbcd44887992b73ebc934b5050",
-  "baslik_tr": "Ampere Analysis raporuna göre GTA 6 çıkışı sonrası yüzbinlerce PS4 sahibi PS5 konsoluna geçti",
-  "bd6": true,
-  "ozet": "Ampere Analysis verilerine göre Grand Theft Auto 6 oyununun çıkışının ardından geçen on iki günlük sürede 350 binden fazla PlayStation 4 sahibi PlayStation 5 konsoluna yükseltme yaptı. Yüksek konsol fiyatlarına rağmen bu dönemdeki konsol yükseltme aktivitelerinde önceki yılların aynı dönemine kıyasla yüzde 70 artış yaşandı. Ayrıca oyunun piyasaya çıkışıyla birlikte kasım ayındaki konsol geçişleri üç katından fazla arttı. Araştırmalar, oyuncuların önemli bir kısmının yalnızca bu yapımı oynadığını ve oyunun günlük ortalama 27,6 milyon PlayStation oyuncusuna ulaştığını ortaya koydu.",
-  "link": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch"
-  ],
-  "basliklar": [
-   "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch"
-  ],
-  "ts": 1796911380.0,
-  "tarih": "10.12.2026 17:06"
- },
- {
-  "id": "4d63435144bcf3f3789fbffcc550f3b0",
-  "baslik_tr": "Unrivaled Under the Sun adlı dövüş ve RPG ögeleri içeren yeni oyun duyuruldu",
-  "bd6": true,
-  "ozet": "Ragdoll Frog stüdyosu tarafından geliştirilen Unrivaled Under the Sun duyuruldu. Oyun, dövüş turnuvasına hazırlanan acemi bir dövüşçü olan Laura'nın hikayesini konu alıyor. Yapımda oyuncular, yemek yapma ve bahçecilik gibi sıra dışı yöntemlerle dövüş yeteneklerini geliştirebilecekler.",
-  "link": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Unrivaled-Under-The-Sun-reveal.png?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening"
-  ],
-  "basliklar": [
-   "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening"
-  ],
-  "ts": 1796909400.0,
-  "tarih": "10.12.2026 17:06"
  }
 ]
