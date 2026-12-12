@@ -1,5 +1,62 @@
 [
  {
+  "id": "408c8feea404ac2aeaa52784a867cc90",
+  "baslik_tr": "Denshattack! yönetmeni devam oyununa kapıları kapatıyor ve yeni içerikler duyuruyor",
+  "bd6": true,
+  "ozet": "Undercoders stüdyosu, Denshattack! İçin henüz bir devam oyunu düşünmediklerini ancak yapım için yeni güncellemeler hazırladıklarını açıkladı. Aralık ayında oyuna yeni bölümler ve bir ritim modu eklenecek, 2027 yılında ise başka bir güncelleme daha oyuncularla buluşacak.",
+  "link": "https://www.polygon.com/denshattack-sequel-talks-future-plans/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/denshattack.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.polygon.com/denshattack-sequel-talks-future-plans/"
+  ],
+  "basliklar": [
+   "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027"
+  ],
+  "ts": 1797082217.0,
+  "tarih": "12.12.2026 17:06"
+ },
+ {
+  "id": "5874117fcca7b8b3216724d2e3282a30",
+  "baslik_tr": "Ali-A isimli içerik üreticisinin Fortnite içerik üreticisi koduyla ilgili yanıltıcı videosu kaldırıldı",
+  "bd6": true,
+  "ozet": "YouTuber Ali-A, içerik üreticisi kodunun Fortnite oyunundaki hayali bir eşyayı açacağını iddia ettiği TikTok videosunu Epic Games'in müdahalesiyle kaldırdı. Epic, bu tür iddiaların kurallara aykırı olduğunu belirtti.",
+  "link": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.81,
+  "linkler": [
+   "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic"
+  ],
+  "basliklar": [
+   "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\""
+  ],
+  "ts": 1797078950.0,
+  "tarih": "12.12.2026 17:06"
+ },
+ {
+  "id": "71a7b4301ab6a121fa7ba9cc245b5291",
+  "baslik_tr": "Exodus geliştiricileri BioWare'in kapanışını fırsat olarak görüyor",
+  "bd6": true,
+  "ozet": "Exodus geliştiricileri eski stüdyoları BioWare'in kapanmasından dolayı üzgün olduklarını ancak bu durumu sektörde bir fırsat olarak gördüklerini belirtti. Mass Effect kökenli oyun üzerinde çalışan eski BioWare çalışanları, oluşan boşluğu doldurmayı hedefliyor. Bilim kurgu RTS türündeki oyunun 7 Nisan 2027 tarihinde çıkış yapması planlanıyor.",
+  "link": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/aSASjp7mnwjmMinZhFEuBc-1920-80.jpg",
+  "puan": 5.79,
+  "linkler": [
+   "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/"
+  ],
+  "basliklar": [
+   "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'"
+  ],
+  "ts": 1797078168.0,
+  "tarih": "12.12.2026 17:06"
+ },
+ {
   "id": "223aaaa9fd9784ccaf6eee58def0b248",
   "baslik_tr": "Sızıntı ankete göre Xbox çalışanlarının liderliğe olan güveni düşüyor",
   "bd6": true,
@@ -575,14 +632,21 @@
   "ozet": "Lightkeeper ve Certain Affinity stüdyoları tarafından geliştirilen BioShock yeniden yapımı sürecinde orijinal oyunun yaratıcısı Ken Levine ile görüşüldü. Geliştiriciler, Levine'e modern teknolojiye ve daha fazla imkana sahip olsaydı orijinal oyunda neleri daha iyi yapmak isteyeceğini sordular. Bu görüşmeden elde edilen fikirler; hikaye, oynanış ve yeni mekanların tasarımı konusunda ekibe ilham verdi. Öte yandan stüdyo yöneticisi Rod Fergusson, dördüncü oyun için Levine ile çalışmadıklarını belirtti.",
   "link": "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/bioshock-remake-1797006881654.jpg",
   "puan": 4.52,
   "linkler": [
-   "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine"
+   "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
+   "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/"
   ],
   "basliklar": [
-   "BioShock Remake Devs Consulted With Original Creator Ken Levine"
+   "BioShock Remake Devs Consulted With Original Creator Ken Levine",
+   "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'"
   ],
   "ts": 1797007045.0,
   "tarih": "12.12.2026 07:27"
@@ -4494,69 +4558,5 @@
   ],
   "ts": 1796902212.0,
   "tarih": "10.12.2026 15:07"
- },
- {
-  "id": "838b57bd57266638cd3838033c38c645",
-  "baslik_tr": "Resmi Twin Peaks oyunu Black Lodge temalı izometrik bir macera olacak",
-  "bd6": true,
-  "ozet": "David Lynch malikanesinin izni ve Mark Frost iş birliğiyle geliştirilen resmi bir Twin Peaks oyunu duyuruldu. PM Studios tarafından yayımlanan ve Observer Interactive ile Radical Forge tarafından geliştirilen yapım, serinin ilk iki sezonunun olaylarından sonrasını konu alıyor. Oyuncular, FBI özel ajanı Dale Cooper karakterini yönlendirerek izometrik bir açıyla gizemli Black Lodge içerisinde bulmacaları çözecek ve Laura Palmer cinayetini araştıracak. Oyunun henüz bir çıkış tarihi bulunmuyor.",
-  "link": "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/twin-peaks-statue.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge"
-  ],
-  "basliklar": [
-   "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge"
-  ],
-  "ts": 1796901600.0,
-  "tarih": "10.12.2026 15:07"
- },
- {
-  "id": "8dcda8a1026b8cb6d9ff2264eb91e970",
-  "baslik_tr": "Nvidia, Reflex 2 teknolojisini ilk olarak The Finals oyunuyla kullanıma sundu",
-  "bd6": true,
-  "ozet": "Nvidia, gecikmeyi önemli ölçüde azaltmayı vadettiği yeni Reflex 2 teknolojisini resmen piyasaya sürdü. Şimdilik yalnızca The Finals oyununda yer alan bu teknoloji, RTX ekran kartlarında fare ve kamera hareketlerindeki gecikmeyi yüzde 74'e kadar düşürebiliyor. Sistem, 'Frame Warp' adı verilen öngörülü bir yöntemle, kareler işlenmek üzereyken en son girdi verilerine göre kamera pozisyonunu ayarlıyor. Görsel bozulmaları önlemek için ise derinlik ve renk verilerini kullanan özel bir algoritma devreye giriyor. Nvidia, en iyi görsel kalite ve performans için teknolojinin saniyede 70 karenin üzerinde kullanılmasını tavsiye ediyor.",
-  "link": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/eGamKtyphm56YS2LYUXS5m-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/"
-  ],
-  "basliklar": [
-   "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon"
-  ],
-  "ts": 1796896800.0,
-  "tarih": "10.12.2026 13:06"
- },
- {
-  "id": "8727b60b12a63e138415e137df83112b",
-  "baslik_tr": "Tencent, Vantage Studios yatırımıyla Ubisoft ortaklığını genişletiyor",
-  "bd6": true,
-  "ozet": "Tencent, Assassin's Creed, Far Cry ve Rainbow Six gibi markaları bünyesinde barındıran Vantage Studios şirketindeki payını artırmak için Ubisoft ile yeni bir anlaşma imzaladı. Yaklaşık 487 milyon dolar değerindeki bu yatırım, Ubisoft'un borç yükünü hafifletmeyi ve finansal yapısını güçlendirmeyi amaçlıyor. Bu hamleyle birlikte Tencent'in Vantage Studios içerisindeki hisse oranı yüzde 29.56 seviyesine ulaştı ve şirkete oy hakları tanındı. Ubisoft CEO'su Yves Guillemot, şirketin yeniden kârlılığa dönme sürecinde yeni operasyonel modelin olumlu sonuçlar vermeye başladığını belirtti.",
-  "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-   "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios"
-  ],
-  "basliklar": [
-   "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
-   "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios"
-  ],
-  "ts": 1796895230.0,
-  "tarih": "10.12.2026 13:06"
  }
 ]
