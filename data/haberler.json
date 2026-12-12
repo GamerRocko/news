@@ -1,5 +1,69 @@
 [
  {
+  "id": "664569bfc8a33ac955d24ec70842e0ed",
+  "baslik_tr": "505 Games tarafından iptal edilen Armed Fantasia için geliştiricilerden umut verici açıklama",
+  "bd6": true,
+  "ozet": "Yayıncı 505 Games tarafından iptal edildiği duyurulan Armed Fantasia oyununun geliştiricileri, projeyi hayata geçirmek için yeni ortaklıklar aradıklarını açıkladı. Ekip, oyunun geliştirilmesine devam etmek adına her seçeneği değerlendirdiklerini belirtti.",
+  "link": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.88,
+  "linkler": [
+   "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made"
+  ],
+  "basliklar": [
+   "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made"
+  ],
+  "ts": 1797102580.0,
+  "tarih": "12.12.2026 23:05"
+ },
+ {
+  "id": "67d0f41ebf4ca794782cb59c074ac3a3",
+  "baslik_tr": "Cyberpunk 2077 güncellemesi on sekiz modu geliştiricisini oyunun jeneriğine ekledi",
+  "bd6": true,
+  "ozet": "CD Projekt Red, oyuna yayınladığı son yama ile birlikte modlama topluluğuna katkı sağlayan on sekiz geliştiricinin adını jeneriğe ekledi. Çıkan yeni güncelleme ayrıca oyuna yetmişten fazla yeni mod desteği, silah dengeleme değişiklikleri ve görev düzeltmeleri getirdi.",
+  "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+   "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/"
+  ],
+  "basliklar": [
+   "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+   "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'"
+  ],
+  "ts": 1797101960.0,
+  "tarih": "12.12.2026 23:06"
+ },
+ {
+  "id": "9593771e4e6b2859793713664cc82df5",
+  "baslik_tr": "Crimson Desert 2.07.00 güncellemesi ile oyunculara yüz Greymane kiralama imkanı sunuyor",
+  "bd6": true,
+  "ozet": "Pearl Abyss, Crimson Desert için yayınladığı yeni güncelleme ile kiralanabilir Greymane sayısını yüze çıkardı ve düğün törenlerine NPC konukların katılmasına olanak sağladı. Sürüm 2.07.00 ayrıca kale inşası sürelerini güncelledi, serbest inşa modundaki yerleşim seçeneklerini genişletti ve çeşitli hata düzeltmeleri ile çökme sorunlarını giderdi.",
+  "link": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle"
+  ],
+  "basliklar": [
+   "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests"
+  ],
+  "ts": 1797099620.0,
+  "tarih": "12.12.2026 23:06"
+ },
+ {
   "id": "88014323df3f11dcfc758e3d1cfa6acb",
   "baslik_tr": "Star Wars: Knights of the Old Republic 2 baş tasarımcısı Chris Avellone yenileme sürümünün diyalogları değiştirmesinden endişe ediyor",
   "bd6": true,
@@ -4367,148 +4431,5 @@
   ],
   "ts": 1796909400.0,
   "tarih": "10.12.2026 17:06"
- },
- {
-  "id": "4b67e5cab2968a8cebfa5675e1dba1fd",
-  "baslik_tr": "Drunken Goddess Reflux, Steam'in en çok oynananlar listesine girdi",
-  "bd6": true,
-  "ozet": "Yapay zeka endişeleriyle demosu iptal edilen Drunken Goddess Reflux, çıkışından sonraki iki gün içinde 128.399 eş zamanlı oyuncuya ulaşarak Steam'in en çok oynananlar listesine girmeyi başardı. Oyuncu incelemelerinin yüzde 96'sı aşırı olumlu yönünde şekillendi. Roguelite türündeki bu yapımda oyuncular, iblis kızla içki yarışmasına girerek çeşitli kartlar ve taktikler kullanıyor.",
-  "link": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux"
-   },
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/wfJJ98tuFh9XAYfNfbJbsH-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-   "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux",
-   "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806"
-  ],
-  "basliklar": [
-   "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
-   "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Cancelling Demo to Prevent AI Cloning",
-   "Drunken Goddess Reflux Sells A Million Copies In A Day After Canceling Its Demo Over AI Concerns",
-   "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Canceling Demo to Prevent AI Cloning"
-  ],
-  "ts": 1796907625.0,
-  "tarih": "10.12.2026 17:07"
- },
- {
-  "id": "aa4214be302a6f6dd02c321678159a17",
-  "baslik_tr": "the Game Awards 2026 etkinliği yeni oyun duyuruları ve GTA 6 ihtimalleriyle canlı olarak takip ediliyor",
-  "bd6": true,
-  "ozet": "The Game Awards 2026 etkinliği bu gece sabaha karşı gerçekleştiriliyor ve gecede yeni oyun duyurularının yanı sıra ödüller de sahiplerini buluyor. Etkinlikte The Witcher 4 ve sızdırılan Star Wars Kotor Remake gibi yapımların yanı sıra yeni teknoloji gösterimleri de bekleniyor. Bu yılki ödüllerde ise piyasaya çıkış tarihi nedeniyle tartışma yaratan Grand Theft Auto 6 oyununun büyük ödülleri toplaması öngörülüyor.",
-  "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements/"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/the-game-awards-2026-live"
-   },
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191"
-   },
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock"
-   },
-   {
-    "ad": "GamesIndustry.biz",
-    "link": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty"
-   },
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/console/untitled"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.85,
-  "linkler": [
-   "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-   "https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/",
-   "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements/",
-   "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
-   "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/",
-   "https://www.ign.com/articles/the-game-awards-2026-live",
-   "https://www.polygon.com/the-game-awards-2026-all-winners/",
-   "https://www.polygon.com/the-game-awards-2026-all-news-trailers-reveals/",
-   "https://kotaku.com/game-awards-2026-announcements-recap-trailers-world-premieres-2001007191",
-   "https://www.ign.com/articles/the-game-awards-2026-everything-announced",
-   "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-   "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
-   "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
-   "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
-   "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock",
-   "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
-   "https://www.gamedeveloper.com/console/untitled"
-  ],
-  "basliklar": [
-   "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-   "The Game Awards 2026 live report – all the trailer and announcement leaks and rumors in the build-up to the stream",
-   "The Game Awards 2026: The biggest reveals, trailers, and announcements",
-   "The Game Awards 2026: All The Biggest Announcements And Games",
-   "The Game Awards 2026 live coverage: Every reveal and announcement as it happens",
-   "The Game Awards 2026: Everything Announced Live",
-   "The Game Awards 2026 live coverage – all the news, announcements, and trailers as they happen",
-   "The Game Awards 2026 Full Winners List",
-   "The Game Awards 2026: All the Winners, News, and Big Reveals",
-   "Everything We Saw At The 2026 Game Awards",
-   "The Game Awards 2026: Everything Announced",
-   "The Game Awards 2026: All the biggest announcements and reveals",
-   "Grand Theft Auto 6 dominates The Game Awards 2026",
-   "GTA 6 Wins Best Game Direction at The Game Awards 2026",
-   "Everything announced at The Game Awards 2026",
-   "The Game Awards 2026 Winners: The Full List",
-   "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
-   "Here's Every Announcement From The Game Awards 2026",
-   "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
-   "Grand Theft Auto VI dominates the 2026 Game Awards"
-  ],
-  "ts": 1796907300.0,
-  "tarih": "10.12.2026 17:07"
- },
- {
-  "id": "251bde835a805ca539aada0d56a2366e",
-  "baslik_tr": "Twin Peaks: The Game duyuruldu ve yapımcıdan onay aldı",
-  "bd6": true,
-  "ozet": "Observer Interactive ve Radical Forge stüdyoları tarafından geliştirilen Twin Peaks: The Game, serinin ortak yaratıcısı Mark Frost'tan onay aldı. 90'lar estetiğine sahip retro dedektif oyunu, ilk iki sezon ile The Return arasını konu alıyor. Duyuru hayranlar arasında karışık tepkilere yol açtı.",
-  "link": "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaksthumb-1796844690837.png",
-  "puan": 5.83,
-  "linkler": [
-   "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction"
-  ],
-  "basliklar": [
-   "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans"
-  ],
-  "ts": 1796906775.0,
-  "tarih": "10.12.2026 17:07"
  }
 ]
