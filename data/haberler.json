@@ -1,5 +1,24 @@
 [
  {
+  "id": "f09de96d47a33a457e08bd64f9aee813",
+  "baslik_tr": "Lost Order oyununun yazarı Yasumi Matsuno eserin sınıf mücadelesi temaları barındırdığını belirtti",
+  "bd6": true,
+  "ozet": "Final Fantasy Tactics yapımcısı Yasumi Matsuno, yeni oyunu Lost Order hakkında açıklamalarda bulundu. IGN ile yapılan röportajda oyunun yazarından, eserdeki sınıf mücadelesi ve politika temalarının evrensel olduğu mesajı verildi. Yaklaşık yüz yıl öncesinde geçen yapımın, günümüzden farklı insan hakları çerçevesine sahip olduğu açıklandı. Ücretsiz olarak sunulacak oyunun ana görevler ve sıra tabanlı dövüş sistemi içereceği aktarıldı.",
+  "link": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/lost-order.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.97,
+  "linkler": [
+   "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now"
+  ],
+  "basliklar": [
+   "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\""
+  ],
+  "ts": 1797112240.0,
+  "tarih": "13.12.2026 01:05"
+ },
+ {
   "id": "32fcd5cac239251715a4f00855d64a8c",
   "baslik_tr": "CD Projekt, geliştirme sürecinde yapay zeka araçları kullansa da oyunlardaki yaratıcı unsurların insanlar tarafından yapılmaya devam edeceğini belirtti",
   "bd6": true,
@@ -4411,25 +4430,6 @@
    "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott"
   ],
   "ts": 1796913060.0,
-  "tarih": "10.12.2026 19:08"
- },
- {
-  "id": "0c9dd9e2121afe8e6b21de8f6ac032ad",
-  "baslik_tr": "Crazy Taxi serisi prequel çizgi romanıyla genişliyor",
-  "bd6": true,
-  "ozet": "Sega ve IDW Publishing iş birliğiyle üç sayfalık bir Crazy Taxi: World Tour Prelude çizgi roman serisi duyuruldu. Caleb Goellner tarafından yazılan ve Dae Yeon Kim tarafından çizilen bu seri, 2027 çıkışlı yeni oyunun öncesini konu alıyor ve ilk sayısı 17 Mart 2027'de raflardaki yerini alacak.",
-  "link": "https://www.ign.com/articles/crazy-taxi-world-tour-prelude-comic-announced-by-idw-publishing",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/09/mixcollage-09-dec-2026-03-35-pm-4986-1796848525261.jpg",
-  "puan": 5.74,
-  "linkler": [
-   "https://www.ign.com/articles/crazy-taxi-world-tour-prelude-comic-announced-by-idw-publishing"
-  ],
-  "basliklar": [
-   "Crazy Taxi: World Tour Prelude Comic Announced by IDW Publishing"
-  ],
-  "ts": 1796911200.0,
   "tarih": "10.12.2026 19:08"
  }
 ]
