@@ -1,5 +1,69 @@
 [
  {
+  "id": "1d4fd5b384695e74baa7f1ff0bd8909d",
+  "baslik_tr": "EVE Online veri sızıntısı oyuncu bilgilerini tehlikeye attı",
+  "bd6": true,
+  "ozet": "EVE Online geliştiricisi Fenris Creations, yaşanan bir veri sızıntısı sonucunda oyuncu hesap bilgilerinin ele geçirildiğini doğruladı. Olayda e-posta adresleri, kullanıcı adları ve karakter isimleri sızdırılırken, bazı eski hesaplar için gerçek adlar ve doğum tarihleri de ifşa oldu. Şifreler ve ödeme bilgileri güvende kalırken, stüdyo oyuncuları iki aşamalı doğrulamayı aktif etmeleri konusunda uyardı.",
+  "link": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+   "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+  ],
+  "basliklar": [
+   "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+   "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'"
+  ],
+  "ts": 1797168720.0,
+  "tarih": "13.12.2026 17:06"
+ },
+ {
+  "id": "3413229761e5397f59fbbea9f0c28a78",
+  "baslik_tr": "The Witcher 4 geliştiricisi Ciri'yi öne çıkarırken Geralt'ı da arka planda bırakmamanın önemli olduğunu belirtti",
+  "bd6": true,
+  "ozet": "The Witcher 4 oyununda Ciri ana karakter olarak yer alırken, geliştirici ekibe göre Geralt da büyük bir öneme sahip olmaya devam edecek. Anlatım yönetmeni Philipp Weber, yeni karakteri parlatmak için eski kahraman Geralt'a haksızlık etmek istemediklerini ve onu oyunda önemli bir karakter olarak ele aldıklarını açıkladı.",
+  "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down-in-cd-projekt-reds-next-rpg/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/CKpUWctXoYvoiCnuLiN38J-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesradar.com/games/the-witcher/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down-in-cd-projekt-reds-next-rpg/"
+  ],
+  "basliklar": [
+   "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\""
+  ],
+  "ts": 1797166730.0,
+  "tarih": "13.12.2026 17:06"
+ },
+ {
+  "id": "9553e83b8b4ecde9b87673b819860284",
+  "baslik_tr": "Rockstar Games, Red Dead Redemption 2 deneyiminin GTA 6 kalitesini nasıl etkilediğini açıkladı",
+  "bd6": true,
+  "ozet": "Rockstar Games, Red Dead Redemption 2 oyunundaki rastgele karşılaşmaların kalitesinin sıradan yayalara kıyasla fazla gelişmiş durduğunu belirtti. Stüdyo, GTA 6 geliştirme sürecinde bu uyumsuzluğu gidermek için hem detaylı hareket yakalama sahnelerini sadeleştirmeyi hem de genel yapay zeka ve NPC animasyon standartlarını yükseltmeyi amaçlıyor.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/2vDiAZxqVvWPPTJHqgEk6U-1920-80.jpg",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/"
+  ],
+  "basliklar": [
+   "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6"
+  ],
+  "ts": 1797164080.0,
+  "tarih": "13.12.2026 17:06"
+ },
+ {
   "id": "c38036280fec93b7174a1646ac83fc24",
   "baslik_tr": "Phasmophobia oyununun 2026 yılındaki son güncellemesi yayımlandı",
   "bd6": true,
@@ -25,14 +89,21 @@
   "ozet": "Sega, klasik oyun serilerini oyun dünyasının ötesinde yeni eğlence biçimlerine ve projelere taşımak amacıyla hayranların oy kullanabileceği Sega Universe girişimini duyurdu. Oyuncular, resmi internet sitesi üzerinden 5 ocak tarihine kadar oylamaya katılabiliyor.",
   "link": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
   "puan": 5.99,
   "linkler": [
-   "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+   "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+   "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
   ],
   "basliklar": [
-   "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'"
+   "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+   "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027"
   ],
   "ts": 1797134456.0,
   "tarih": "13.12.2026 07:05"
@@ -4361,82 +4432,5 @@
   ],
   "ts": 1796920642.0,
   "tarih": "10.12.2026 21:07"
- },
- {
-  "id": "6f2a0aeef96b5a050f5b505976fb385f",
-  "baslik_tr": "Ubisoft yapımı Skull and Bones, Epic Games Store üzerinde ücretsiz oldu",
-  "bd6": true,
-  "ozet": "Ubisoft imzasını taşıyan korsan temalı Skull and Bones, belirli bir süre için Epic Games Store kütüphanesinden ücretsiz olarak edinilebiliyor. Oyuncular bu fırsat sayesinde Deluxe Edition sürümüne ve çeşitli avantajlara sahip olabiliyor. Öte yandan yapım, şu sıralar savaş sistemi yenilikleri ve yeni gemi seçenekleri içeren Trials of the Abyss sezonuyla yoluna devam ediyor.",
-  "link": "https://www.pcgamesn.com/skull-bones/free-epic-games",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/ubisoft-skull-and-bones-epic-games-store-giveaway/"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/"
-   }
-  ],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/skull-and-bones-free-epic-games-store-deluxe-edition.jpg",
-  "puan": 5.81,
-  "linkler": [
-   "https://www.pcgamesn.com/skull-bones/free-epic-games",
-   "https://www.polygon.com/ubisoft-skull-and-bones-epic-games-store-giveaway/",
-   "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/"
-  ],
-  "basliklar": [
-   "Skull and Bones is this week's Epic Games Store free game",
-   "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
-   "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale"
-  ],
-  "ts": 1796920551.0,
-  "tarih": "10.12.2026 21:07"
- },
- {
-  "id": "04dc8c2920eb17f3c271c47da6945645",
-  "baslik_tr": "Sincapların şehir kurma oyunu Nutopia duyuruldu",
-  "bd6": true,
-  "ozet": "Irregular Shapes tarafından geliştirilen Nutopia, oyuncuların sincap kolonilerini yöneterek ağaçları korumasını sağlayan yeni bir şehir kurma oyunudur. Yapımda kaynak üretimi konveyör bantlar yerine yerçekimi ve bilye parkuru mekanikleriyle sağlanıyor.",
-  "link": "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Nutopia.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia"
-  ],
-  "basliklar": [
-   "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia"
-  ],
-  "ts": 1796918030.0,
-  "tarih": "10.12.2026 19:06"
- },
- {
-  "id": "5bc5c7b18b3a416cc4e9ebdb3f723b39",
-  "baslik_tr": "007 First Light oyununa You Only Live Once adında ücretsiz indirilebilir içerik geldi",
-  "bd6": true,
-  "ozet": "IO Interactive tarafından geliştirilen 007 First Light için yeni ve ücretsiz bir indirilebilir içerik yayınlandı. You Only Live Once adını taşıyan bu paket; hiç ölmeden bitirmeyi gerektiren zorlu bir modu, Roguelite esintili Double or Die modunu, G2 Glasses adlı yeni aletle birlikte çeşitli zorluk ayarlarını ve silah kaplamalarını oyuna ekliyor.",
-  "link": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles"
-   }
-  ],
-  "gorsel": "https://gameinformer.com/s3/files/styles/body_default/public/2026/12/10/a91c709a/007_first_light_-_you_only_live_once_free_dlc_1-33_screenshot.jpg.webp",
-  "puan": 5.97,
-  "linkler": [
-   "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more",
-   "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles"
-  ],
-  "basliklar": [
-   "Free 007 First Light 'YOLO' DLC Adds New Gadget, Roguelike And Permadeath Modes, And More",
-   "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles"
-  ],
-  "ts": 1796917980.0,
-  "tarih": "10.12.2026 19:06"
  }
 ]
