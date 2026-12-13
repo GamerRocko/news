@@ -1,5 +1,43 @@
 [
  {
+  "id": "b15687f0865d602c7c828028f24711f7",
+  "baslik_tr": "Thief Remastered oyuncuları için yeni bir pusula modu yayınlandı",
+  "bd6": true,
+  "ozet": "Athlon-x64 adlı bir mod geliştiricisi, Thief Remastered oyununa yeni bir pusula modu ekledi. Deadly Shadows oyunundaki tasarımdan esinlenen bu mod, ışık göstergesine entegre edilen sade bir pusula arayüzü sunuyor. Mod, oyunun Steam Atölyesi veya GitHub sayfası üzerinden indirilebiliyor.",
+  "link": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
+  "puan": 5.82,
+  "linkler": [
+   "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/"
+  ],
+  "basliklar": [
+   "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod"
+  ],
+  "ts": 1797187281.0,
+  "tarih": "13.12.2026 23:05"
+ },
+ {
+  "id": "cf097431088a2df9cdeee278d6d3cfc7",
+  "baslik_tr": "Capcom kalite kontrol ekibi, ilk aşamada Pragmata için geliştirme süresini geri isteyin demiş",
+  "bd6": true,
+  "ozet": "Capcom yapımcısı Naoto Oyama, Pragmata oyununun ilk test aşamalarında şirket içi kalite kontrol ekibinden sert eleştiriler aldıklarını belirtti. Ekip, oyunun ilk sürümlerinin eğlenceli olmadığını söyleyerek harcanan geliştirme süresinin geri verilmesini istemiş. Özellikle karmaşık hack mekaniklerinin savaş sistemiyle dengelenmesinde zorluklar yaşanmış. Oyama, bu tür dürüst geri bildirimlerin oyunun geliştirilmesine ve iyileştirilmesine büyük katkı sağladığını vurguladı.",
+  "link": "https://www.gamesradar.com/games/action/pragmata-was-so-bad-in-early-play-tests-that-capcoms-own-qa-team-said-give-back-the-development-time-you-used/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/2B5u8VpcPdy8yuZrfpqmoe-1920-80.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.gamesradar.com/games/action/pragmata-was-so-bad-in-early-play-tests-that-capcoms-own-qa-team-said-give-back-the-development-time-you-used/"
+  ],
+  "basliklar": [
+   "Pragmata was so bad early that Capcom's own QA team said, \"Give back the development time you used\""
+  ],
+  "ts": 1797186600.0,
+  "tarih": "13.12.2026 23:06"
+ },
+ {
   "id": "f9da1bcafbb9d8ac87cd660f0c17c0cf",
   "baslik_tr": "Exodus geliştiricileri BioWare'in kapanışını büyük boşluğu doldurmak için fırsat olarak görüyor",
   "bd6": true,
@@ -4414,43 +4452,5 @@
   ],
   "ts": 1796920235.0,
   "tarih": "10.12.2026 23:08"
- },
- {
-  "id": "46a7f0509c8da8a2e40d8de1ff6965d8",
-  "baslik_tr": "Promise Mascot Agency ve Fortnite ortaklığında yapay zeka kullanılmadı",
-  "bd6": true,
-  "ozet": "Kaizen Game Works ekibi, Promise Mascot Agency oyununun Fortnite ile gerçekleştireceği iş birliği hakkında açıklama yaptı. Stüdyo, Epic şirketinin ortaklıkta yapay zeka kullanmak isteyip istemediğini sorduğunu ve bu talebi reddettiklerini belirtti. Geliştiriciler, stüdyolarını açık tutmak için bu anlaşmayı yapmak zorunda kaldıklarını ifade etti.",
-  "link": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
-  "puan": 5.53,
-  "linkler": [
-   "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/"
-  ],
-  "basliklar": [
-   "Indie devs say Epic asked to use AI in Fortnite crossover, a collab that's \"keeping our studio open\""
-  ],
-  "ts": 1796919565.0,
-  "tarih": "10.12.2026 23:08"
- },
- {
-  "id": "ca8c34c765dbcdafc803a2aad57cee37",
-  "baslik_tr": "Obsidian geliştiricisi Josh Sawyer rol yapma oyunlarında karakter tasarımı üzerine konuştu",
-  "bd6": true,
-  "ozet": "Fallout: New Vegas oyununun yönetmeni olarak tanınan Josh Sawyer, karakter ilerlemesi üzerine yaptığı açıklamada her karakterin aşırı güçlü olmasına gerek olmadığını belirtti. Sawyer, parti tabanlı oyunlarda temel fantezinin ve rollerin korunmasının önemine dikkat çekti.",
-  "link": "https://www.gamesradar.com/games/fallout/quote-of-the-day-from-rpg-legend-josh-sawyer-not-everyone-needs-to-be-awesome/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/KR2oaYquqjPofPDQNw6mwG-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/fallout/quote-of-the-day-from-rpg-legend-josh-sawyer-not-everyone-needs-to-be-awesome/"
-  ],
-  "basliklar": [
-   "Quote of the Day from RPG legend Josh Sawyer: \"Not everyone needs to be awesome\""
-  ],
-  "ts": 1796925600.0,
-  "tarih": "10.12.2026 21:06"
  }
 ]
