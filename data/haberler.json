@@ -1,5 +1,62 @@
 [
  {
+  "id": "474eb053c2ef263a42765e53fb201439",
+  "baslik_tr": "The Witcher 4 oyununun anlatım yönetmeni Philipp Weber kitapların kendileri için bir incil olduğunu belirtti",
+  "bd6": true,
+  "ozet": "The Witcher 4 anlatım yönetmeni Philipp Weber, Andrzej Sapkowski'nin kitaplarının oyunlar için kanon olduğunu ve temel ilham kaynağı olmaya devam ettiğini açıkladı. Oyunda Ciri karakterini canlandıran Ciara Berkeley ise rolüne hazırlanırken önceki uyarlamalardan da etkilenmesine rağmen ana odak noktasının kitaplar olduğunu ifade etti.",
+  "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/"
+  ],
+  "basliklar": [
+   "The Witcher 4's narrative director says, 'The books are our Bible'"
+  ],
+  "ts": 1797126090.0,
+  "tarih": "13.12.2026 05:05"
+ },
+ {
+  "id": "a44246c0e36b099fbbf1a55eac99efaf",
+  "baslik_tr": "The Witcher 4 oyununda karakter gelişimi ve sinematik sahneler cyberpunktan ilham alıyor",
+  "bd6": true,
+  "ozet": "The Witcher 4 geliştirme sürecinde Cyberpunk 2077 oyunundan esinleniyor. Anlatım yönetmeni Philipp Weber, Ciri karakterinin yetenekleri sayesinde oyunculara farklı oynanış tarzları sunacaklarını açıkladı. Ekip, seride ilk kez etkileşimli sinematik sahne yaklaşımını bu oyuna taşıyacak.",
+  "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg",
+  "puan": 5.64,
+  "linkler": [
+   "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/"
+  ],
+  "basliklar": [
+   "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'"
+  ],
+  "ts": 1797117323.0,
+  "tarih": "13.12.2026 05:06"
+ },
+ {
+  "id": "9e6ba837fce95584334bbc4432445534",
+  "baslik_tr": "Probably Stolen oyununun ilk büyük güncellemesi çıktı",
+  "bd6": true,
+  "ozet": "Siberpunk ticaret simülasyonu Probably Stolen, ilk büyük güncellemesini aldı. Junker güncellemesi; yeni bir başlangıç senaryosu, geri dönüşüm sistemi, harabe makineler, deconstructor aracı ve gutterflow press gibi birçok yeni ekipman ve özellik getiriyor. Oyuncular ayrıca mermi üretimi yapabiliyor, yeni yetenekler seçebiliyor ve özelleştirilebilir zorluk seçeneklerinden faydalanabiliyor.",
+  "link": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/probably-stolen_IOfcjW6.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.6,
+  "linkler": [
+   "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack"
+  ],
+  "basliklar": [
+   "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack"
+  ],
+  "ts": 1797116030.0,
+  "tarih": "13.12.2026 05:06"
+ },
+ {
   "id": "f09de96d47a33a457e08bd64f9aee813",
   "baslik_tr": "Lost Order oyununun yazarı Yasumi Matsuno eserin sınıf mücadelesi temaları barındırdığını belirtti",
   "bd6": true,
@@ -4374,62 +4431,5 @@
   ],
   "ts": 1796916155.0,
   "tarih": "10.12.2026 19:07"
- },
- {
-  "id": "4f7e6979b2efe884d2b78b81754f83b0",
-  "baslik_tr": "PlayStation yöneticisi Luis Villegas yapay zeka araçlarının çalışanları değil süreçleri geliştirmek için kullanıldığını açıkladı",
-  "bd6": true,
-  "ozet": "PlayStation CTO'su Luis Villegas, yapay zeka araçlarının çalışanları işten çıkarmak için değil, onlarca yıllık iş süreçlerini optimize etmek ve verimliliği artırmak amacıyla kullanıldığını belirtti. Şirket, yapay zekayı yüz modelleme ve hile tespiti gibi tekrara dayalı işlerde değerlendirerek geliştiricilerin yaratıcı görevlere odaklanmasını sağlıyor. Ayrıca Villegas, 200 milyon doları aşan oyun bütçelerinin ve aşırı uzun oyun sürelerinin endüstri için tehlikeli bir noktaya ulaştığına dikkat çekerek oyun kapsamlarının yeniden gözden geçirilmesi gerektiğini vurguladı.",
-  "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/mahtab-mashuq-tonmoy-2eVNoI2omxE-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people"
-  ],
-  "basliklar": [
-   "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\""
-  ],
-  "ts": 1796914800.0,
-  "tarih": "10.12.2026 19:08"
- },
- {
-  "id": "5f940d75f57fde044d6496ed03c7c8c0",
-  "baslik_tr": "Sonic 4 fragmanındaki detay sevilen bir karakterin filme geleceğini gösteriyor",
-  "bd6": true,
-  "ozet": "Sonic 4 filminin fragmanında Maddie karakterinin giydiği gümüşi beyaz kazak, hayranların popüler kazak teorisi üzerinden Silver karakterinin filmde görüneceğine dair ipuçları veriyor. Geçmiş filmlerdeki kazak renklerinin jenerik sonrası sahnelerde görünen karakterleri önceden işaret etmesi, yeni yapımda da benzer bir sürpriz beklentisini artırıyor.",
-  "link": "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-continues-the-maddie-sweater-theory-and-its-probably-spoiled-a-major-cameo/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/kLpEFJwuQK3YRBbfGa7EWg-1920-80.jpg",
-  "puan": 5.83,
-  "linkler": [
-   "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-continues-the-maddie-sweater-theory-and-its-probably-spoiled-a-major-cameo/"
-  ],
-  "basliklar": [
-   "Sonic 4 continues the Maddie sweater theory, and it's probably spoiled a major cameo"
-  ],
-  "ts": 1796913899.0,
-  "tarih": "10.12.2026 19:08"
- },
- {
-  "id": "896b248d85083cec602fd69b0357acd7",
-  "baslik_tr": "House House stüdyosu Untitled Goose Game oyununu Xbox mağazasından kaldırdı",
-  "bd6": true,
-  "ozet": "House House geliştiricisi, BDS boykotuna destek amacıyla Untitled Goose Game oyununu Xbox mağazasından kaldırdı. Stüdyo daha önce yeni oyunu Big Walk'u da Xbox platformuna getirmeyeceğini açıklamıştı. Benzer şekilde daha önce Maddy Makes Games de Celeste ve Towerfall oyunlarını platformdan çekmişti.",
-  "link": "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2019/11/fvmluq72tus0tmfnuh45-1280x720.jpg",
-  "puan": 5.8,
-  "linkler": [
-   "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036"
-  ],
-  "basliklar": [
-   "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott"
-  ],
-  "ts": 1796913060.0,
-  "tarih": "10.12.2026 19:08"
  }
 ]
