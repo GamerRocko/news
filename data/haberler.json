@@ -1,5 +1,24 @@
 [
  {
+  "id": "6e3368395fce7f4a78a1729a1e48832a",
+  "baslik_tr": "Sega klasik oyun serileri için oylama süreci başlattı",
+  "bd6": true,
+  "ozet": "Sega, klasik oyun serilerini oyun dünyasının ötesinde yeni eğlence biçimlerine ve projelere taşımak amacıyla hayranların oy kullanabileceği Sega Universe girişimini duyurdu. Oyuncular, resmi internet sitesi üzerinden 5 ocak tarihine kadar oylamaya katılabiliyor.",
+  "link": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+  ],
+  "basliklar": [
+   "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'"
+  ],
+  "ts": 1797134456.0,
+  "tarih": "13.12.2026 07:05"
+ },
+ {
   "id": "474eb053c2ef263a42765e53fb201439",
   "baslik_tr": "The Witcher 4 oyununun anlatım yönetmeni Philipp Weber kitapların kendileri için bir incil olduğunu belirtti",
   "bd6": true,
@@ -4412,24 +4431,5 @@
   ],
   "ts": 1796916751.0,
   "tarih": "10.12.2026 19:06"
- },
- {
-  "id": "52062b857872a554e45e9d5380ef117a",
-  "baslik_tr": "Mansour adlı geliştirici PS5 konsolunun en son yazılımını kırdığını iddia etti",
-  "bd6": true,
-  "ozet": "Sony tarafından kısa süre önce yayınlanan PlayStation 5 konsolunun 14.40 yazılım sürümünün bir geliştirici tarafından kırıldığı iddia edildi. Mansour adlı geliştirici, kstuff yazılımını yeniden yazarak bu başarıya ulaştığını ve konsolda bazı oyunları çalıştırdığını gösteren kısa videolar paylaştı. Diğer yazılımcılar bunun önemli bir gelişme olduğunu belirtirken, Sony'nin güvenlik önlemleri nedeniyle bu durumun konsol kırılma sahnesinin sonu olabileceği de ifade ediliyor.",
-  "link": "https://www.gamesradar.com/games/ps5s-latest-firmware-has-been-jailbroken-its-claimed-in-what-hackers-are-calling-the-finale-for-cracking-the-system/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/RwtEqGmFfTtB4YhLnsGrzX-1920-80.jpg",
-  "puan": 5.91,
-  "linkler": [
-   "https://www.gamesradar.com/games/ps5s-latest-firmware-has-been-jailbroken-its-claimed-in-what-hackers-are-calling-the-finale-for-cracking-the-system/"
-  ],
-  "basliklar": [
-   "PS5's latest firmware has been jailbroken, it's claimed, just 1 week after the last update"
-  ],
-  "ts": 1796916155.0,
-  "tarih": "10.12.2026 19:07"
  }
 ]
