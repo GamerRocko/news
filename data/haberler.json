@@ -1,5 +1,24 @@
 [
  {
+  "id": "170dfd39ac1a0f928cd2fb66d28b3d99",
+  "baslik_tr": "Power Rangers: Battle for the Grid geliştiricisi nWay kapanıyor",
+  "bd6": true,
+  "ozet": "Power Rangers: Battle for the Grid ve Legacy Wars oyunlarıyla tanınan geliştirici stüdyo nWay kapanma kararı aldı. Şirketin CEO'su Steve Kuroki, LinkedIn üzerinden yaptığı açıklamada bu kararı doğruladı. Stüdyo daha önce oyunlarının mağazalardan kaldırılacağını ve sunucularının kapatılacağını duyurmuştu. Ekip geçmişte Street Fighter, WWE ve olimpiyatlar gibi projelerde de yer almıştı. Kuroki, süreç boyunca destek veren oyunculara ve ekibine teşekkür etti.",
+  "link": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down"
+  ],
+  "basliklar": [
+   "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down"
+  ],
+  "ts": 1797207540.0,
+  "tarih": "14.12.2026 05:05"
+ },
+ {
   "id": "4299e45212b8a9a34c6ec42e065b4708",
   "baslik_tr": "Thief oyunundaki steampunk unsurlarının neden hafif tutulduğu açıklandı",
   "bd6": true,
@@ -4442,31 +4461,5 @@
   ],
   "ts": 1796928180.0,
   "tarih": "10.12.2026 23:06"
- },
- {
-  "id": "7c1a2ffe4f03c84650f4c8ca8cf3513d",
-  "baslik_tr": "BioShock: Legacy Collection için sürpriz bir güncelleme yayınlandı",
-  "bd6": true,
-  "ozet": "BioShock: The Collection paketinin yeni adı olan BioShock: Legacy Collection için sürpriz bir güncelleme çıktı. Mevcut sahiplere ücretsiz olarak sunulan bu yama; hikayeyi derinleştiren yeni toplanabilir eşyalar, başarımlar, hata düzeltmeleri ve Steam Deck iyileştirmeleri getiriyor.",
-  "link": "https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new"
-   }
-  ],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/10/ss-8d6a734202921fc6ca462c8e63a88a1407243b51-1920x1080-1796927535864.jpg",
-  "puan": 5.81,
-  "linkler": [
-   "https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
-   "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new"
-  ],
-  "basliklar": [
-   "BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
-   "BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More"
-  ],
-  "ts": 1796927599.0,
-  "tarih": "10.12.2026 23:07"
  }
 ]
