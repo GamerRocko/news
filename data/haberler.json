@@ -1,5 +1,171 @@
 [
  {
+  "id": "2a290be34b9ba6c0b475535826f74651",
+  "baslik_tr": "Epic yöneticisi Daniel Vogel Grand Theft Auto 6 özelliklerinin yapay zeka ile yapılabileceğini öne sürdü",
+  "bd6": true,
+  "ozet": "Epic Games COO'su Daniel Vogel, Rockstar Games imzalı Grand Theft Auto 6 oyununun özelliklerinin yapay zeka teknolojisiyle birkaç ay içinde kopyalanabileceğini iddia etti. Bu açıklama oyun dünyasında büyük tepki çekerken, yapay zekanın insan emeğinin yerini alıp alamayacağı tartışmalarını yeniden alevlendirdi.",
+  "link": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/"
+   }
+  ],
+  "gorsel": "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+   "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/"
+  ],
+  "basliklar": [
+   "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+   "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\""
+  ],
+  "ts": 1797285613.0,
+  "tarih": "15.12.2026 01:06"
+ },
+ {
+  "id": "7551c1e2a483c7ea141ce1fdbd437e33",
+  "baslik_tr": "Yacht Club Games ekibi Mina the Hollower yapımında Zelda tarzından uzaklaşmaktan çekinmiş",
+  "bd6": true,
+  "ozet": "Yacht Club Games geliştiricileri, Mina the Hollower oyununun Zelda serisinden farklı mekaniklere sahip olması nedeniyle oyuncu tepkilerinden endişe duyduklarını açıkladı. Geliştiriciler, Souls benzeri dövüş sistemi ve açık uçlu bulmacalar barındıran yapımın klasik Zelda kalıplarının dışına çıktığını belirtti.",
+  "link": "https://www.gamesradar.com/games/adventure/mina-the-hollower-devs-were-absolutely-nervous-about-making-a-game-that-looks-like-links-awakening-but-doesnt-play-like-classic-zelda/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/ftDZTqb7doxp7QxFCvmYNi-1920-80.jpg",
+  "puan": 5.98,
+  "linkler": [
+   "https://www.gamesradar.com/games/adventure/mina-the-hollower-devs-were-absolutely-nervous-about-making-a-game-that-looks-like-links-awakening-but-doesnt-play-like-classic-zelda/"
+  ],
+  "basliklar": [
+   "Mina the Hollower devs were \"absolutely\" nervous about making a game that doesn't play like Zelda"
+  ],
+  "ts": 1797285334.0,
+  "tarih": "15.12.2026 01:06"
+ },
+ {
+  "id": "7632aeff2aeda3757e7e4a6a9d8f69db",
+  "baslik_tr": "Matthew Lewis, The Witcher 4 yapımında herhangi bir rolü kabul edeceğini belirtti",
+  "bd6": true,
+  "ozet": "Harry Potter filmleriyle tanınan Matthew Lewis, The Witcher 4 oyununda Kral Tankred Thyssen karakterini seslendiriyor ve performans yakalama çalışmalarına katılıyor. Serinin ve Andrzej Sapkowski'nin kitaplarının büyük bir hayranı olan oyuncu, oyunda mağarada öldürülen küçük bir goblin gibi herhangi bir rolü bile oynaymaktan mutluluk duyacağını ifade etti. İlk kez bir video oyununda yer alan Lewis, oyun içi karolar ve evren hakkındaki bilgisiyle geliştiricileri de etkiledi.",
+  "link": "https://kotaku.com/matthew-lewis-joins-the-witcher-4-cast-as-a-huge-fan-id-have-been-a-little-goblin-thats-being-slaughtered-in-a-cave-somewhere-2001008618",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/witcher-4-tankred-1280x720.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://kotaku.com/matthew-lewis-joins-the-witcher-4-cast-as-a-huge-fan-id-have-been-a-little-goblin-thats-being-slaughtered-in-a-cave-somewhere-2001008618"
+  ],
+  "basliklar": [
+   "Matthew Lewis Would Have Played Any Role In The Witcher 4: ‘I’d Have Been A Little Goblin That’s Being Slaughtered In A Cave Somewhere’"
+  ],
+  "ts": 1797283807.0,
+  "tarih": "15.12.2026 01:07"
+ },
+ {
+  "id": "e1f63fc3bb50ee8111435f38f7a76953",
+  "baslik_tr": "Star Wars: Knights of the Old Republic Remake ekibi oyuna yeni seçimler ve daha detaylı karanlık taraf yolları ekliyor",
+  "bd6": true,
+  "ozet": "Saber Interactive geliştiricileri Star Wars: Knights of the Old Republic oyununun yeniden yapımında orijinal içeriğin büyük kısmının koreneceğini belirtti. Ekip, ana karakterin seslendirileceğini, böylece diyalogların daha dinamik olacağını ifade etti. Ayrıca yeni seçimler eklenerek hem Aydınlık Taraf hem de Karanlık Taraf yolları daha derin hale getirilecek.",
+  "link": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/yoda-kotor-1280x720.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535"
+  ],
+  "basliklar": [
+   "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side"
+  ],
+  "ts": 1797282015.0,
+  "tarih": "15.12.2026 01:07"
+ },
+ {
+  "id": "58847ec12a9247de18a3e9061e596ddd",
+  "baslik_tr": "GTA 6 oyuncuları kusursuz soygunlar için dışkı spreyleri kullanıyor",
+  "bd6": true,
+  "ozet": "Grand Theft Auto 6 oyuncuları, banka soygunlarında yapay gübre ve hayvan dışkısı yüklü traktör aparatlarını kullanarak kalabalıkları dağıtmanın yaratıcı ve tuhaf bir yolunu keşfetti. Jason ve Lucia karakterleriyle çiftliklerden temin edilen gübre tanklarını bankalara taşıyan oyuncular, ortalığa saçılan dışkı sayesinde görevleri kolayca tamamlayabiliyor.",
+  "link": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg",
+  "puan": 5.84,
+  "linkler": [
+   "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/"
+  ],
+  "basliklar": [
+   "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies"
+  ],
+  "ts": 1797281327.0,
+  "tarih": "15.12.2026 01:07"
+ },
+ {
+  "id": "985cb83ddaaa66616effc5c8733d02fd",
+  "baslik_tr": "Lady Gaga, The Witcher 4 yapımında rol alacağı için heyecanlı ve seriyi daha önceden biliyor",
+  "bd6": true,
+  "ozet": "Dünyaca ünlü pop yıldızı Lady Gaga, CD Projekt Red imzalı The Witcher 4 oyununda Cintra valisi Aurelia karakterini canlandıracak. Seriyi daha önceden oynadığını ve Netflix dizisini izlediğini belirten sanatçı, geliştirme sürecine dahil olduğunu ifade etti. Oyunun müziklerinde şarkı söyleyip söylemeyeceği ise henüz bilinmiyor. 2028 yılında çıkış yapması planlanan rol yapma oyunu, şimdiden bir milyondan fazla istek listesine eklendi.",
+  "link": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+   "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/"
+  ],
+  "basliklar": [
+   "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+   "Lady Gaga answers our Witcher 4 questions: 'We really love the players'"
+  ],
+  "ts": 1797281150.0,
+  "tarih": "15.12.2026 01:07"
+ },
+ {
+  "id": "f4646304d35da7c56d33feff53886d65",
+  "baslik_tr": "World of Warcraft oyununun 12.2 yaması ertelendi",
+  "bd6": true,
+  "ozet": "Blizzard, son dönemde yaşanan hata sorunları nedeniyle World of Warcraft oyununun yeni hikaye yaması Eclipse güncellemesini şubat ortasına erteledi. Yapımcı Ion Hazzikostas, sekiz haftalık güncelleme döngüsünün kaliteyi düşürdüğünü belirterek ek süreye ihtiyaç duyduklarını açıkladı. Bu karar oyuncular tarafından memnuniyetle karşılandı.",
+  "link": "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/mantle-vault-1280x720.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609"
+  ],
+  "basliklar": [
+   "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases"
+  ],
+  "ts": 1797280221.0,
+  "tarih": "15.12.2026 01:08"
+ },
+ {
+  "id": "f8af5443932858066b710e65e7bf1863",
+  "baslik_tr": "Magic: The Gathering oyununun Secret Lair serisi Doctor Doom ve Squirrel Girl temalı yeni paketler duyurdu",
+  "bd6": true,
+  "ozet": "Magic: The Gathering, Avengers: Doomsday filminin vizyona girişini kutlamak amacıyla Doctor Doom ve Squirrel Girl karakterlerini içeren üç yeni Secret Lair koleksiyonunu duyurdu. Setler arasında Necropotence gibi değerli kartların yeniden basımları yer alıyor. 16 Aralık'ta satışa çıkacak olan koleksiyonların normal versiyonları 29.99 dolardan, folyo versiyonları ise 39.99 dolardan satışa sunulacak.",
+  "link": "https://www.polygon.com/magic-the-gathering-new-marvel-dr-doom-secret-lair-drop/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/1920x1080px-blog_doomsdrop_homepage-banner.png",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.polygon.com/magic-the-gathering-new-marvel-dr-doom-secret-lair-drop/"
+  ],
+  "basliklar": [
+   "Magic's Avengers: Doomsday Secret Lair Reprints an Infamous $34 Card with Perfect Art"
+  ],
+  "ts": 1797279434.0,
+  "tarih": "15.12.2026 01:08"
+ },
+ {
   "id": "b2bf1522b0321f9f86ed3d398aa852f9",
   "baslik_tr": "GTA 6 oyununda hile kodları kullanarak kaos modu nasıl açılır",
   "bd6": true,
@@ -70,14 +236,21 @@
   "ozet": "Saros oyununun başrol oyuncusu Rahul Kohli, çıkış döneminde topluluktan gördüğü olumsuz tepkiler ve ırkçı söylemler nedeniyle gelecekte oyun sektöründe yer alıp almayacağını sorguladığını açıkladı. Troy Baker ile yaptığı röportajda oyuncu topluluğunun bir savaş alanına döndüğünü belirten Kohli, bu durumun keyfini kaçırdığını ifade etti. Baker ise kendisine her kitlenin memnun edilemeyeceğini ve gerçekten dinleyen kitleye odaklanması gerektiğini söyledi.",
   "link": "https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562",
   "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/rahul-kohli-may-be-done-acting-in-games-because-of-gamers-if-youre-a-minority-or-a-woman-theyve-got-chainsaws-out/"
+   }
+  ],
   "gorsel": "https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-1280x720.jpg",
   "puan": 5.8,
   "linkler": [
-   "https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562"
+   "https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562",
+   "https://www.gamesradar.com/games/rahul-kohli-may-be-done-acting-in-games-because-of-gamers-if-youre-a-minority-or-a-woman-theyve-got-chainsaws-out/"
   ],
   "basliklar": [
-   "Rahul Kohli Says Saros’ Backlash May Have Soured Him On Acting In Games: ‘I Don’t Like The Community, Sorry’"
+   "Rahul Kohli Says Saros’ Backlash May Have Soured Him On Acting In Games: ‘I Don’t Like The Community, Sorry’",
+   "Rahul Kohli may be done acting in games because of gamers: \"They've got chainsaws out\""
   ],
   "ts": 1797273017.0,
   "tarih": "14.12.2026 23:07"
@@ -1127,10 +1300,12 @@
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg",
   "puan": 5.91,
   "linkler": [
-   "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/"
+   "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+   "https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/"
   ],
   "basliklar": [
-   "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027"
+   "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+   "Nintendo Is Officially Cracking Down on Switch eShop Slop in 2027"
   ],
   "ts": 1797218596.0,
   "tarih": "14.12.2026 07:05"
@@ -4045,202 +4220,5 @@
   ],
   "ts": 1796985730.0,
   "tarih": "11.12.2026 14:05"
- },
- {
-  "id": "adee808456f8a8811ce34701a09198b8",
-  "baslik_tr": "The Game Awards sahnesindeki Filistin çağrısının ardından Microsoft insan hakları açıklaması yaptı",
-  "bd6": true,
-  "ozet": "The Game Awards töreninde Big Walk geliştiricisi House House ekibinden Strasser'ın Xbox ve Game Pass boykotu çağrısı ve Filistin'e destek mesajı vermesinin ardından Microsoft bir açıklama yaptı. Şirket sözcüsü insan haklarını önemsediklerini, İsrail Savunma Bakanlığı ile bazı bulut ve yapay zeka hizmetlerini sonlandırdıklarını belirtti. Törende ayrıca Yacht Club Games ekibi de benzer bir destek mesajı paylaştı.",
-  "link": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/co-op/microsoft-responds-after-big-walk-dev-urges-people-to-boycott-xbox-games-to-support-palestine-we-take-human-rights-seriously-including-how-our-technology-is-used-around-the-world/"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/xbox-bds-big-walk-developer-free-palestine-response/"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
-   "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-   "https://www.gamesradar.com/games/co-op/microsoft-responds-after-big-walk-dev-urges-people-to-boycott-xbox-games-to-support-palestine-we-take-human-rights-seriously-including-how-our-technology-is-used-around-the-world/",
-   "https://www.polygon.com/xbox-bds-big-walk-developer-free-palestine-response/",
-   "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards"
-  ],
-  "basliklar": [
-   "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
-   "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
-   "Microsoft responds after Big Walk dev urges people to \"boycott Xbox games\" to support Palestine",
-   "Microsoft Officially Responds to Xbox Boycott Call During the Game Awards",
-   "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards"
-  ],
-  "ts": 1796985430.0,
-  "tarih": "11.12.2026 14:05"
- },
- {
-  "id": "b686f65cc80fbd1b79d80d868a2e609b",
-  "baslik_tr": "ProbablyMonsters bünyesindeki Games From Beyond yeni fantastik rol yapma oyunu Dawnfire'ı duyurdu",
-  "bd6": true,
-  "ozet": "Muhtemel bağımsız stüdyolardan biri olan ProbablyMonsters bünyesinde kurulan Games From Beyond ekibi, renkli bir evrende geçen ve tek başına ya da arkadaşlarla oynanabilen yeni fantezi rol yapma oyunu Dawnfire'ı duyurdu. The Game Awards 2026 gecesinde tanıtılan yapım; PlayStation 5, Xbox Series X/S, Nintendo Switch 2 ve PC platformları için önümüzdeki yıl çıkış yapacak. Oyuncular, Grim olarak bilinen karanlık güçle mücadele eden Runeguard karakterlerini kontrol edecekler.",
-  "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/probablymonsters-reveals-dawnfire-a-colorful-fantasy-looter-rpg-you",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/36e2a22b/dawnfire_02.jpg.webp",
-  "puan": 5.09,
-  "linkler": [
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/probablymonsters-reveals-dawnfire-a-colorful-fantasy-looter-rpg-you"
-  ],
-  "basliklar": [
-   "ProbablyMonsters Reveals Dawnfire, A Colorful Fantasy Looter RPG You Can Play Solo Or With Two Friends"
-  ],
-  "ts": 1796960880.0,
-  "tarih": "11.12.2026 14:06"
- },
- {
-  "id": "f1a81fddb41088537ebeb57624aaab39",
-  "baslik_tr": "That's No Moon stüdyosu yeni oyunu Crossfire hakkında detayları paylaştı",
-  "bd6": true,
-  "ozet": "Eski Naughty Dog ve Infinity Ward geliştiricilerinin kurduğu That's No Moon stüdyosu, tek oyunculu taktiksel nişancı oyunu Crossfire için hazırlanan Xenobots tehdidini ve Adaptive Cover sistemini tanıttı. Oyunda Xenobot Affliction nedeniyle kontrolden çıkan askerler ana karakterler Layla ve Cross'u avlamaya çalışacak. Unreal Engine 5 ile geliştirilen yapım, zorlu oynanışı ve oyuncunun hareketlerine göre tepki veren yapay zekasıyla dikkat çekiyor.",
-  "link": "https://gameinformer.com/preview/2026/12/10/crossfire-reveals-the-existential-threat-that-drives-its-narrative",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/crossfires-director-is-happy-gta-6-shows-that-people-like-building-a-relationship-with-an-npc-2001007126"
-   }
-  ],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/8f461a11/crossfire01.jpg.webp",
-  "puan": 5.08,
-  "linkler": [
-   "https://gameinformer.com/preview/2026/12/10/crossfire-reveals-the-existential-threat-that-drives-its-narrative",
-   "https://kotaku.com/crossfires-director-is-happy-gta-6-shows-that-people-like-building-a-relationship-with-an-npc-2001007126"
-  ],
-  "basliklar": [
-   "Crossfire Preview - Crossfire Reveals The Existential Threat That Drives Its Narrative",
-   "Crossfire‘s Director Is Happy GTA 6 Shows That People Like Building A Relationship With An NPC"
-  ],
-  "ts": 1796960640.0,
-  "tarih": "11.12.2026 14:07"
- },
- {
-  "id": "8811d3a49e9af74b62fcd01cdf81692d",
-  "baslik_tr": "Ocak ayında çıkacak olan Until Dawn 2 için yeni bir fragman yayınlandı",
-  "bd6": true,
-  "ozet": "Sony tarafından geliştirilen korku devam oyunu Until Dawn 2 için yeni bir fragman paylaşıldı. Firesprite Games tarafından geliştirilen yapım, 28 Ocak tarihinde PlayStation 5 için çıkış yapacak ve Dead True adlı bir hayalet avcısı ekibinin maceralarını konu alacak.",
-  "link": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.08,
-  "linkler": [
-   "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026"
-  ],
-  "basliklar": [
-   "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival"
-  ],
-  "ts": 1796960620.0,
-  "tarih": "11.12.2026 14:07"
- },
- {
-  "id": "b77c719fc1ccdf95c762209fb658ece0",
-  "baslik_tr": "CD Projekt Red yeni bir Cyberpunk dizisi duyurdu",
-  "bd6": true,
-  "ozet": "CD Projekt Red, the Game Awards 2026 etkinliğinde Night City Stories adlı yeni bir Cyberpunk televizyon projesini duyurdu. Sekiz bağımsız animasyon hikâyesinden oluşan antoloji dizisi, farklı animasyon stüdyolarının görsel tarzlarını bir araya getirecek. Netflix ortaklığıyla hazırlanan yapım 2027 yılında izleyicilerle buluşacak. Öte yandan stüdyo, 2028'de çıkması planlanan The Witcher 4 ve Cyberpunk 2 projeleri üzerinde çalışmaya devam ediyor.",
-  "link": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/HZOiLsBbUAAbhAB.jpeg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.06,
-  "linkler": [
-   "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026"
-  ],
-  "basliklar": [
-   "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories"
-  ],
-  "ts": 1796960160.0,
-  "tarih": "11.12.2026 14:07"
- },
- {
-  "id": "317c417aa54e97beb6463a1e9c87ec70",
-  "baslik_tr": "Dungeon Masters dördüncü sezonunda Icewind Dale bölgesine konuk oluyor",
-  "bd6": true,
-  "ozet": "Dungeons & Dragons'ın resmi gösterisi Dungeon Masters, dördüncü sezonunda Icewind Dale bölgesine odaklanıyor. \"Heroes of Baldur's Gate\" adlı yeni kampanyada Neil Newbon Astarion, Devora Wilde ise Lae'zel rolüyle geri dönerken, ekibe Wyll rolüyle Theo Solomon dahil oluyor. Altı bölüm sürecek bu kısa kampanya, 2025'te çıkan Adventures in Faerûn kitaplarından Icewind Dale rehberiyle bağlantılılık gösteriyor. Ekip, bölgedeki buzların erimesine ve Underdark'tan gelen gizemli tehlikelere karşı mücadele edecek. Bu yeni sezonun başlangıcını kutlamak amacıyla D&D Beyond üzerinden Termalaine'de geçen ücretsiz bir macera da oyunculara sunuluyor.",
-  "link": "https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/heroes-of-baldur-s-gate-3.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.polygon.com/dnd-dungeon-masters-new-campaign-baldurs-gate-icewind-dale-astarion-laezel/"
-  ],
-  "basliklar": [
-   "Dungeons & Dragons' Best Setting Finally Gets the Spotlight in Official Show's New Season"
-  ],
-  "ts": 1796983327.0,
-  "tarih": "11.12.2026 13:06"
- },
- {
-  "id": "a26e78a49584092a024e49b48bf04dd5",
-  "baslik_tr": "the Duskbloods oyununa özel Nintendo Switch 2, amiibo ve koleksiyon sürümü geliyor",
-  "bd6": true,
-  "ozet": "FromSoftware imzalı the Duskbloods oyunu için özel tasarım Nintendo Switch 2 konsolu, büyük bir koleksiyon sürümü ve bir amiibo duyuruldu. 18 Mart tarihinde çıkacak oyunun özel konsolu 519,99 dolar fiyatla satışa sunulurken, ön siparişler kademeli olarak başladı. Koleksiyon sürümünde sanat kitabı, vinil plak ve çeşitli figürler yer alıyor.",
-  "link": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/action/the-duskbloods-is-getting-a-sleek-limited-edition-switch-2-which-might-help-balance-out-the-fact-that-fromsoftwares-new-action-rpg-will-be-on-a-controversial-game-key-card/"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/duskbloods-nintendo-switch-2-limited-edition/"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-   "https://www.gamesradar.com/games/action/the-duskbloods-is-getting-a-sleek-limited-edition-switch-2-which-might-help-balance-out-the-fact-that-fromsoftwares-new-action-rpg-will-be-on-a-controversial-game-key-card/",
-   "https://www.polygon.com/duskbloods-nintendo-switch-2-limited-edition/"
-  ],
-  "basliklar": [
-   "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-   "The Duskbloods is getting a special Switch 2, but the game is coming on a game-key card",
-   "Nintendo Officially Reveals Surprising New Switch 2 Hardware That’s for the Goths"
-  ],
-  "ts": 1796981960.0,
-  "tarih": "11.12.2026 13:06"
- },
- {
-  "id": "3130752d6e02b679c9b11192bdbadf8b",
-  "baslik_tr": "Eski BioWare geliştiricileri Mass Effect 5'in iptalini üzücü buluyor ancak bunun Exodus için bir boşluk yarattığını belirtiyor",
-  "bd6": true,
-  "ozet": "Eski BioWare geliştiricileri, stüdyonun kapanması ve Mass Effect 5'in iptal edilmesinden üzüntü duyduklarını ancak bunun kendi oyunları Exodus için sektörde bir fırsat ve boşluk yarattığını ifade etti. Archetype ekibi, oyunun Mass Effect ile olan benzerliklerine rağmen kendi özgün yapısını ortaya koymak istediğini vurguladı. Exodus, 7 Nisan 2027 tarihinde PC, PS5 ve Xbox Series S/X platformları için çıkış yapacak.",
-  "link": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype"
-  ],
-  "basliklar": [
-   "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill"
-  ],
-  "ts": 1796979600.0,
-  "tarih": "11.12.2026 13:06"
  }
 ]
