@@ -1,5 +1,43 @@
 [
  {
+  "id": "551ffc362d595dc9d0adc6c797a80cbc",
+  "baslik_tr": "EVE Online veri ihlali nedeniyle oyuncu hesap bilgileri sızdırıldı",
+  "bd6": true,
+  "ozet": "Fenris Creations geliştiricileri, EVE Online için yaşanan veri ihlalinde hesap bilgileri ve karakter adlarının üçüncü tarafların eline geçtiğini doğruladı. Olayda şifreler ile ödeme bilgileri güvende kalırken, stüdyo oyunculara iki aşamalı doğrulamayı açmalarını ve oltalama girişimlerine karşı dikkatli olmalarını tavsiye etti.",
+  "link": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 3.56,
+  "linkler": [
+   "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing"
+  ],
+  "basliklar": [
+   "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing"
+  ],
+  "ts": 1797244380.0,
+  "tarih": "15.12.2026 09:06"
+ },
+ {
+  "id": "8e0723606b11a5a995b132624e3eccca",
+  "baslik_tr": "Path of Exile 2 tam sürüm çıkışıyla birlikte oyuncu rekoru kırarak tüm platformlarda yaklaşık 1 milyon eş zamanlı oyuncuya ulaştı",
+  "bd6": true,
+  "ozet": "Grinding Gear Games tarafından geliştirilen aksiyon rol yapma oyunu Path of Exile 2, 1.0 sürümüyle birlikte tüm platformlarda yaklaşık bir milyon eş zamanlı oyuncuya ulaşarak rekor kırdı. Sadece Steam üzerinde 700 bine yakın oyuncuyu gören yapım, oynaması ücretsiz yapısıyla erken erişim dönemindeki başarısını geride bıraktı. Tam sürümle birlikte altı kampanya perdesi ve planlanan sınıfların büyük kısmı oyuna eklendi.",
+  "link": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 3.52,
+  "linkler": [
+   "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+  ],
+  "basliklar": [
+   "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms"
+  ],
+  "ts": 1797243200.0,
+  "tarih": "15.12.2026 09:06"
+ },
+ {
   "id": "a7b1eb8edea1b4c97c69e95b8562ba6f",
   "baslik_tr": "Tales of the Abyss Reprise oyunundan havuz sahnesi çıkarıldı",
   "bd6": true,
@@ -139,14 +177,21 @@
   "ozet": "Battlestate Games, Escape from Tarkov sunucularındaki bakımın süresiz olarak uzatıldığını duyurdu. Geliştirici ekip, oyunun sorunsuz çalışmasını sağlamak için ek önlemler alınması gerektiğini belirtti. Kesinti süresi boyunca tüm oyunculara telafi verileceği açıklansa da sunucuların ne zaman açılacağı henüz bilinmiyor.",
   "link": "https://www.gamesradar.com/games/fps/escape-from-tarkov-goes-offline-indefinitely-devs-promise-compensation-for-the-time-the-servers-were-unavailable-in-the-extraction-shooter/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PCGamesN",
+    "link": "https://www.pcgamesn.com/escape-from-tarkov/down-indefinitely"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/xrVMEtGwumcKAkMr4fBegL-1920-80.jpg",
   "puan": 3.86,
   "linkler": [
-   "https://www.gamesradar.com/games/fps/escape-from-tarkov-goes-offline-indefinitely-devs-promise-compensation-for-the-time-the-servers-were-unavailable-in-the-extraction-shooter/"
+   "https://www.gamesradar.com/games/fps/escape-from-tarkov-goes-offline-indefinitely-devs-promise-compensation-for-the-time-the-servers-were-unavailable-in-the-extraction-shooter/",
+   "https://www.pcgamesn.com/escape-from-tarkov/down-indefinitely"
   ],
   "basliklar": [
-   "Escape from Tarkov goes offline \"indefinitely,\" devs promise \"compensation\" for downtime in the FPS"
+   "Escape from Tarkov goes offline \"indefinitely,\" devs promise \"compensation\" for downtime in the FPS",
+   "Escape from Tarkov will be back up \"ASAP,\" as Battlestate boss Nikita Buyanov promises \"everything is ok\" and that \"profiles are secured\""
   ],
   "ts": 1797245973.0,
   "tarih": "15.12.2026 07:07"
@@ -4199,43 +4244,5 @@
   ],
   "ts": 1797000243.0,
   "tarih": "11.12.2026 19:08"
- },
- {
-  "id": "fd5f0fa4d2687d09ccefa9c1e83c3ea5",
-  "baslik_tr": "Network N şirketinde geniş çaplı işten çıkarmalar başladı",
-  "bd6": true,
-  "ozet": "PCGamesN ve Pocket Tactics gibi markaları bünyesinde bulunduran yayıncı Network N, reklam gelirlerindeki düşüş ve trafik kaybı nedeniyle editör kadrosunun çoğunu işten çıkarıyor. Yapılan yeniden yapılandırma kapsamında çok sayıda yazar ve yönetici şirketten ayrılırken, web sitelerinin küçülmüş bir kadroyla yayına devam edeceği bildirildi.",
-  "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/network-n_93dnx7U.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.77,
-  "linkler": [
-   "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff"
-  ],
-  "basliklar": [
-   "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff"
-  ],
-  "ts": 1796998440.0,
-  "tarih": "11.12.2026 19:08"
- },
- {
-  "id": "71a57b5e3ce752d7ea512150123217b5",
-  "baslik_tr": "Hitman World of Assassination toplam 88 milyon oyuncuya ulaştı",
-  "bd6": true,
-  "ozet": "IO Interactive tarafından geliştirilen Hitman World of Assassination, 88 milyon oyuncu sınırını aşarak 28 milyon kopya satışını geride bıraktı. Stüdyo, 2027 yılında oyuna dört yeni Elusive Target ekleneceğini duyurdu. Bu görevlerin ilkinde Giancarlo Esposito yer alacak ve şirket nihai hedef olarak 100 milyon oyuncuya ulaşmayı amaçlıyor.",
-  "link": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/gameblur-world-of-assassination-title.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold"
-  ],
-  "basliklar": [
-   "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold"
-  ],
-  "ts": 1796997100.0,
-  "tarih": "11.12.2026 17:06"
  }
 ]
