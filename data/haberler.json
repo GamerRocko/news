@@ -1,5 +1,157 @@
 [
  {
+  "id": "2d76f1884b10019b12cc4ba17ef210b7",
+  "baslik_tr": "Jsaux şirketinden Switch 2 Joy-Con kontrolcüleri için şeffaf ve ergonomik kasa değişimi duyurusu",
+  "bd6": true,
+  "ozet": "Jsaux, Nintendo Switch 2 kullanıcıları için ergonomik kavrama desteği sunan ve iç kısımların görünmesini sağlayan şeffaf Joy-Con kasa değişim kitini duyurdu. Yakında piyasaya çıkacak olan ürünün fiyatı 21,99 dolar olarak belirlendi. Tam bir kasa değişimi gerektiren bu kit, kontrolcülerin garantisini geçersiz kılabilir ve kurulumu yeni başlayanlar için 1 ila 2 saat sürebilir.",
+  "link": "https://www.gamesradar.com/hardware/jsaux-announces-full-shell-swap-joy-con-2-kits-with-an-ergonomic-translucent-upgrade/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/MMZjddZ25sXHayiNHV2UJa-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.gamesradar.com/hardware/jsaux-announces-full-shell-swap-joy-con-2-kits-with-an-ergonomic-translucent-upgrade/"
+  ],
+  "basliklar": [
+   "JSAUX announces full shell-swap Joy-Con 2 kits with an ergonomic, translucent upgrade"
+  ],
+  "ts": 1797336014.0,
+  "tarih": "15.12.2026 15:05"
+ },
+ {
+  "id": "88d0cbc6e1b2bfb0c97a85c24a2c92d6",
+  "baslik_tr": "Critical Role ve The Witcher yazarından grup yönetim oyunu Rockbeasts duyuruldu",
+  "bd6": true,
+  "ozet": "Critical Role ekibi ve bir The Witcher yazarının ortaklaşa geliştirdiği Rockbeasts adlı grup yönetimi ve rol yapma oyunu duyuruldu. 1990'lı yıllarda geçen ve antropomorfik hayvanlardan oluşan bir rock grubunu konu alan yapımda, Matt Mercer ve Iggy Pop gibi isimler yer alıyor. Episodik bir formatla oyuncularla buluşacak olan oyunun ilk bölümleri Steam üzerinde denenebilirken, tam çıkışı 2027 yılının başlarında gerçekleşecek.",
+  "link": "https://www.pcgamesn.com/rockbeasts/release-date",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/Rockbeasts-release-date-critical-role-the-witcher-3-cyberpunk-2077-writer-cdpr.jpg",
+  "puan": 5.98,
+  "linkler": [
+   "https://www.pcgamesn.com/rockbeasts/release-date"
+  ],
+  "basliklar": [
+   "The Witcher 3's writer and Critical Role have teamed up for Rockbeasts, a \"darkly funny\" band management game that drops in early 2027"
+  ],
+  "ts": 1797335896.0,
+  "tarih": "15.12.2026 15:06"
+ },
+ {
+  "id": "1e17c66ba92154c2ec0d8b68aba1997f",
+  "baslik_tr": "Heroes of Might and Magic: Olden Era geliştiricisine göre strateji oyunlarında yeni bir döngü başlıyor",
+  "bd6": true,
+  "ozet": "Baldur's Gate 3 ve Expedition 33 yapımlarının ardından rol yapma oyunlarına olan ilginin artması gibi sıra tabanlı strateji türünün de benzer bir yeniden doğuş sürecine girdiğini belirten Heroes of Might and Magic: Olden Era geliştiricisi Fedorov, sektörün döngüler halinde ilerlediğini ifade etti. Türün yeniden yükselişe geçtiğini ancak her yapımın başarılı olamayacağını vurgulayan geliştirici, kalitenin ve oyuncu kitlesini büyütecek özellikte olmanın şart olduğunu dile getirdi.",
+  "link": "https://www.gamesradar.com/games/strategy/after-baldurs-gate-3-and-clair-obscur-spiked-rpg-interest-heroes-of-might-and-magic-olden-era-lead-thinks-the-same-thing-is-happening-with-strategy-games-the-cycle-begins-anew/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/jVY8gq9xdwqUxJgD7bHyE4-1920-80.jpg",
+  "puan": 5.98,
+  "linkler": [
+   "https://www.gamesradar.com/games/strategy/after-baldurs-gate-3-and-clair-obscur-spiked-rpg-interest-heroes-of-might-and-magic-olden-era-lead-thinks-the-same-thing-is-happening-with-strategy-games-the-cycle-begins-anew/"
+  ],
+  "basliklar": [
+   "Like BG3 revived RPGs, Heroes of Might & Magic: Olden Era dev says \"the cycle begins anew\" with TBS"
+  ],
+  "ts": 1797335715.0,
+  "tarih": "15.12.2026 15:06"
+ },
+ {
+  "id": "2c0cd231146530f292d8e522f5fc8375",
+  "baslik_tr": "Yenilenen Xbox bilgisayar uygulaması iki saniyenin altında açılıyor ve daha az bellek kullanıyor",
+  "bd6": true,
+  "ozet": "Xbox CEO'su Asha Sharma, Rust programlama diliyle baştan yazılan yeni bilgisayar uygulamasının iki saniyenin altında açıldığını ve yüzde yetmiş daha az bellek kullandığını duyurdu. Şu anda test aşamasında olan bu sürüm, kullanıcılar tarafından da oldukça hızlı bulunurken, performansın daha da artırılması için çalışmalar devam ediyor.",
+  "link": "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/EaWCoiqfSPnESFFAHLUfr9-1920-80.jpg",
+  "puan": 5.97,
+  "linkler": [
+   "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/"
+  ],
+  "basliklar": [
+   "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust"
+  ],
+  "ts": 1797335500.0,
+  "tarih": "15.12.2026 15:06"
+ },
+ {
+  "id": "43b7e74a38bef3f8f2fb2be257ff7b20",
+  "baslik_tr": "Square Enix yeni bağımsız oyun yarışmasında yapay zeka kullanımına izin veriyor",
+  "bd6": true,
+  "ozet": "Square Enix, Japonya'daki geliştiriciler için toplam bir milyar yen ödüllü yeni bir bağımsız oyun yarışması başvuru sürecini başlattı. Yarışmaya katılacak projelerde, telif haklarını ihlal etmemek ve kullanılan araçların adını belirtmek şartıyla yapay zeka araçlarının kullanımına izin veriliyor. Yapay zeka; konsept çizimleri, kodlama, müzik ve NPC diyalogları gibi aşamalarda kullanılabiliyor. Şirket, seçilen oyunların yayımlanması durumunda yapay zeka içeriklerinde manuel değişiklik talep etme hakkını saklı tutuyor. Kazanan projeler 2027 yılının haziran ayında duyurulacak.",
+  "link": "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/Square-Enix-Game-Contest-1280x559.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735"
+  ],
+  "basliklar": [
+   "Square Enix Will Allow AI-Assisted Submissions In New Indie Gaming Contest"
+  ],
+  "ts": 1797334215.0,
+  "tarih": "15.12.2026 15:06"
+ },
+ {
+  "id": "2a9267a22bae41dfcb2d6ff1fbe60f8f",
+  "baslik_tr": "Nvidia şirketinden isminin telaffuzu ve Ti takısı açıklaması geldi",
+  "bd6": true,
+  "ozet": "Nvidia, ABD'li siyasetçilerin Kongre oturumlarında ismini yanlış telaffuz etmesinin ardından şirket adının doğru okunuşunu resmi olarak açıkladı. Şirket ayrıca grafik kartı modellerinde yer alan Ti takısının hem tee-eye hem de tie şeklinde okunabileceğini belirtti.",
+  "link": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1920-80.png",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/"
+  ],
+  "basliklar": [
+   "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing"
+  ],
+  "ts": 1797333112.0,
+  "tarih": "15.12.2026 15:07"
+ },
+ {
+  "id": "5aeb9389018501c67f07fa6ef0ae6a82",
+  "baslik_tr": "Palworld 1.1 güncellemesi ile kule patronlarını yanınıza alabilir ve üs yönetimini geliştirebilirsiniz",
+  "bd6": true,
+  "ozet": "Palworld oyununun 1.1 yaması çıktı ve oyunculara tüm kule patronlarını yoldaş olarak kazanma imkanı sunuyor. Yeni güncelleme, üs yönetimini kolaylaştırırken yüzme ve uçuş mekaniklerinde enerji tüketimini azaltıyor. Ayrıca belirli karşılaşmalara aşırı zorluk seviyesi eklenirken, seviye sınırı artırılmadı ve oyun Steam üzerinde indirimli olarak satışta.",
+  "link": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/24r4BTYCLdGxDczr9WaHk7-1920-80.png",
+  "puan": 5.88,
+  "linkler": [
+   "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/"
+  ],
+  "basliklar": [
+   "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'"
+  ],
+  "ts": 1797333041.0,
+  "tarih": "15.12.2026 15:07"
+ },
+ {
+  "id": "52e77dd1ac420d0bae6264ef1bd2084c",
+  "baslik_tr": "Armored Core PRISONER'S Vigil oyunu AC6 yapımının doğrudan devamı olacak",
+  "bd6": true,
+  "ozet": "FromSoftware ekibi, Armored Core PRISONER'S Vigil yapımının numaralandırılmış bir devam oyunu olmadığını ancak Armored Core 6 temelini genişleten gerçek bir devam niteliği taşıdığını belirtti. Başlangıçta DLC olarak düşünülen yapım, kapsamının büyüklüğü nedeniyle ayrı bir oyun olarak geliştirildi. Yeni oyunda görev sayısı artarken, dikey taarruz güçlendirmeleri ve çapraz platform destekli ortak oynanış sistemi gibi yenilikler yer alacak.",
+  "link": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay"
+  ],
+  "basliklar": [
+   "Armored Core Prisoner's Vigil might not be a numbered sequel, but FromSoft want you to know it's a true followup to AC6 with more to it than just its new co-op crossplay"
+  ],
+  "ts": 1797331510.0,
+  "tarih": "15.12.2026 15:08"
+ },
+ {
   "id": "6c865c8c396b8ce92873133ef44569e9",
   "baslik_tr": "The Witcher 4 oyununda Geralt geri dönüyor ancak oynanabilir karakter olmayacak",
   "bd6": true,
@@ -158,14 +310,21 @@
   "ozet": "Square Enix, Final Fantasy 7 Revelation oyununun çıkış dönemiyle birlikte sistem gereksinimlerini paylaştı. Yapım, SSD zorunluluğu ve 250 GB depolama alanı gereksinimiyle dikkat çekiyor. Oyunu çalıştırmak için en az RTX 2060 veya Radeon RX 6600 ekran kartı önerilirken, 4K ve 60 FPS deneyim için daha yüksek donanımlar gerekiyor. Oyun, 8 Nisan tarihinde PC, Xbox Series X/S ve PS5 platformları için piyasaya çıkacak.",
   "link": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/14/ss-08ac266ff651e59f3af6021e46ce7391b60fdeae-1920x1080-1797265386871.jpg",
   "puan": 4.54,
   "linkler": [
-   "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements"
+   "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+   "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
   ],
   "basliklar": [
-   "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed"
+   "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
+   "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6"
   ],
   "ts": 1797265472.0,
   "tarih": "15.12.2026 07:07"
@@ -355,14 +514,21 @@
   "ozet": "Blizzard, World of Warcraft: Midnight için hazırlanan 12.2 Eclipse yamasının çıkış tarihini 16 şubat olarak erteledi. Yapımcı Ion Hazzikostas, sık güncellemelerin oyunda hatalara yol açtığını belirterek kaliteyi artırmak için daha yavaş bir güncelleme takvimi benimseyeceklerini açıkladı.",
   "link": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png",
   "puan": 5.14,
   "linkler": [
-   "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future"
+   "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
+   "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/"
   ],
   "basliklar": [
-   "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future"
+   "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+   "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'"
   ],
   "ts": 1797275578.0,
   "tarih": "15.12.2026 05:08"
@@ -401,6 +567,10 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
    }
   ],
   "gorsel": "https://kotaku.com/app/uploads/2026/11/gta-6-fps-1280x715.jpg",
@@ -408,12 +578,14 @@
   "linkler": [
    "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
    "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
-   "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+   "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+   "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
   ],
   "basliklar": [
    "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
    "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
-   "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI"
+   "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+   "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI"
   ],
   "ts": 1797285613.0,
   "tarih": "15.12.2026 01:06"
@@ -1286,14 +1458,21 @@
   "ozet": "Star Wars: Knights of the Old Republic Remake oyununun ekibi ve seslendirme sanatçıları, ana karakterin konuşacak olmasının hayranlarda şüphe uyandırabileceğini biliyor. Oyun yönetmeni Ivan Zorkić bu değişikliğin sunum kalitesi ve dinamik yapı için en doğrusu olduğunu savunurken, erkek karakteri Ben Starr, kadın karakteri ise Alix Wilton-Regan seslendirecek.",
   "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-lead-acknowledges-skepticism-over-the-rpgs-voiced-protagonists-but-we-really-think-we-made-the-right-choice/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/X6sRLbNDm6EcZ9cv4J6Ldn-1920-80.jpg",
   "puan": 5.99,
   "linkler": [
-   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-lead-acknowledges-skepticism-over-the-rpgs-voiced-protagonists-but-we-really-think-we-made-the-right-choice/"
+   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-lead-acknowledges-skepticism-over-the-rpgs-voiced-protagonists-but-we-really-think-we-made-the-right-choice/",
+   "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai"
   ],
   "basliklar": [
-   "Star Wars: Knights of the Old Republic Remake having a voiced protagonist is \"the right choice,\" lead says"
+   "Star Wars: Knights of the Old Republic Remake having a voiced protagonist is \"the right choice,\" lead says",
+   "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer"
   ],
   "ts": 1797256800.0,
   "tarih": "14.12.2026 17:06"
@@ -1776,6 +1955,10 @@
    {
     "ad": "Game Developer",
     "link": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down"
+   },
+   {
+    "ad": "GamesIndustry.biz",
+    "link": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png",
@@ -1783,12 +1966,14 @@
   "linkler": [
    "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
    "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-   "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down"
+   "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+   "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure"
   ],
   "basliklar": [
    "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
    "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
-   "Power Rangers: Battle for the Grid developer nWay is shutting down"
+   "Power Rangers: Battle for the Grid developer nWay is shutting down",
+   "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure"
   ],
   "ts": 1797207540.0,
   "tarih": "14.12.2026 05:05"
@@ -4092,157 +4277,5 @@
   ],
   "ts": 1797010753.0,
   "tarih": "11.12.2026 21:07"
- },
- {
-  "id": "9627a8c7cfb62c6d20756808cbe4b2a3",
-  "baslik_tr": "GTA 6 radyo sunucusu Kerry King, şarkı listesine müdahale edebilmek için teklifi kabul etmiş",
-  "bd6": true,
-  "ozet": "Rockstar'ın yeni oyunu GTA 6'da The Chamber adlı radyo kanalını sunan Slayer üyelerinden Kerry King, projede yer alabilmek için şarkı listesini kendisinin belirlemesini şart koştuğunu açıkladı. Geliştiricilerle şarkı seçimleri konusunda fikir alışverişinde bulunduğunu belirten King, beğenmediği grupların parçalarını listeden çıkardığını ve listeye kendi onay verdiği rock ve heavy metal gruplarını eklettiğini ifade etti.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/"
-  ],
-  "basliklar": [
-   "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like"
-  ],
-  "ts": 1797010448.0,
-  "tarih": "11.12.2026 21:07"
- },
- {
-  "id": "60d6e79f99298647a923397457bc2215",
-  "baslik_tr": "Üç yıldan uzun süredir erken erişimde olan Witchfire şubat ayında çıkış yapıyor",
-  "bd6": true,
-  "ozet": "Erken erişim sürecini geride bırakmaya hazırlanan Witchfire oyununun 1.0 sürümü şubat ayında oyuncularla buluşacak. The Astronauts geliştirici ekibi tarafından hayata geçirilen yapım, Vatikan adına cadıları avlayan süper güçlere sahip bir katilin mücadelesini konu alıyor. Roguelite unsurlarını karanlık bir fantastik dünya ve aksiyon dolu oynanışla birleştiren oyun, Steam üzerinden erişilebilir durumda.",
-  "link": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-1920-80.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/"
-  ],
-  "basliklar": [
-   "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February"
-  ],
-  "ts": 1797010145.0,
-  "tarih": "11.12.2026 21:07"
- },
- {
-  "id": "6ac1f559678d0ff7238fdc991cbbca04",
-  "baslik_tr": "The Witcher 4 yönetmeni Sebastian Kalemba, yeni RPG oyununda Kanlı Baron görev çizgisini geride bırakmayı hedefliyor",
-  "bd6": true,
-  "ozet": "CD Projekt Red geliştiricileri, yeni RPG yapımı The Witcher 4 oyununda hikaye anlatımını The Witcher 3 seviyesinin de ötesine taşımayı amaçlıyor. Oyun direktörü Sebastian Kalemba, özellikle unutulmaz Kanlı Baron görev serisini geride bırakacak kadar iddialı bir senaryo hedeflediklerini belirtti.",
-  "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-director-wants-to-top-legendary-bloody-baron-questline-in-cd-projekt-reds-new-rpg-with-even-better-writing-and-im-so-ready/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.gamesradar.com/games/the-witcher/the-witcher-4-director-wants-to-top-legendary-bloody-baron-questline-in-cd-projekt-reds-new-rpg-with-even-better-writing-and-im-so-ready/"
-  ],
-  "basliklar": [
-   "The Witcher 4 director wants to top legendary Bloody Baron questline in CD Projekt Red's new RPG"
-  ],
-  "ts": 1797010078.0,
-  "tarih": "11.12.2026 21:07"
- },
- {
-  "id": "d98477dd8ae7b1aff450dfb96c7af0d7",
-  "baslik_tr": "KCD 2 baş tasarımcısı Prokop Jirsa, GTA 6 oyununun dev bütçeli yapımların başarıya ulaşabileceğini kanıtladığını düşünüyor",
-  "bd6": true,
-  "ozet": "Kingdom Come: Deliverance 2 baş tasarımcısı Prokop Jirsa, GTA 6 oyununun başarısının sektöre çok iyi geleceğini belirtti. Jirsa, bu başarının büyük bütçeli oyunların da kârlı olabileceğini yatırımcılara göstereceğini ve sektördeki kötü gidişatın hafiflemesini sağlayabileceğini umuyor.",
-  "link": "https://www.pcgamesn.com/grand-theft-auto-vi/kcd-2-lead-designer-high-budget-games-interview",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/gta-6-roger-craig-smith.jpg",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.pcgamesn.com/grand-theft-auto-vi/kcd-2-lead-designer-high-budget-games-interview"
-  ],
-  "basliklar": [
-   "KCD 2's lead designer thinks GTA 6 \"proves that even very high-budget games can be successful\""
-  ],
-  "ts": 1797004639.0,
-  "tarih": "11.12.2026 19:06"
- },
- {
-  "id": "93c79395021f81004558f2ee3e5531b3",
-  "baslik_tr": "Final Fantasy 7 Revelation oyununun dosya boyutu 250 gb'ı buluyor",
-  "bd6": true,
-  "ozet": "Square Enix, Final Fantasy 7 Revelation yapımının bilgisayar için gereken depolama alanını açıkladı. Oyunun geliştiricilerin daha önce belirttiği 200 GB sınırını aşarak en az 250 GB boş SSD alanına ihtiyaç duyacağı netleşti. Bu devasa boyut oyuncular arasında şaşkınlık ve tepkiyle karşılandı.",
-  "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb-for-the-new-jrpg-even-more-than-gta-6/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/FQ5khEHb3JStvARrDTxd8Q-1920-80.jpg",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb-for-the-new-jrpg-even-more-than-gta-6/"
-  ],
-  "basliklar": [
-   "Final Fantasy 7 Revelation file size even bigger than Square Enix warned, calling for some 250 GB"
-  ],
-  "ts": 1797004520.0,
-  "tarih": "11.12.2026 19:06"
- },
- {
-  "id": "9a5f48959ebff4e1d1b7572d2f26a3c7",
-  "baslik_tr": "CD Projekt Red stüdyosu, The Witcher 4 oyununda Lady Gaga'nın yer alacağını altı yıllık bir hayran şakasıyla duyurdu",
-  "bd6": true,
-  "ozet": "The Game Awards etkinliğinde, pop yıldızı Lady Gaga'nın yeni rol yapma oyunu The Witcher 4'te Aurelia Vanderhoff karakterini canlandıracağı açıklandı. CD Projekt Red, bu duyurunun ardından 2020 yılında bir hayranın sosyal medyada yaptığı ortaklık çağrısına esprili bir şekilde yanıt verdi. Stüdyo, gizli yürütülen bu sürecin uzun sürdüğünü belirtti.",
-  "link": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-responds-to-fan-request-from-6-years-ago-with-the-witcher-4s-lady-gaga-reveal-apologies-for-the-slight-delay/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/85yjcAbidzNhCR6DyMQQMZ-1920-80.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-responds-to-fan-request-from-6-years-ago-with-the-witcher-4s-lady-gaga-reveal-apologies-for-the-slight-delay/"
-  ],
-  "basliklar": [
-   "CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal"
-  ],
-  "ts": 1797003144.0,
-  "tarih": "11.12.2026 19:06"
- },
- {
-  "id": "61e0f34476dcd7b3f792e9d33e4fa4ef",
-  "baslik_tr": "BioShock Memento Mori duyuruldu",
-  "bd6": true,
-  "ozet": "Uzun süredir geliştirme sürecinde olan yeni BioShock oyunu, BioShock Memento Mori adıyla kısa bir teaser ile gösterildi. Cloud Chamber stüdyosunun adını Lightkeeper olarak değiştirmesinin ardından duyurulan yapım, 2K tarafından yayınlanacak. Yayınlanan videoda karlı bir bölgede geçen sahneler ve ana karakterin kafasına silah dayadığı anlar dikkat çekerken, oyunun ölüm ve yaşam temaları etrafında şekilleneceği belirtiliyor.",
-  "link": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/(90)-BioShock-Memento-Mori---Official-Reveal-Teaser---YouTube---Google-Chrome-11_12_2026-14_26_18.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.91,
-  "linkler": [
-   "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness"
-  ],
-  "basliklar": [
-   "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness"
-  ],
-  "ts": 1797002710.0,
-  "tarih": "11.12.2026 19:07"
- },
- {
-  "id": "e59f797fd3038017520503f03b7bebc6",
-  "baslik_tr": "LG UltraGear 1.000 hz oyuncu monitörü indirime girdi",
-  "bd6": true,
-  "ozet": "Yüksek yenileme hızına sahip LG UltraGear 25G590B monitör, şu anda 300 dolar indirimle 700 dolara satılıyor. 1.000 Hz yenileme hızı ve IPS paneliyle dikkat çeken bu model, güçlü sistemlere sahip rekabetçi FPS oyuncularını hedefliyor. Ancak bu yüksek hızı tam anlamıyla destekleyebilecek kare hızlarına ulaşmak oldukça zor.",
-  "link": "https://www.pcgamer.com/hardware/gaming-monitors/behold-usd300-off-the-competitive-fps-gamers-completely-overkill-dream-a-1-000-hz-gaming-monitor-we-rated-highly/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/PGbiBrAZhBV6sygKp3fmQ-1920-80.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/gaming-monitors/behold-usd300-off-the-competitive-fps-gamers-completely-overkill-dream-a-1-000-hz-gaming-monitor-we-rated-highly/"
-  ],
-  "basliklar": [
-   "Behold, $300 off the competitive FPS gamer's completely overkill dream, a 1,000 Hz gaming monitor we rated highly"
-  ],
-  "ts": 1797002185.0,
-  "tarih": "11.12.2026 19:07"
  }
 ]
