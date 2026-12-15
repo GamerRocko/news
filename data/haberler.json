@@ -1,5 +1,62 @@
 [
  {
+  "id": "48fdba71b582b2658220b6f861eb607f",
+  "baslik_tr": "Queen's Domain oyununa şans vermek için ilk iki saati atlamak gerekiyor",
+  "bd6": true,
+  "ozet": "Bağımsız yapım Queen's Domain, ilk saatlerinde yavaş ilerleyişi ve zorlu yapısıyla oyuncuları vazgeçirebiliyor. Ancak ilk boss savaşı sonrasında elde edilen özel kılıç ile oyunun temposu hızlanıyor ve yapım Metroidvania tarzına evriliyor.",
+  "link": "https://kotaku.com/look-trust-me-you-just-gotta-get-through-the-first-two-hours-of-queens-domain-2001008665",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/holy-sword-endu-1280x720.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://kotaku.com/look-trust-me-you-just-gotta-get-through-the-first-two-hours-of-queens-domain-2001008665"
+  ],
+  "basliklar": [
+   "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It"
+  ],
+  "ts": 1797339611.0,
+  "tarih": "15.12.2026 16:27"
+ },
+ {
+  "id": "ca37405ba3a8437792a461623fdcb144",
+  "baslik_tr": "Lenovo Legion Go Gen 2 el konsolunda Intel işlemci kullanılabilir",
+  "bd6": true,
+  "ozet": "Ortaya çıkan bilgilere göre Lenovo, yeni el konsolu Legion Go Gen 2 modelinde AMD işlemci yerine Intel'in güçlü mobil çipini tercih etmeye hazırlanıyor. Cihazın CES 2027 fuarında duyurulması beklenirken, yeni modelde 8.8 inç OLED ekran, çıkarılabilir TrueStrike kontrolcüler ve daha verimli TMR joysticks özelliklerinin yer alacağı belirtiliyor.",
+  "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
+  "puan": 5.9,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/"
+  ],
+  "basliklar": [
+   "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room"
+  ],
+  "ts": 1797338255.0,
+  "tarih": "15.12.2026 16:27"
+ },
+ {
+  "id": "0232f53a0886fb8c9a4798939d98bc97",
+  "baslik_tr": "Yeni PS5 güncellemesi, hackerların konsolu kırmasından kısa süre sonra çıktı",
+  "bd6": true,
+  "ozet": "Sony, hackerların PS5 konsolunun yazılımını kırmasından hemen sonra yeni bir yazılım güncellemesi yayınladı. 14.42 sürümüne yükseltilen konsol, mod geliştiricilerinin ev yapımı yazılım çalışmalarını zorlaştırmayı amaçlıyor. Modlama sahnesinden Jordy adlı geliştirici, 14.40 ve önceki sürümlerde güvenlik açıklarının çalıştığını belirtirken, son güncellemenin henüz bu açıkları kapatmadığını ifade etti.",
+  "link": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/ucFKdKDgXqBiraj5haUbDF-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/"
+  ],
+  "basliklar": [
+   "New PS5 update drops days after hackers apparently jailbroke the previous firmware"
+  ],
+  "ts": 1797337106.0,
+  "tarih": "15.12.2026 16:28"
+ },
+ {
   "id": "2d76f1884b10019b12cc4ba17ef210b7",
   "baslik_tr": "Jsaux şirketinden Switch 2 Joy-Con kontrolcüleri için şeffaf ve ergonomik kasa değişimi duyurusu",
   "bd6": true,
@@ -518,17 +575,23 @@
    {
     "ad": "PC Gamer",
     "link": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png",
   "puan": 5.14,
   "linkler": [
    "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
-   "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/"
+   "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+   "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
   ],
   "basliklar": [
    "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
-   "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'"
+   "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+   "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence"
   ],
   "ts": 1797275578.0,
   "tarih": "15.12.2026 05:08"
@@ -635,14 +698,21 @@
   "ozet": "Saber Interactive geliştiricileri Star Wars: Knights of the Old Republic oyununun yeniden yapımında orijinal içeriğin büyük kısmının koreneceğini belirtti. Ekip, ana karakterin seslendirileceğini, böylece diyalogların daha dinamik olacağını ifade etti. Ayrıca yeni seçimler eklenerek hem Aydınlık Taraf hem de Karanlık Taraf yolları daha derin hale getirilecek.",
   "link": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
   "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg"
+   }
+  ],
   "gorsel": "https://kotaku.com/app/uploads/2026/12/yoda-kotor-1280x720.jpg",
   "puan": 5.86,
   "linkler": [
-   "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535"
+   "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
+   "https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg"
   ],
   "basliklar": [
-   "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side"
+   "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side",
+   "\"We're making a game that people remember\": Saber directors say Knights of the Old Republic Remake will be faithful, but not just a retread of the original RPG"
   ],
   "ts": 1797282015.0,
   "tarih": "15.12.2026 01:07"
@@ -764,6 +834,10 @@
    {
     "ad": "Kotaku",
     "link": "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -771,12 +845,14 @@
   "linkler": [
    "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
    "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople/",
-   "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105"
+   "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105",
+   "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/"
   ],
   "basliklar": [
    "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
    "Spyro A Realm Beyond was made completely without AI: \"We're a bunch of craftspeople\"",
-   "How That New Spyro Game Was Made In Two Years Without AI"
+   "How That New Spyro Game Was Made In Two Years Without AI",
+   "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'"
   ],
   "ts": 1797276840.0,
   "tarih": "14.12.2026 23:06"
@@ -4220,62 +4296,5 @@
   ],
   "ts": 1797011968.0,
   "tarih": "11.12.2026 21:06"
- },
- {
-  "id": "0b1d751c7f02eff6512be0de4dd2605e",
-  "baslik_tr": "Critical Role video oyunu hakkında yeni açıklamalar geldi",
-  "bd6": true,
-  "ozet": "Critical Role eş kurucusu ve yöneticisi Travis Willingham, stüdyonun geliştirdiği yeni video oyununun yapım aşamasında olduğunu belirtti. Exandria evreninde geçecek olan yapım, oyuncu seçimlerine dayalı orijinal bir hikaye sunacak. AdHoc Studios tarafından geliştirilen proje hakkında 2027 yılında yeni bilgiler paylaşılması bekleniyor.",
-  "link": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/vxma_s4_fg_00031723_still039.jpg",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/"
-  ],
-  "basliklar": [
-   "Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory'"
-  ],
-  "ts": 1797011878.0,
-  "tarih": "11.12.2026 21:06"
- },
- {
-  "id": "c56dbbef77d98561bdd4657e3d32ae89",
-  "baslik_tr": "Stardew Valley 1.7 güncellemesi beklenirken hayvan severler için Wish Upon A Llama çıktı",
-  "bd6": true,
-  "ozet": "Millionhare Studios tarafından geliştirilen Wish Upon A Llama, PC, PlayStation 5, Xbox Series X|S ve Nintendo Switch platformları için çıkışını gerçekleştirdi. Sevimli hayvanları yetiştirip sahiplendirmeyi amaçlayan bu yaşam simülasyonu ve rol yapma oyunu karması, oyuncular tarafından oldukça olumlu karşılandı ve Stardew Valley hayranlarının beğenisini kazandı.",
-  "link": "https://www.gamesradar.com/games/simulation/indie-devs-new-cozy-life-sim-rpg-for-animal-lovers-is-perfect-amid-wait-for-stardew-valley-1-7-as-fans-dub-it-the-absolute-cutest-game-i-have-ever-seen-in-my-life/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/i7HTPWjQW8fwXhA95dkE9H-1920-80.jpg",
-  "puan": 5.95,
-  "linkler": [
-   "https://www.gamesradar.com/games/simulation/indie-devs-new-cozy-life-sim-rpg-for-animal-lovers-is-perfect-amid-wait-for-stardew-valley-1-7-as-fans-dub-it-the-absolute-cutest-game-i-have-ever-seen-in-my-life/"
-  ],
-  "basliklar": [
-   "Indie dev's new \"cozy life sim RPG for animal lovers\" is perfect amid wait for Stardew Valley 1.7"
-  ],
-  "ts": 1797010814.0,
-  "tarih": "11.12.2026 21:07"
- },
- {
-  "id": "f281e5ec71188499f6d3b8ddee78946f",
-  "baslik_tr": "Capcom imzalı yeni Dead Rising oyunu için yayınlanan ilk fragman oyuncuları ikiye böldü",
-  "bd6": true,
-  "ozet": "Capcom'un geliştirdiği yeni Dead Rising oyununun ilk fragmanı düşük kare hızı ve cilasız görüntüsüyle dikkat çekti. Erken geliştirme aşamasındaki yapımın fragmanı bazı hayranların tepkisini çekerken, serinin sadık kitlesi durumu neşeyle karşıladı. Sızıntılara göre hikaye ilk iki oyun arasında geçecek ve kamera mekaniği ile zaman sınırı geri dönecek.",
-  "link": "https://www.gamesradar.com/games/action/dead-rising-wreckoning-trailers-rough-framerate-caught-fans-attention-but-not-the-way-you-would-think-runs-like-complete-dogs-t-were-so-back/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/CBBi7NbJkQQvooGj97STHV-1920-80.png",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.gamesradar.com/games/action/dead-rising-wreckoning-trailers-rough-framerate-caught-fans-attention-but-not-the-way-you-would-think-runs-like-complete-dogs-t-were-so-back/"
-  ],
-  "basliklar": [
-   "Dead Rising Wreckoning trailer gameplay \"Runs like complete dogs**t,\" fans say \"we're so back\""
-  ],
-  "ts": 1797010753.0,
-  "tarih": "11.12.2026 21:07"
  }
 ]
