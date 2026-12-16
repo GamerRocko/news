@@ -1,5 +1,157 @@
 [
  {
+  "id": "f845f9937f8ed9ac7ed9850700076ed7",
+  "baslik_tr": "AMD Radeon ekran kartlarındaki vBIOS açıkları için bazı eski serilere güncelleme gelmeyecek",
+  "bd6": true,
+  "ozet": "AMD Radeon RX serisi ekran kartlarında tespit edilen bazı güvenlik açıkları, donanımsal kısıtlamalar nedeniyle RX 5000 ve RX 6000 serisi kartlar için düzeltilmeyecek. Şirket, bu eski serilerde ürün yazılımı güncelleme yeteneğinin bulunmadığını ve veri tablosu kopyalamak için yeterli SRAM olmadığını belirtti. Daha yeni RX 7000 serisi kullanıcıları ise firmware güncellemeleri veya üretici yazılımları aracılığıyla bu açıkları kapatabilecek.",
+  "link": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/38YqKkKHAmFZjatvidM5rD-1920-80.jpg",
+  "puan": 4.33,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/"
+  ],
+  "basliklar": [
+   "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it"
+  ],
+  "ts": 1797353147.0,
+  "tarih": "16.12.2026 09:06"
+ },
+ {
+  "id": "dcd625aec7cb0bce3ab28de25889a0d5",
+  "baslik_tr": "Kotor Remake geliştiricileri yapay zeka kullanmadıklarını açıkladı",
+  "bd6": true,
+  "ozet": "Saber stüdyosu, geliştirme aşamasındaki Kotor Remake projesinde hiçbir yapay zeka aracına yer vermediklerini belirtti. Eş yönetmen Ivan Zorkić, oyunun kodlama süreci dahil olmak üzere tamamen insan gücüyle geliştirildiğini vurguladı.",
+  "link": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/UgNdqrHHaQFpUomriSWTAN-1920-80.jpg",
+  "puan": 4.32,
+  "linkler": [
+   "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/"
+  ],
+  "basliklar": [
+   "KOTOR Remake devs say they aren't using AI, even for coding"
+  ],
+  "ts": 1797352896.0,
+  "tarih": "16.12.2026 09:06"
+ },
+ {
+  "id": "c3187e3d04ac597432b66cfea7722892",
+  "baslik_tr": "GTA 6 başarımı Microsoft tarafında yanlışlıkla hesap cezalarına yol açmaya devam ediyor",
+  "bd6": true,
+  "ozet": "Grand Theft Auto 6 oyunundaki bir başarım, Xbox platformunda otomatik moderasyon sistemlerinin yanlışlıkla hesapları cezalandırmasına sebep oluyor. Microsoft bir düzeltme yayınladığını açıklamasına rağmen, Tom Warren gibi bazı oyuncular aynı sorun yüzünden yeniden geçici yasaklama aldıklarını belirtti.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/QsQyQXtMitiDd7U2PF29sQ-1920-80.jpg",
+  "puan": 4.32,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/"
+  ],
+  "basliklar": [
+   "GTA 6 achievement seemingly still causing suspensions despite Xbox having \"issued a fix\" already"
+  ],
+  "ts": 1797352793.0,
+  "tarih": "16.12.2026 09:06"
+ },
+ {
+  "id": "4d18deb864180b73fc9415b1b2fcd7ed",
+  "baslik_tr": "Lenovo Legion Go 2 modelinin Intel Arc G3 Extreme işlemciyle geleceği iddia ediliyor",
+  "bd6": true,
+  "ozet": "Ortaya çıkan yeni bilgilere göre Lenovo, CES fuarında yeni el konsolu Legion Go 2'nin Intel işlemcili bir versiyonunu tanıtabilir. Cihazda AMD Ryzen yerine Intel Arc G3 Extreme yonga setinin kullanılacağı söyleniyor. Mevcut fiyatlar ve bileşen sıkıntıları göz önüne alındığında, bu yeni modelin selefinden daha ucuza çıkması beklenmiyor ve fiyatın 2000 doları aşabileceği tahmin ediliyor. Bu durum, taşınabilir oyun bilgisayarlarının giderek daha lüks bir niş pazara dönüşmesiyle ilgili soru işaretlerini beraberinde getiriyor.",
+  "link": "https://www.gamesradar.com/hardware/handhelds/rumors-point-towards-new-lenovo-legion-go-2-ditching-amd-for-the-intel-arc-g3-extreme-but-whos-it-actually-for/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/FCUDNAQzjDgcrr8cSsUnwT-1920-80.jpg",
+  "puan": 4.32,
+  "linkler": [
+   "https://www.gamesradar.com/hardware/handhelds/rumors-point-towards-new-lenovo-legion-go-2-ditching-amd-for-the-intel-arc-g3-extreme-but-whos-it-actually-for/"
+  ],
+  "basliklar": [
+   "Rumors point towards new Lenovo Legion Go 2 ditching AMD for the Intel Arc G3 Extreme, but who's it actually for?"
+  ],
+  "ts": 1797352733.0,
+  "tarih": "16.12.2026 09:06"
+ },
+ {
+  "id": "5787931771868e6f491b5eeb51487890",
+  "baslik_tr": "Nintendo, gelecek ay Metroid Ravenous için özel bir Nintendo Direct düzenleyecek",
+  "bd6": true,
+  "ozet": "Nintendo, önümüzdeki ay Metroid Ravenous oyununa özel bir Nintendo Direct yayını gerçekleştirecek. 7 Ocak tarihinde yayınlanacak olan 15 dakikalık sunumda, Samus'un yeni 2D macerasına dair yeni detaylar paylaşılacak. Switch 2 platformu için geliştirilen yapım, 28 Ocak'ta piyasaya çıkacak.",
+  "link": "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/09/09/f89c500c/MetroidRavenous_KeyArt_crop.jpg.webp",
+  "puan": 4.3,
+  "linkler": [
+   "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
+  ],
+  "basliklar": [
+   "Metroid Ravenous Gets Its Own Nintendo Direct Next Month"
+  ],
+  "ts": 1797352320.0,
+  "tarih": "16.12.2026 09:06"
+ },
+ {
+  "id": "3f27ea1c03e9951f9f624fc6dc86beaf",
+  "baslik_tr": "007 First Light 5 milyon satış rakamını geride bıraktı",
+  "bd6": true,
+  "ozet": "Hitman serisinin geliştiricisi IO Interactive, 2026 çıkışlı Bond aksiyon macera oyununun 5 milyondan fazla kopya sattığını duyurdu. Yılın Oyunu ödülüne aday gösterilen yapım için yeni indirilebilir içerikler de planlanıyor.",
+  "link": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt29dd4b5d48c1fd8d/6a197e638bc1ea7b224df755/Bond_Header.png?width=720&quality=80&disable=upscale",
+  "puan": 4.3,
+  "linkler": [
+   "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold"
+  ],
+  "basliklar": [
+   "007 First Light reaches over 5 million copies sold"
+  ],
+  "ts": 1797352260.0,
+  "tarih": "16.12.2026 09:07"
+ },
+ {
+  "id": "c372cafd5fa144680181196965a9af42",
+  "baslik_tr": "Vampire Survivors oyununa Terraria iş birliği ve esprili bir yol haritasıyla final güncellemesi geliyor",
+  "bd6": true,
+  "ozet": "Vampire Survivors geliştiricisi Poncle, Terraria temalı büyük bir indirilebilir içerik paketi ve esprili bir final yol haritası duyurdu. Şubat 2027'de çıkacak güncelleme; yeni karakterler, silahlar, müzikler ve boss savaşları içerecek. Stüdyo, topluluk şakalarına ayak uydurarak 2027 yılı sonuna kadar üç ek final güncellemesi daha planladığını açıkladı.",
+  "link": "https://www.gamesradar.com/games/roguelike/vampire-survivors-announces-final-update-a-terraria-expansion-so-expect-at-least-3-more-final-updates-ideally-by-the-end-of-2027/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/DTX4SEGyVnjj9qQBjzKuc3-1920-80.jpg",
+  "puan": 4.3,
+  "linkler": [
+   "https://www.gamesradar.com/games/roguelike/vampire-survivors-announces-final-update-a-terraria-expansion-so-expect-at-least-3-more-final-updates-ideally-by-the-end-of-2027/"
+  ],
+  "basliklar": [
+   "Vampire Survivors announces \"Final Update,\" a Terraria expansion – expect 3 more final updates"
+  ],
+  "ts": 1797352212.0,
+  "tarih": "16.12.2026 09:07"
+ },
+ {
+  "id": "dba835d7c8a389224c947c1b17a8de3e",
+  "baslik_tr": "Until Dawn 2, PS5 ve PS5 Pro'da grafik seçeneği sunmadan 30 FPS ile çalışacak",
+  "bd6": true,
+  "ozet": "PlayStation web sitesinde yayınlanan SSS bölümüne göre Until Dawn 2, tüm platformlarda 30 FPS hedefiyle geliyor ve hiçbir grafik modu seçeneği barındırmıyor. Firesprite geliştirici ekibi, doğrusal ve hikaye odakli yapısına rağmen oyunda performans yerine görsel kaliteye öncelik veriyor. PS5 Pro sürümünde Gelişmiş Işın İzleme ve PSSR teknolojileri yer alırken, temel sürüm ile Pro arasında aydınlatma, yansımalar ve doku çözünürlüğü gibi farklar bulunuyor. 28 Ocak 2027 tarihinde çıkış yapacak olan korku oyununun oyuncu kadrosunda Peter Stormare, Dacre Montgomery ve Neil Newbon gibi isimler yer alıyor.",
+  "link": "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/09/03/untildawnthumb-1788445875392.png",
+  "puan": 4.29,
+  "linkler": [
+   "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro"
+  ],
+  "basliklar": [
+   "Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro"
+  ],
+  "ts": 1797351832.0,
+  "tarih": "16.12.2026 09:07"
+ },
+ {
   "id": "6825e88dfa37f6843e5f2494e309f07b",
   "baslik_tr": "GTA 6 yıldızı Manni L. Perez'in geçmişteki diğer rolleri merak ediliyor",
   "bd6": true,
@@ -667,14 +819,21 @@
   "ozet": "Creative Assembly, strateji oyunu Total War: Warhammer 40,000 için hazırlanan Aeldari irkını ilk kez gösterdi. 2027 yılında çıkış yapacak yapımda Eldrad Ulthran ve Avatar of Khaine gibi ikonik birimler yer alırken, bu irkin geleceği önceden görme ve tuzak kurma gibi oynanış mekaniklerine sahip olduğu açıklandı.",
   "link": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/15/screenshot-2026-12-15-165512-1797355643396.png",
   "puan": 5.93,
   "linkler": [
-   "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal"
+   "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
+   "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/"
   ],
   "basliklar": [
-   "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal"
+   "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
+   "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka"
   ],
   "ts": 1797355895.0,
   "tarih": "15.12.2026 21:06"
@@ -4105,171 +4264,5 @@
   ],
   "ts": 1796957528.0,
   "tarih": "12.12.2026 11:06"
- },
- {
-  "id": "d6d9a252d47ff71f49c14d2554b3dc84",
-  "baslik_tr": "Hazelight stüdyosunun yeni co-op oyunu It Takes Another Two duyuruldu",
-  "bd6": true,
-  "ozet": "Hazelight kurucusu Josef Fares, the Game Awards 2026 sahnesinde It Takes Two oyununun devamı niteliğindeki It Takes Another Two'yu duyurdu. 2028 yılında çıkış yapacak yapımda Cody, kızı Rose ile birlikte oyuncak bebek formunda macera atılacak. Oyun PlayStation 5, Xbox Series X|S, Nintendo Switch 2 ve PC platformları için piyasaya sürülecek.",
-  "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/hazelight-announces-co-op-sequel-it-takes-another-two-for-2028",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/e30ccb4c/itt_01.jpg.webp",
-  "puan": 3.0,
-  "linkler": [
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/hazelight-announces-co-op-sequel-it-takes-another-two-for-2028"
-  ],
-  "basliklar": [
-   "Co-Op Sequel It Takes Another Two Aims For 2028"
-  ],
-  "ts": 1796957400.0,
-  "tarih": "12.12.2026 11:06"
- },
- {
-  "id": "9a1bf1d747ead9c6865a2ac836c0045c",
-  "baslik_tr": "The Simpsons: Hit & Run remaster sürümü duyuruldu ve yaz 2027 tarihinde geliyor",
-  "bd6": true,
-  "ozet": "Activision, The Game Awards töreninde The Simpsons: Hit & Run oyununun remaster sürümünün iptal edilmediğini ve geliştirme aşamasında olduğunu açıkladı. Beenox stüdyosu tarafından geliştirilen yapım, PC ve diğer platformlar için yaz 2027'de çıkış yapacak. Stüdyo daha önce Crash Team Racing Nitro-Fueled üzerinde de çalışmıştı. Activision, oyun hakkında yeni detayların 19 Nisan 2027 tarihinde paylaşılacağını belirtti.",
-  "link": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/3fNw4u5BhmPo4vVQ6WNMA3-1920-80.jpg",
-  "puan": 3.0,
-  "linkler": [
-   "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027"
-  ],
-  "basliklar": [
-   "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
-   "The Simpsons: Hit & Run Remaster Arrives Summer 2027"
-  ],
-  "ts": 1796956332.0,
-  "tarih": "12.12.2026 11:06"
- },
- {
-  "id": "3fe3971c772a89f730461261687995e9",
-  "baslik_tr": "From Software yapımı the Duskbloods için mart ayı duyuruldu",
-  "bd6": true,
-  "ozet": "From Software ekibinin Switch 2 platformuna özel çok oyunculu yapımı the Duskbloods için yeni bir fragman yayınlandı ve oyunun çıkış tarihi 18 Mart 2027 olarak açıklandı. Daha önce ekim ayında ertelenen ve kapalı ağ testi gerçekleştirilen battle royale türündeki bu yapımda, oyuncular Virtue adlı kaynağı toplamak için mücadele edecek. Savaş alanında tehlikeli bölüm sonu canavarları ve farklı yeteneklere sahip karakterler yer alacak.",
-  "link": "https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/997e0da2/duskbloods01.jpg.webp",
-  "puan": 3.0,
-  "linkler": [
-   "https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march"
-  ],
-  "basliklar": [
-   "The Duskbloods, From Software's Next Game, Comes Out In March"
-  ],
-  "ts": 1796955735.0,
-  "tarih": "12.12.2026 11:07"
- },
- {
-  "id": "bc3ef50ea439ab8f7b214526c9a49674",
-  "baslik_tr": "Maverick Games imzalı yarış oyunu Clutch mart 2027 tarihinde çıkış yapacak",
-  "bd6": true,
-  "ozet": "Maverick Games ve Focus Entertainment ortaklığıyla geliştirilen yarış macerası Clutch için çıkış tarihi duyuruldu. The Game Awards 2027 töreninde yeni fragmanı gösterilen oyun, oyuncuları gündüz profesyonel gece ise sokak yarışçısı ve kaçış sürücüsü rollerine sokacak. Çeşitli araç seçenekleri sunacak olan yapım, 8 Mart 2027 tarihinde PlayStation 5, Xbox Series X|S ve PC platformları için piyasaya sürülecek.",
-  "link": "https://gameinformer.com/the-game-awards-2026/2026/12/10/high-octane-racer-clutch-sets-its-sights-on-march-2027-release-date",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/10/fe8046ec/clutch02.jpg.webp",
-  "puan": 3.0,
-  "linkler": [
-   "https://gameinformer.com/the-game-awards-2026/2026/12/10/high-octane-racer-clutch-sets-its-sights-on-march-2027-release-date"
-  ],
-  "basliklar": [
-   "Clutch Sets Its Sights On a March 2027 Release"
-  ],
-  "ts": 1796955480.0,
-  "tarih": "12.12.2026 11:07"
- },
- {
-  "id": "dd3ed116e7e96f016163efc63bab906a",
-  "baslik_tr": "Resident Evil yönetmeni Shinji Mikami'nin yeni stüdyosu Unbound'dan Project Sanguis duyuruldu",
-  "bd6": true,
-  "ozet": "Resident Evil ve Resident Evil 4 oyunlarının yönetmeni Shinji Mikami, Tango Gameworks stüdyosundan ayrıldıktan sonra kurduğu yeni stüdyosu Unbound çatısı altında geliştirilen Project Sanguis adlı yeni oyununu duyurdu. Shift Up tarafından satın alınan Unbound stüdyosunda geliştirme aşamasının çok başında olan bu oyunun yanı sıra Codename Rein ve gelecek yıl PC, PS5, Switch 2 ile Xbox Series X/S platformlarına geleceği belirtilen Lufona: Lior's Nocture olmak üzere toplam üç yeni proje üzerinde çalışılıyor.",
-  "link": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/project-sanguis-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 3.0,
-  "linkler": [
-   "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis"
-  ],
-  "basliklar": [
-   "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio"
-  ],
-  "ts": 1796955130.0,
-  "tarih": "12.12.2026 11:07"
- },
- {
-  "id": "591619a54e3bc382cc6211db471c1828",
-  "baslik_tr": "Kült JRPG oyunu Tales of the Abyss yirminci yılında yeniden yapım sürümüyle geliyor",
-  "bd6": true,
-  "ozet": "Bandai Namco, The Game Awards töreninde Tales of the Abyss Reprise oyununu duyurdu. Orijinal yapımın modern bir yeniden yorumu olan bu sürüm 2027 yılında Steam platformu için çıkış yapacak. Duyuru fragmanında Luke fon Fabre ve Tear Grants karakterleri ile sevimli maskot Mieu göründü. Yapımcı firma, dinamik bir dövüş deneyimi sunacak gerçek zamanlı savaş sisteminin geri döneceğini açıkladı.",
-  "link": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/xH6w7AhnA9HAm92MxzKZYQ-1920-80.jpg",
-  "puan": 3.0,
-  "linkler": [
-   "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/"
-  ],
-  "basliklar": [
-   "One of the best Tales games ever is getting a remake 20 years later"
-  ],
-  "ts": 1796954959.0,
-  "tarih": "12.12.2026 11:07"
- },
- {
-  "id": "96ec36b0f4eafaca7493f44ac13793b1",
-  "baslik_tr": "Capcom, on yılın ardından serinin ilk oyunu olan yeni Dead Rising: Wreckoning'i duyurdu",
-  "bd6": true,
-  "ozet": "Capcom, The Game Awards töreninde on yıl sonra serinin ilk oyunu olacak Dead Rising: Wreckoning'i duyurdu. Frank West'in başrolde yer alacağı yapım, bir film stüdyosu arazisinde geçecek ve 2028 yılında piyasaya çıkacak. Çoklu platform desteğiyle geleceği doğrulanan oyunun Steam sayfası henüz açılmadı.",
-  "link": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/L869wEdmFp9RFihj8rwbv6-1920-80.png",
-  "puan": 3.0,
-  "linkler": [
-   "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
-   "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028"
-  ],
-  "basliklar": [
-   "Capcom announces a new Dead Rising, the first in 10 years",
-   "Dead Rising Wreckoning gets surprise The Game Awards 2026 reveal, coming in 2028"
-  ],
-  "ts": 1796954685.0,
-  "tarih": "12.12.2026 11:08"
- },
- {
-  "id": "dbc47ec13b255a0be01818505c9c5ff6",
-  "baslik_tr": "Star Wars: Knights of the Old Republic Remake oyunundaki benzerlikler ve farklar",
-  "bd6": true,
-  "ozet": "Star Wars: Knights of the Old Republic Remake için yayınlanan yeni fragman, oyunun orijinal yapımdan hem benzer yönlerini hem de önemli farklarını gözler önüne serdi. Geliştirici Saber Interactive, yoldaş seslendirmeleri için orijinal kadronun büyük kısmıyla anlaştı. Orijinal yapımda sessiz olan ana karakterin artık seslendirileceği ve bu rolü Ben Starr ile Alix Wilton Regan'ın üstleneceği açıklandı. Savaş sistemi daha aksiyon odaklı bir yapıya evrilirken, ikonik sahneler ve sinematikler yeni teknolojilerle baştan tasarlandı.",
-  "link": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg",
-  "puan": 4.01,
-  "linkler": [
-   "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far"
-  ],
-  "basliklar": [
-   "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far"
-  ],
-  "ts": 1796998115.0,
-  "tarih": "12.12.2026 09:06"
  }
 ]
