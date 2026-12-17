@@ -1,5 +1,24 @@
 [
  {
+  "id": "14f2f616ec0fcd3c232959bdc6582fd5",
+  "baslik_tr": "Vampire Survivors oyununun Final Update isimli yeni paketi ve 2027 planları açıklandı",
+  "bd6": true,
+  "ozet": "Vampire Survivors geliştiricisi poncle, şubat ayında çıkacak olan Final Update adlı genişleme paketini duyurdu. Terraria ile iş birliği içeren bu paket; seksen yeni silah, otuzdan fazla oynanabilir karakter ve birçok yenilik getiriyor. Ayrıca yapımcı, şubat sonrasında da oyuna içerik gelmeye devam edeceğini ve 2027 yılı boyunca üç yama planlandığını belirtti. Bunun yanı sıra resmi mod desteği üzerinde çalışan özel bir ekibin kurulduğu da açıklandı.",
+  "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.96,
+  "linkler": [
+   "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details"
+  ],
+  "basliklar": [
+   "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027"
+  ],
+  "ts": 1797500910.0,
+  "tarih": "17.12.2026 13:06"
+ },
+ {
   "id": "465b114bc537d719810d955b81241910",
   "baslik_tr": "Exodus oyununun istek listesi sayısı bir milyonu aştı",
   "bd6": true,
@@ -141,14 +160,21 @@
   "ozet": "Halo Studios yöneticisi Pierre Hintze stüdyodan ayrıldı. Microsoft, seri için önemli değişiklikler yaparken, Hintze'nin yerine Damon Conn ve Angela Hession getirildi. Hintze'nin ayrılış sebebi henüz açıklanmadı.",
   "link": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesIndustry.biz",
+    "link": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/09/25/halooo-1790360640056.jpeg",
   "puan": 5.68,
   "linkler": [
-   "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups"
+   "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+   "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads"
   ],
   "basliklar": [
-   "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups"
+   "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
+   "Pierre Hintze exits Halo Studios, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads"
   ],
   "ts": 1797460087.0,
   "tarih": "17.12.2026 04:01"
@@ -3390,7 +3416,8 @@
    "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
    "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
    "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-   "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\""
+   "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+   "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\""
   ],
   "ts": 1797285613.0,
   "tarih": "15.12.2026 01:06"
@@ -4390,24 +4417,5 @@
   ],
   "ts": 1797256800.0,
   "tarih": "14.12.2026 17:06"
- },
- {
-  "id": "4ce9274755629dab618d36011b7963cc",
-  "baslik_tr": "Yeni Zelda temali Switch 2 kontrolcüsü stoklarda kalmadı",
-  "bd6": true,
-  "ozet": "Hori markasının Nintendo Switch 2 için piyasaya sürdüğü resmi lisanslı Zelda temalı Horipad Turbo kontrolcüsü kısa sürede tükendi. Beyaz ve altın renkli bu özel gamepad şimdiden stok sorunu yaşatırken, e-ticaret sitelerinde yüksek fiyatlarla yeniden satışa çıkarılıyor.",
-  "link": "https://www.gamesradar.com/hardware/gaming-controllers/its-not-just-the-anniversary-edition-this-wireless-zelda-switch-2-controller-just-launched-today-and-is-already-out-of-stock/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/opXoKBkAoVi8DXi3N9Tz3P-1920-80.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.gamesradar.com/hardware/gaming-controllers/its-not-just-the-anniversary-edition-this-wireless-zelda-switch-2-controller-just-launched-today-and-is-already-out-of-stock/"
-  ],
-  "basliklar": [
-   "It's not just the anniversary edition, this new Zelda Switch 2 controller is already out of stock"
-  ],
-  "ts": 1797254355.0,
-  "tarih": "14.12.2026 17:07"
  }
 ]
