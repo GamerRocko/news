@@ -1,5 +1,24 @@
 [
  {
+  "id": "465b114bc537d719810d955b81241910",
+  "baslik_tr": "Exodus oyununun istek listesi sayısı bir milyonu aştı",
+  "bd6": true,
+  "ozet": "Archetype Entertainment geliştiriciliğindeki yeni rol yapma oyunu Exodus, çıkışına aylar kala bir milyon istek listesi ve 650 bin demo indirme sayısına ulaştı. Geliştirici ekip, oyuncu geri bildirimlerini değerlendirdiklerini ve oyunun 7 Nisan 2027 tarihindeki çıkışına kadar bu geri bildirimleri dikkate alacaklarını belirtti. Bu dönüm noktası sayesinde oyuncular için oyun içi kıyafet paketleri de açıldı.",
+  "link": "https://www.gamesradar.com/games/rpg/mass-effect-veterans-promise-not-to-forget-the-feedback-as-new-rpg-exodus-hits-1-million-wishlists-following-its-free-demo/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Wsdx9uNDJsCcHCS6yfzTrZ-1920-80.jpg",
+  "puan": 4.3,
+  "linkler": [
+   "https://www.gamesradar.com/games/rpg/mass-effect-veterans-promise-not-to-forget-the-feedback-as-new-rpg-exodus-hits-1-million-wishlists-following-its-free-demo/"
+  ],
+  "basliklar": [
+   "Mass Effect veterans promise not to forget the feedback as new RPG Exodus hits 1 million wishlists"
+  ],
+  "ts": 1797424154.0,
+  "tarih": "17.12.2026 05:06"
+ },
+ {
   "id": "90999a330be4a392ea37073998d39a45",
   "baslik_tr": "Mega Man: Dual Override oyununun çıkış tarihi açıklandı",
   "bd6": true,
@@ -51,14 +70,21 @@
   "ozet": "Blizzard, World of_Warcraft_Forever oyununun yeni acilan baskinlarindaki dusmanlarin can ve hasar degerlerini dusurerek zorlugu hafifletiyor. Oyuncularin baskinlarda cok fazla sarf malzemesi tuketmesi ve bunun yuksek maliyetler yaratmasi toplulukta tepki cekmisti. Gelistirici ekip bu sorunun farkinda oldugunu belirtirken, gelecek ay yayinlanacak podcast bolumunde konu hakkinda daha fazla ayrinti paylasacaklarini acikladi.",
   "link": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/09/15/wowoo-1789495563832.png",
   "puan": 5.79,
   "linkler": [
-   "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs"
+   "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+   "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/"
   ],
   "basliklar": [
-   "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs"
+   "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+   "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments"
   ],
   "ts": 1797463121.0,
   "tarih": "17.12.2026 04:00"
@@ -89,14 +115,21 @@
   "ozet": "Path of Exile 2, Steam üzerinde büyük bir oyuncu sayısına ulaşarak başarılı bir çıkış yaptı. Geliştirici Grinding Gear Games, oyuncu geri bildirimleri doğrultusunda oyuna kapsamlı düzenlemeler getirmeye hazırlanıyor. Özellikle zayıf bulunan Shadow ve Duelist sınıfları güçlendirilirken, çıkışta devre dışı bırakılan bazı benzersiz eşyalar ve son oyun haritaları bu hafta tekrar eklenecek. Stüdyo, oyuncuların geri bildirimlerine hızlı şekilde yanıt vererek oyunun eksik yönlerini gidermeye devam ediyor.",
   "link": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/11/06/paththumb-1794004255776.png",
   "puan": 5.7,
   "linkler": [
-   "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes"
+   "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+   "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
   ],
   "basliklar": [
-   "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes"
+   "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+   "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'"
   ],
   "ts": 1797460459.0,
   "tarih": "17.12.2026 04:01"
@@ -306,7 +339,8 @@
    "https://www.gamesradar.com/games/rpg/blood-of-dawnwalker-director-says-the-key-to-making-vampire-games-that-dont-suck-is-to-not-go-too-much-into-the-darkness-many-players-are-afraid-of-the-horrors/"
   ],
   "basliklar": [
-   "Ex-CDPR lead hopes \"there's space\" in the RPG genre for The Witcher 4 and The Blood of Dawnwalker 2"
+   "Ex-CDPR lead hopes \"there's space\" in the RPG genre for The Witcher 4 and The Blood of Dawnwalker 2",
+   "Blood of Dawnwalker director says it's crucial \"to not go too much into the darkness\""
   ],
   "ts": 1797451257.0,
   "tarih": "16.12.2026 23:06"
@@ -4374,25 +4408,6 @@
    "It's not just the anniversary edition, this new Zelda Switch 2 controller is already out of stock"
   ],
   "ts": 1797254355.0,
-  "tarih": "14.12.2026 17:07"
- },
- {
-  "id": "e7714d408da33be06ce1d57798c497a6",
-  "baslik_tr": "PC oyuncuları için bu hafta çıkan yeni oyunlar listelendi",
-  "bd6": true,
-  "ozet": "Bu hafta PC platformu için çıkış yapan dikkat çekici yeni oyunlar arasında Crawlers, Maybe... I'll Go to the Beach, For Good Measure, Just Fly, Mingle, Retro Rail: Japan!, Defilade, Island Miner ve yenilenmiş sürümüyle Sanitarium yer alıyor.",
-  "link": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/retro-rail-japan-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.89,
-  "linkler": [
-   "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train"
-  ],
-  "basliklar": [
-   "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train"
-  ],
-  "ts": 1797254040.0,
   "tarih": "14.12.2026 17:07"
  }
 ]
