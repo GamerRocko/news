@@ -1,5 +1,24 @@
 [
  {
+  "id": "bccf754464ffbf6230298b94460b1a6f",
+  "baslik_tr": "Dave the Diver oyunu için resmi mod desteği 2027 yılında geliyor",
+  "bd6": true,
+  "ozet": "Mintrocket geliştirme ekibi, CurseForge ortaklığıyla Dave the Diver için resmi mod desteğinin 2027 yılının başlarında geleceğini açıkladı. Oyuncular yeni kaplamalar, mini oyunlar ve su altı biyomları oluşturabilecek. Öte yandan, lisans sürelerinin dolması nedeniyle Like a Dragon ve Godzilla ek paketleri bu ayın sonundan itibaren satıştan kaldırılacak.",
+  "link": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Dave-the-Diver-(Godzilla).png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month"
+  ],
+  "basliklar": [
+   "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month"
+  ],
+  "ts": 1797580860.0,
+  "tarih": "18.12.2026 11:06"
+ },
+ {
   "id": "b3a841e18ceac3c38c471c08484d98f4",
   "baslik_tr": "The Witcher 4 yönetmeni Sebastian Kalemba, oyunun The Witcher 3'ün çoklu sonlarını göz ardı etmeyeceğini belirtti",
   "bd6": true,
@@ -4322,31 +4341,5 @@
   ],
   "ts": 1797344239.0,
   "tarih": "15.12.2026 19:11"
- },
- {
-  "id": "29bc45df311f567b71747d6d09320f26",
-  "baslik_tr": "Saros oyuncusu Rahul Kohli toksik hayranlar yüzünden yeni oyun projelerinde yer almak istemiyor",
-  "bd6": true,
-  "ozet": "Saros oyununda rol alan Rahul Kohli, oyuncu topluluğundaki toksik tavırlar ve azınlık ile kadınlara yönelik tepkiler nedeniyle bir daha video oyunu sektöründe çalışmak istemediğini açıkladı. Polygon'a konuşan oyuncu, topluluğun bir savaş alanına döndüğünü ve varlıklarını kanıtlamak zorunda kalmanın eğlenceyi ortadan kaldırdığını belirtti. Saros sonrasında duyurulmamış başka bir projede de yer aldığını söyleyen Kohli, sektöre kapıları tamamen kapatmasa da şu an için geri dönmeye hevesli olmadığını ifade etti.",
-  "link": "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/qVahVPN3nESoUjKzSKCuoj-1920-80.jpg",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.pcgamer.com/gaming-industry/saros-actor-rahul-kohli-isnt-looking-for-another-videogame-role-after-toxic-fans-have-put-him-off-the-industry-i-dont-like-the-community/",
-   "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-"
-  ],
-  "basliklar": [
-   "Saros actor Rahul Kohli isn't looking for another videogame role after toxic fans have put him off the industry: 'I don't like the community'",
-   "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games"
-  ],
-  "ts": 1797343051.0,
-  "tarih": "15.12.2026 17:06"
  }
 ]
