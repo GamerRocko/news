@@ -1,5 +1,24 @@
 [
  {
+  "id": "75f72fc28e3dd91b62717c3bc93354d0",
+  "baslik_tr": "Call of Duty: Modern Warfare 4 bu hafta sonu ücretsiz oynanabilecek",
+  "bd6": true,
+  "ozet": "Activision tarafıdan yapılan duyuruya göre Call of Duty: Modern Warfare 4 bu hafta sonu boyunca ücretsiz olarak deneyimlenebilecek. Oyuncular 21 Aralık tarihine kadar seçili çok oyunculu oynatma listelerine, PvP ile PvE modlarını içeren DMZ moduna ve hikaye modunun ilk iki görevine erişim sağlayabilecek. Ayrıca deneme süresinin ardından tam sürümü satın almak isteyenler için indirimli fiyat seçenekleri sunuluyor.",
+  "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz"
+  ],
+  "basliklar": [
+   "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
+  ],
+  "ts": 1797693650.0,
+  "tarih": "19.12.2026 19:06"
+ },
+ {
   "id": "f08b2a98e0a8b129fa72c45faef0976a",
   "baslik_tr": "Xbox oyunları Forza Horizon 6 ve Fable, PS5 platformunun en çok ön sipariş alan yapımları arasında yer alıyor",
   "bd6": true,
@@ -128,6 +147,10 @@
    {
     "ad": "GamesRadar",
     "link": "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/halo-movie-warcraft-show/"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
@@ -139,7 +162,8 @@
    "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
    "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
    "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/",
-   "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/"
+   "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
+   "https://www.polygon.com/halo-movie-warcraft-show/"
   ],
   "basliklar": [
    "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
@@ -148,7 +172,8 @@
    "Xbox partners with Skydance for Halo movie and Warcraft TV series",
    "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
    "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
-   "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers"
+   "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
+   "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance"
   ],
   "ts": 1797647134.0,
   "tarih": "19.12.2026 07:06"
@@ -4462,44 +4487,6 @@
    "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4"
   ],
   "ts": 1797421230.0,
-  "tarih": "16.12.2026 15:06"
- },
- {
-  "id": "ee51127b3417f80393b41973732bd63c",
-  "baslik_tr": "Capcom yapımı Pragmata satış rakamıyla yeni oyunların da başarılı olabileceğini kanıtladı",
-  "bd6": true,
-  "ozet": "Capcom şirketinin bilim kurgu nişancı oyunu Pragmata, 3 milyon satış rakamını geride bırakarak yeni fikirlerin de başarılı olabileceğini kanıtladı. 17 Nisan'da çıkan yapım, özellikle ilk üç ayda güçlü bir büyüme gösterdi. Zorlu bir geliştirme sürecinden geçen ve hack mekaniklerini silahlı çatışmayla birleştiren oyun, hem eleştirmenlerden olumlu yorumlar aldı hem de stüdyonun risk alarak yeni projeler üretebileceğini gösterdi. Capcom, Resident Evil ve Monster Hunter gibi devlerin yanında bu yapımı da seriye dönüştürebileceğinin sinyallerini verdi.",
-  "link": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/pragmata-sells-over-3-million-copies"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/action/pragmata-has-sold-3-million-copies-capcom-confirms-marking-an-incredible-turnaround-for-a-game-one-lead-admits-could-have-been-canceled/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/DxMSRZdDDPki4VkVe8oL3f-1920-80.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
-   "https://www.ign.com/articles/pragmata-sells-over-3-million-copies",
-   "https://www.gamesradar.com/games/action/pragmata-has-sold-3-million-copies-capcom-confirms-marking-an-incredible-turnaround-for-a-game-one-lead-admits-could-have-been-canceled/",
-   "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom"
-  ],
-  "basliklar": [
-   "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
-   "Pragmata Sells Over 3 Million Copies, Outselling Capcom's Own Onimusha: Way of the Sword",
-   "Pragmata has sold 3 million copies, Capcom confirms",
-   "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak"
-  ],
-  "ts": 1797421126.0,
   "tarih": "16.12.2026 15:06"
  }
 ]
