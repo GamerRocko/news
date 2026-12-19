@@ -1,5 +1,24 @@
 [
  {
+  "id": "30501f374762908944d70535177b9ddb",
+  "baslik_tr": "Xbox ve Skydance ortaklığıyla Halo filmi ve Warcraft dizisi geliyor",
+  "bd6": true,
+  "ozet": "Xbox ve Skydance, popüler video oyunları Halo için bir film ve Warcraft için bir dizi projesi üzerinde birlikte çalışacaklarını duyurdu. Daha önce Minecraft ve Call of Duty projelerinde de ortaklık yapan iki şirket, bu yeni uyarlamalarla serilerin zengin evrenini izleyicilerle buluşturmayı hedefliyor. Halo filmi için detaylar henüz netleşmezken, Warcraft dizisinin yapımcılığını Fallout dizisinin de arkasındaki Jonathan Nolan, Lisa Joy ve Athena Wickham üstlenecek.",
+  "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
+  "puan": 5.79,
+  "linkler": [
+   "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+  ],
+  "basliklar": [
+   "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance"
+  ],
+  "ts": 1797647134.0,
+  "tarih": "19.12.2026 07:06"
+ },
+ {
   "id": "fb092e4ceecb19dc1e882da9c313bfd2",
   "baslik_tr": "Nintendo, yeni The Legend of Zelda filmi için özel bir Direct duyurdu",
   "bd6": true,
@@ -4428,25 +4447,6 @@
    "GTA 6 receives eight nominations across six categories for New York Game Awards 2027"
   ],
   "ts": 1797412670.0,
-  "tarih": "16.12.2026 13:06"
- },
- {
-  "id": "f1bc112cdb5f529b1632811f1b294c1d",
-  "baslik_tr": "Armored Core 6 Fires of Rubicon oyuncu sayısı Steam platformunda arttı",
-  "bd6": true,
-  "ozet": "FromSoftware imzasını taşıyan Armored Core 6 Fires of Rubicon, yeni oyun duyurusu ve indirim kampanyası sayesinde Steam üzerindeki oyuncu sayısını katladı. Prisoner's Vigil duyurusuyla birlikte günlük aktif oyuncu sayısı ciddi bir artış yaşadı.",
-  "link": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.88,
-  "linkler": [
-   "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal"
-  ],
-  "basliklar": [
-   "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil"
-  ],
-  "ts": 1797412100.0,
   "tarih": "16.12.2026 13:06"
  }
 ]
