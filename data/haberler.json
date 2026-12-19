@@ -1,19 +1,83 @@
 [
  {
+  "id": "a73103ea8ef9381759b0431f49dd24d5",
+  "baslik_tr": "2027 yılı Süper Bowl yayını için Star Wars temalı büyük planlar yapıldı",
+  "bd6": true,
+  "ozet": "Disney ve Lucasfilm, şubat ayında gerçekleştirilecek Super Bowl LXI için Star Wars temalı özel bir canlı animasyon yayını hazırlıyor. Sony’nin Beyond Sports teknolojisinin kullanılacağı bu yayında gerçek oyuncular animasyon karakterlere dönüştürülecek ve seriden tanınan karakterler kritik anlarda sahne alacak. C-3PO karakterini Anthony Daniels seslendirirken, yayın Disney Plus, Disney Channel ve Disney XD üzerinden izlenebilecek. Ayrıca 2027 yılında ilk film sinemalara dönecek, Star Wars: Starfighter vizyona girecek ve Star Wars Zero Company ile Star Wars: Galactic Racer oyunları oyuncularla buluşacak.",
+  "link": "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/msdstwa_ec052.jpg",
+  "puan": 5.96,
+  "linkler": [
+   "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/"
+  ],
+  "basliklar": [
+   "Star Wars Officially Has Big Super Bowl Plans for 2027"
+  ],
+  "ts": 1797716956.0,
+  "tarih": "20.12.2026 01:06"
+ },
+ {
+  "id": "e81d3e636471a5e392f4e9525f5b0881",
+  "baslik_tr": "Coinflict duyuruldu: paranın ve canın bir olduğu Roguelite RPG",
+  "bd6": true,
+  "ozet": "Pokemon serisinden esinlenen rekabetçi Roguelite RPG türündeki Coinflict duyuruldu. Oyunda paranın doğrudan can değerini temsil ettiği yapımda kartlar parti üyeleri olarak görev yapıyor. Saldırı anında coin bahisleri yapılarak yazı tura mekaniğiyle şans faktörü oyuna dahil ediliyor.",
+  "link": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/coinflict.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet"
+  ],
+  "basliklar": [
+   "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet"
+  ],
+  "ts": 1797715980.0,
+  "tarih": "20.12.2026 01:06"
+ },
+ {
+  "id": "6f48c515c5d87ced54468893c785ab57",
+  "baslik_tr": "Guild Wars 3 oyununun son oynanabilir ırkı Vahti duyuruldu",
+  "bd6": true,
+  "ozet": "ArenaNet geliştiricileri, Guild Wars 3 için hazırlanan son oynanabilir ırk olan Vahti türünü tanıttı. Biyolüminesans özellikleriyle dikkat çeken bu ırkın, serinin önceki oyunlarının çağlarından çok önce sona eren hüzünlü bir geçmişe sahip olduğu açıklandı. Oyunda yer alacak diğer ırklar arasında insanlar, asuralar ve kodanlar bulunuyor.",
+  "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
+  "puan": 5.76,
+  "linkler": [
+   "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/"
+  ],
+  "basliklar": [
+   "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'"
+  ],
+  "ts": 1797710956.0,
+  "tarih": "20.12.2026 01:06"
+ },
+ {
   "id": "47f5743793ec1beb228d0031afba095e",
   "baslik_tr": "Megabonk yapımcısı vedinad gizli kimliğini açıkladı",
   "bd6": true,
   "ozet": "Yaz aylarında büyük bir çıkış yakalayan bağımsız oyun Megabonk'un geliştiricisi vedinad gizli kimliğini duyurdu. Dört yıllık bir aranın ardından YouTube platformuna dönen Dani, yayınladığı yeni videoda vedinad olduğunu doğruladı. Sosyal medya popülaritesi olmadan başarılı olabileceğini kanıtlamak istediğini belirten geliştirici, oyunun geliştirme sürecini de paylaştı. Steam sayfasında geliştirici olarak adı eklenen Dani, oyuna çok oyunculu mod eklemeyi planlıyor.",
   "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
   "kaynak": "Polygon",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+   }
+  ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
   "puan": 5.95,
   "linkler": [
-   "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/"
+   "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+   "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
   ],
   "basliklar": [
-   "Megabonk Creator Finally Reveals Their Secret Identity"
+   "Megabonk Creator Finally Reveals Their Secret Identity",
+   "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev"
   ],
   "ts": 1797709289.0,
   "tarih": "19.12.2026 23:05"
@@ -4448,62 +4512,5 @@
   ],
   "ts": 1797429600.0,
   "tarih": "16.12.2026 17:06"
- },
- {
-  "id": "bcc65852caf5340fe9334d321d949207",
-  "baslik_tr": "Pocketpair stüdyosunun geliştirdiği Palworld için Side by Side güncellemesi çıktı",
-  "bd6": true,
-  "ozet": "Pocketpair stüdyosu, Palworld oyunu için uzun süredir beklenen büyük Side by Side güncellemesini yayınladı. Yeni güncelleme seviye sınırını artırmasa da kule patronlarını yoldaş edinme, yeni görevler, zorluk seviyeleri, kostümler ve temel yönetimini kolaylaştıran üretim kuyruğu gibi birçok yenilik getiriyor. Ayrıca keşif mekanikleri geliştirilirken AMD FSR ve Frame Generation desteği de oyuna eklendi.",
-  "link": "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld-treasure.png",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/"
-  ],
-  "basliklar": [
-   "Palworld’s Side By Side Update Officially Arrives With Big Changes"
-  ],
-  "ts": 1797429511.0,
-  "tarih": "16.12.2026 17:06"
- },
- {
-  "id": "bc23a64737086e6ef6ff82af8de51a97",
-  "baslik_tr": "Exodus demosunun geri bildirimleri geliştirme sürecine yön verecek",
-  "bd6": true,
-  "ozet": "Archetype Studios tarafından geliştirilen Exodus oyununun demosunu kısa sürede 650 bin kişi indirdi ve yapım ekibi, çıkış tarihine kalan son aylarda oyuncu geri bildirimlerini dikkate alacaklarını açıkladı. Oyunun istek listesindeki sayısı da 1 milyonu geride bıraktı. Ayrıca demo indiren tüm oyunculara çıkışta Jun Casual Outfit Bundle hediyesi verilecek. Exodus, 7 Nisan 2027 tarihinde oyuncularla buluşacak.",
-  "link": "https://www.ign.com/articles/exodus-dev-says-demo-feedback-will-inform-our-work-in-the-final-months-before-launch",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/16/ss-e931ee1f3e55d7d6968e164c8ebe2a77119d3517-1920x1080-1797427764880.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.ign.com/articles/exodus-dev-says-demo-feedback-will-inform-our-work-in-the-final-months-before-launch"
-  ],
-  "basliklar": [
-   "Exodus Dev Says Demo Feedback Will 'Inform Our Work' in the Final Months Before Launch"
-  ],
-  "ts": 1797427802.0,
-  "tarih": "16.12.2026 17:07"
- },
- {
-  "id": "5be4f285847ebc18cf72f41cc4a25900",
-  "baslik_tr": "Cyberpunk: Edgerunners yaratıcısı Studio Trigger ekibinin neden yeni projede yer almadığını açıkladı",
-  "bd6": true,
-  "ozet": "Yaratıcı Bartosz Sztybor, duyurulan Cyberpunk: Night City Stories animasyon antolojisinde Studio Trigger ekibinin neden yer almadığını açıkladı. Sztybor, stüdyonun yoğun olduğunu, farklı animasyon tarzlarını keşfetmek istediklerini ve başka stüdyolarla çalışmayı tercih ettiklerini belirtti.",
-  "link": "https://www.gamesradar.com/entertainment/anime-shows/cyberpunk-edgerunners-creator-explains-why-studio-trigger-didnt-work-on-cyberpunk-night-city-stories-they-probably-wont-do-anthologies-anymore/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/JwJA3P6u8Wu77WQsxTivTN-1920-80.png",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.gamesradar.com/entertainment/anime-shows/cyberpunk-edgerunners-creator-explains-why-studio-trigger-didnt-work-on-cyberpunk-night-city-stories-they-probably-wont-do-anthologies-anymore/"
-  ],
-  "basliklar": [
-   "Cyberpunk: Edgerunner creator explains why Studio Trigger didn't work on Cyberpunk: Night City Stories"
-  ],
-  "ts": 1797427800.0,
-  "tarih": "16.12.2026 17:07"
  }
 ]
