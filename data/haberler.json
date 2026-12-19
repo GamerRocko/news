@@ -1,5 +1,62 @@
 [
  {
+  "id": "f61ebadd2d1384f3693bdc4500ca302b",
+  "baslik_tr": "Resident Evil yapımcısı Shinji Mikami'nin Capcom'u GTA 3 için nasıl ikna ettiğini anlattı",
+  "bd6": true,
+  "ozet": "Resident Evil serisinin geliştiricisi Shinji Mikami, geçmişte yurt dışından getirdiği Grand Theft Auto 3 oyununa hayran kalarak Capcom yönetiminden oyunun Japonca yerelleştirmesini yapmasını istemişti. Mikami'nin bu çabası sonucunda oyun Capcom tarafından Japonya'ya getirildi ve bu süreç Japonya'daki video oyunu derecelendirme kuruluşu CERO'nun kurulmasında rol oynadı.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/"
+  ],
+  "basliklar": [
+   "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan"
+  ],
+  "ts": 1797699600.0,
+  "tarih": "19.12.2026 20:51"
+ },
+ {
+  "id": "c36baf1f7aa8c50bfa966f83b4a00721",
+  "baslik_tr": "BioShock remake oyununun istek listesi sayısı bir milyonu geçti",
+  "bd6": true,
+  "ozet": "Game Awards etkinliğinde duyurulan BioShock remake projesi, bir haftadan kısa sürede bir milyon istek listesini geride bıraktı. Certain Affinity tarafından geliştirilen yapım, 2028 yılının başlarında PC, PS5 ve Xbox Series X/S platformları için çıkış yapacak. Ayrıca Cloud Chamber stüdyosu adını Lightkeeper olarak değiştirirken, Rod Fergusson liderliğindeki ekip BioShock Memento Mori projesi üzerinde çalışıyor. Öte yandan BioShock: Legacy Collection güncellemesi de oyunculara sunuldu.",
+  "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+  ],
+  "basliklar": [
+   "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
+  ],
+  "ts": 1797697870.0,
+  "tarih": "19.12.2026 20:51"
+ },
+ {
+  "id": "c1b1c037ff8fb8c3c1b1cf4fd810e529",
+  "baslik_tr": "BioShock yaratıcısı Ken Levine, yeniden yapım sürecinde yer almıyor",
+  "bd6": true,
+  "ozet": "BioShock serisinin yaratıcısı Ken Levine, oyunun yeni yeniden yapım projesinde aktif olarak yer almadığını açıkladı. 2K ekibiyle sadece kısa bir görüşme gerçekleştirdiğini belirten Levine, projenin geliştirme sürecine anlamlı bir katkı sunmadığını ancak ortaya çıkan işi merakla beklediğini ifade etti. Ayrıca deneyimli yapımcı, oyun sektörü genelindeki yeniden yapım projelerine ve oyuncular için sundukları alternatiflere dair düşüncelerini paylaştı.",
+  "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/17/ss-4ee0fb0453908893c1f21ef7b9a80b3d3b634e83-1920x1080-1797544456329.jpg",
+  "puan": 5.65,
+  "linkler": [
+   "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level"
+  ],
+  "basliklar": [
+   "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\""
+  ],
+  "ts": 1797692700.0,
+  "tarih": "19.12.2026 20:51"
+ },
+ {
   "id": "75f72fc28e3dd91b62717c3bc93354d0",
   "baslik_tr": "Call of Duty: Modern Warfare 4 bu hafta sonu ücretsiz oynanabilecek",
   "bd6": true,
@@ -544,14 +601,21 @@
   "ozet": "RGG Studio başkanı Masayoshi Yokoyama, katıldığı bir canlı yayın programında serinin artan kadın oyuncu kitlesini önemsemediğini belirten tartışmalı açıklamalarda bulundu. Yokoyama, erkek oyuncular oynamaya devam ettiği sürece kadın hayranların ayrılmasında bir sakınca görmediğini ifade etti. Bu açıklamalar sosyal medyada büyük şaşkınlık ve tepkiyle karşılandı.",
   "link": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
   "kaynak": "Game Developer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/"
+   }
+  ],
   "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale",
   "puan": 5.39,
   "linkler": [
-   "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+   "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+   "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/"
   ],
   "basliklar": [
-   "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance"
+   "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
+   "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series"
   ],
   "ts": 1797612300.0,
   "tarih": "19.12.2026 00:36"
@@ -609,6 +673,10 @@
    {
     "ad": "PC Gamer",
     "link": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+   },
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still"
    }
   ],
   "gorsel": "https://kotaku.com/app/uploads/2024/08/08e8070f2ec503f6cfb5d117ba69b95e-1280x720.jpg",
@@ -616,13 +684,15 @@
   "linkler": [
    "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833",
    "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
-   "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+   "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+   "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still"
   ],
   "basliklar": [
    "Some People Tried To Create Steam Next Fest Replacement Events, But Valve Won’t Approve Them",
    "Valve Won’t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest",
    "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
-   "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place"
+   "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+   "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
   ],
   "ts": 1797622199.0,
   "tarih": "18.12.2026 22:58"
@@ -4428,65 +4498,5 @@
   ],
   "ts": 1797425340.0,
   "tarih": "16.12.2026 17:08"
- },
- {
-  "id": "15093f36eb9f5e1ee19a78397e39c91d",
-  "baslik_tr": "Grinding Gear stüdyosu Path of Exile 2 için yeni sınıf ve mod düzenlemeleri hazırlıyor",
-  "bd6": true,
-  "ozet": "Grinding Gear Games ekibi, Path of Exile 2 oyununun 1.0 sürümünün ardından Shadow ve Duelist sınıflarını güçlendirmek için güncellemeler hazırlıyor. Yapılan düzenlemeler arasında tuzak yeteneklerinin geliştirilmesi, Cyclone becerisinin güçlendirilmesi ve Conqueror's League modundaki zorlukların dengelenmesi yer alıyor.",
-  "link": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/path-of-exile-2-release-date.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.8,
-  "linkler": [
-   "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode"
-  ],
-  "basliklar": [
-   "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode"
-  ],
-  "ts": 1797424200.0,
-  "tarih": "16.12.2026 17:09"
- },
- {
-  "id": "1785bbed2a936191fb9fab9343489efe",
-  "baslik_tr": "Keychron Launcher web uygulamasından indirilen bazı araçların sahte olabileceği açıklandı",
-  "bd6": true,
-  "ozet": "Keychron, resmi Launcher web uygulaması üzerinden aralık ayında indirilen bazı araçların sahte olabileceği konusunda uyarıda bulundu. Şirket, kullanıcıların bu dosyaları kaldırmasını ve güncel sürümleri tekrar indirmesini tavsiye etti.",
-  "link": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/y5ad3Ft7Zi6Z9SdDH6d4Z-1920-80.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/"
-  ],
-  "basliklar": [
-   "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps"
-  ],
-  "ts": 1797421929.0,
-  "tarih": "16.12.2026 15:05"
- },
- {
-  "id": "2dc7241ee3accd11fccaf747fab20b65",
-  "baslik_tr": "CD Projekt Red ekibi GTA 6 ve The Witcher 4 hakkında konuştu",
-  "bd6": true,
-  "ozet": "CD Projekt Red stüdyosu geliştiricileri, the Game Awards 2026 töreninde tek oyunculu yapımlara olan ilginin sürmesinden ve Grand Theft Auto 6 oyununun başarısından memnuniyet duyduklarını belirtti. Ekip, bu başarının kendilerine doğru yolda olduklarını gösterdiğini ve The Witcher 4 projesine odaklanmalarını sağladığını ifade etti.",
-  "link": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.95,
-  "linkler": [
-   "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-   "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters"
-  ],
-  "basliklar": [
-   "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-   "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
-   "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4"
-  ],
-  "ts": 1797421230.0,
-  "tarih": "16.12.2026 15:06"
  }
 ]
