@@ -36,17 +36,23 @@
    {
     "ad": "Kotaku",
     "link": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879"
+   },
+   {
+    "ad": "GameSpot",
+    "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
   "puan": 5.79,
   "linkler": [
    "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-   "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879"
+   "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+   "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
   ],
   "basliklar": [
    "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-   "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way"
+   "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+   "New Halo Movie And Warcraft TV Series Announced By Skydance"
   ],
   "ts": 1797647134.0,
   "tarih": "19.12.2026 07:06"
@@ -542,6 +548,10 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vampire-party-poncle-steam.jpg",
@@ -551,14 +561,16 @@
    "https://www.eurogamer.net/vampire-survivors-party-game-free",
    "https://www.gamesradar.com/games/fighting/vampire-survivors-dev-shadow-drops-an-n64-style-party-game-thats-free-through-the-weekend/",
    "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
-   "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam"
+   "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+   "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/"
   ],
   "basliklar": [
    "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
    "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
    "Vampire Survivors dev shadow drops an N64-style party game that's free through the weekend",
    "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-   "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam"
+   "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
+   "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
   ],
   "ts": 1797619925.0,
   "tarih": "18.12.2026 22:59"
@@ -760,14 +772,21 @@
   "ozet": "Korku oyunu serisi Outlast, sinema beyazperdesine uyarlanıyor. Neon şirketi, yapımcı Roy Lee ve geliştirici Red Barrels ortaklığıyla hayata geçirilecek filmin senaryosunu serinin ana yazarı JT Petty kaleme alacak.",
   "link": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/outlast-movie-neon-jt-petty"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg",
   "puan": 5.87,
   "linkler": [
-   "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/"
+   "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+   "https://www.eurogamer.net/outlast-movie-neon-jt-petty"
   ],
   "basliklar": [
-   "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film"
+   "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+   "An Outlast movie is once again in the works"
   ],
   "ts": 1797613285.0,
   "tarih": "18.12.2026 21:07"
@@ -1552,6 +1571,10 @@
    {
     "ad": "Rock Paper Shotgun",
     "link": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
    }
   ],
   "gorsel": "https://gameinformer.com/s3/files/styles/body_default/public/2026/12/17/b807c1e9/Yokoyama.jpg.webp",
@@ -1560,13 +1583,15 @@
    "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-replaced-by-male-fans",
    "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
    "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
-   "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom"
+   "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+   "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
   ],
   "basliklar": [
    "RGG Studio Head Says It Would Be Fine If Female Fans Were Replaced By Male Fans",
    "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
    "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
-   "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom"
+   "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
+   "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
   ],
   "ts": 1797549720.0,
   "tarih": "18.12.2026 03:57"
