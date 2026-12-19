@@ -1,5 +1,24 @@
 [
  {
+  "id": "814a13333f6fbcc3eeb78616967a153c",
+  "baslik_tr": "Metal Gear Solid 1 oyunu hayran yapımı mod ile 60 FPS desteğine kavuştu",
+  "bd6": true,
+  "ozet": "Metal Gear Solid Master Collection Vol 1 sürümündeki Metal Gear Solid 1 için geliştirilen MGSM2Fix 4.0 modu, oyunun 60 kare hızında çalışmasını sağlıyor. Normalde 30 veya 25 FPS ile sınırlı olan yapım, yeni yama sayesinde oyunculara daha akıcı bir deneyim sunuyor. Mod ayrıca geniş ekran arayüz desteği ve çeşitli hata düzeltmeleri de getiriyor.",
+  "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/vo4xYWMcu8ucogLrMjRgan-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/"
+  ],
+  "basliklar": [
+   "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
+  ],
+  "ts": 1797703200.0,
+  "tarih": "19.12.2026 21:05"
+ },
+ {
   "id": "f61ebadd2d1384f3693bdc4500ca302b",
   "baslik_tr": "Resident Evil yapımcısı Shinji Mikami'nin Capcom'u GTA 3 için nasıl ikna ettiğini anlattı",
   "bd6": true,
@@ -139,14 +158,21 @@
   "ozet": "Popüler hayatta kalma simülasyonu Raft, çıkışının üzerinden dört yıl geçtikten sonra ilk büyük genişleme paketi Raft: The Deep'i duyurdu. Redbeet Interactive tarafından geliştirilen ek paket, oyuncuları kıyamet sonrası dünyada okyanus tabanına ve su altı tesislerine götürecek. Yeni fragmanla birlikte duyurulan DLC'nin 2027 yılının başlarında çıkması planlanıyor.",
   "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Rock Paper Shotgun",
+    "link": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
   "puan": 5.85,
   "linkler": [
-   "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/"
+   "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+   "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities"
   ],
   "basliklar": [
-   "Four years since it left early access, popular survival sim Raft is getting its first expansion"
+   "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+   "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities"
   ],
   "ts": 1797682601.0,
   "tarih": "19.12.2026 16:30"
@@ -4471,32 +4497,6 @@
    "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust"
   ],
   "ts": 1797426000.0,
-  "tarih": "16.12.2026 17:08"
- },
- {
-  "id": "82c9f29245c7aafd720b2fbad1aee236",
-  "baslik_tr": "The Witcher 4 geliştiricileri Iorveth karakterinin dönüşü için büyük bir sahneye ihtiyaç duyduklarını belirtti",
-  "bd6": true,
-  "ozet": "CD Projekt Red ekibi, The Witcher 4 ile geri dönecek olan Iorveth karakterini yeniden eklemek için sabırsızlandıklarını açıkladı. Geliştiriciler, karakterin potansiyelini tam anlamıyla yansıtabilmesi için daha büyük bir sahneye ihtiyaç duyduklarını ve bu fırsatın yeni oyunda doğduğunu ifade etti.",
-  "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-couldnt-wait-to-bring-red-flag-iorveth-out-of-witcher-2-retirement-but-he-needed-a-bigger-stage-to-shine-on-first/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/ytDcYy6drXpc6Qqw7i6oFn-1920-80.jpg",
-  "puan": 5.84,
-  "linkler": [
-   "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-couldnt-wait-to-bring-red-flag-iorveth-out-of-witcher-2-retirement-but-he-needed-a-bigger-stage-to-shine-on-first/",
-   "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/"
-  ],
-  "basliklar": [
-   "Witcher 4 devs couldn't wait to bring \"red flag\" Iorveth back, but \"needed a bigger stage\" first",
-   "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'"
-  ],
-  "ts": 1797425340.0,
   "tarih": "16.12.2026 17:08"
  }
 ]
