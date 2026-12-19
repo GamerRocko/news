@@ -1,5 +1,31 @@
 [
  {
+  "id": "165519a7a6d3acc46799b66b597dd3ff",
+  "baslik_tr": "Cyan Worlds eş kurucusu Rand Miller emekli oluyor",
+  "bd6": true,
+  "ozet": "Myst serisinin eş kurucusu Rand Miller, stüdyonun kuruluşundan 40 yıl sonra Cyan Worlds'ten emekli olmaya hazırlanıyor. Miller'ın son günü 1 Ocak 2027 olacak. Görevi devralacak isimlerden Hannah Gamiel yeni baş yönetici, Eric A. Anderson ise baş yaratıcı yönetmen olacak. Stüdyo bundan sonra tamamen Myst serisine odaklanacak.",
+  "link": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/myst-atrus.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 7.21,
+  "linkler": [
+   "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+   "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/"
+  ],
+  "basliklar": [
+   "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+   "Rand Miller, creator of Myst, is retiring from Cyan Worlds"
+  ],
+  "ts": 1797616060.0,
+  "tarih": "19.12.2026 11:05"
+ },
+ {
   "id": "30501f374762908944d70535177b9ddb",
   "baslik_tr": "Xbox ve Skydance ortaklığıyla Halo filmi ve Warcraft dizisi geliyor",
   "bd6": true,
@@ -4436,25 +4462,6 @@
    "Fire Emblem: Fortune’s Weave’s Second DLC Is Leaving Fans Disappointed"
   ],
   "ts": 1797413980.0,
-  "tarih": "16.12.2026 13:06"
- },
- {
-  "id": "bc3fcce9a2f00d5658a8761c6c708c53",
-  "baslik_tr": "New York Game Awards 2027 adayları açıklandı, GTA 6 sekiz dalda adaylık elde etti",
-  "bd6": true,
-  "ozet": "2027 New York Game Awards adayları açıklandı ve Rockstar Games imzalı Grand Theft Auto 6, altı farklı kategoride toplam sekiz adaylık aldı. Yılın Oyunu dahil olmak üzere senaryo, dünya tasarımı, müzik ve oyunculuk dallarında aday gösterilen yapımın yanı sıra Nintendo on iki adaylıkla en çok adaylık alan yayıncı oldu. Kazananlar 19 Ocak 2026 tarihinde Manhattan'daki SVA Theatre'da düzenlenecek törenle duyurulacak.",
-  "link": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/1a27e1f0ee666-screenshotUrl.jpeg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027"
-  ],
-  "basliklar": [
-   "GTA 6 receives eight nominations across six categories for New York Game Awards 2027"
-  ],
-  "ts": 1797412670.0,
   "tarih": "16.12.2026 13:06"
  }
 ]
