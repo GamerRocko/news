@@ -1,5 +1,24 @@
 [
  {
+  "id": "8be1c2db327281971b2f3bb4c3d18d10",
+  "baslik_tr": "Riftbound geliştiricileri ikinci yılda güç maliyetlerini ayarlayacak",
+  "bd6": true,
+  "ozet": "Riot Games tarafından hazırlanan Riftbound kart oyununun tasarımcıları, ilk yıldan çıkarılan dersler doğrultusunda gelecekteki setlerde güç maliyetlerini ve birim dengelerini değiştireceklerini açıkladı. Oyun tasarımcısı Paulo Vitor Damo da Rosa, özellikle birim kartlarının güç maliyetlerinin dengelenmesinde geçmişte bazı hatalar yapıldığını ve ikinci yılda bu durumun düzeltileceğini belirtti. Öte yandan metayı olumsuz etkileyen Riven ve Kennen gibi aşırı güçlü karakterler için kısa süre önce yasaklamalar getirilmişti. Serinin altıncı seti Legacy ise 29 Ocak 2027 tarihinde oyuncularla buluşacak.",
+  "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
+  "puan": 5.87,
+  "linkler": [
+   "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example"
+  ],
+  "basliklar": [
+   "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example"
+  ],
+  "ts": 1797729156.0,
+  "tarih": "20.12.2026 05:14"
+ },
+ {
   "id": "1c28bd60396aacc96090e2613d464b5c",
   "baslik_tr": "Vampire Survivors geliştiricisinden yeni parti oyunu Vampire Party çıktı",
   "bd6": true,
@@ -810,17 +829,23 @@
    {
     "ad": "GamesRadar",
     "link": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left"
    }
   ],
   "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale",
   "puan": 5.39,
   "linkler": [
    "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-   "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/"
+   "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+   "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left"
   ],
   "basliklar": [
    "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
-   "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series"
+   "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
+   "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left"
   ],
   "ts": 1797612300.0,
   "tarih": "19.12.2026 00:36"
@@ -4505,25 +4530,6 @@
    "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028"
   ],
   "ts": 1797436040.0,
-  "tarih": "16.12.2026 19:07"
- },
- {
-  "id": "0f4a643f82b8220c7cd0ae97645e82fa",
-  "baslik_tr": "Matthew Mercer, Warframe kadrosuna dahil olma sürecini anlattı",
-  "bd6": true,
-  "ozet": "Ünlü seslendirme sanatçısı Matthew Mercer, Warframe: Tau genişlemesinde canlandırdığı Brysko karakteriyle oyunun kadrosuna katıldı. Mercer, stüdyo direktörü Rebecca Ford ile uzun süredir devam eden etkinlik buluşmalarının ardından bu rol için bir araya geldiklerini belirtti. Karakterin Noir detektif temasından çok etkilendiğini söyleyen sanatçı, Digital Extremes ekibiyle çalışmanın ve oyunun köklü geçmişine dahil olmanın heyecan verici olduğunu ifade etti.",
-  "link": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/p3wSvbTG6GrZHFzmGs7Vvc-1920-80.png",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/"
-  ],
-  "basliklar": [
-   "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford"
-  ],
-  "ts": 1797435198.0,
   "tarih": "16.12.2026 19:07"
  }
 ]
