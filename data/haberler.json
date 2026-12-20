@@ -1,5 +1,62 @@
 [
  {
+  "id": "1c28bd60396aacc96090e2613d464b5c",
+  "baslik_tr": "Vampire Survivors geliştiricisinden yeni parti oyunu Vampire Party çıktı",
+  "bd6": true,
+  "ozet": "Vampire Survivors ekibi, serinin yeni yan oyunu Vampire Party'yi duyurdu ve yapım hafta sonu boyunca ücretsiz olarak oynanabilecek. Konami'nin PS1 dönemindeki Poy Poy oyunundan esinlenen bu yapımda, oyuncular dört kişiye kadar kaya, füze ve hatta birbirlerini fırlatarak mücadele ediyor. Antonio, Arca, Mortaccio ve Poe gibi tanınmış karakterlerin yer aldığı bu eğlenceli parti oyunu, ister tek başınıza CPU karakterlerine karşı ister arkadaşlarınızla oynanabiliyor.",
+  "link": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.6,
+  "linkler": [
+   "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of"
+  ],
+  "basliklar": [
+   "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
+  ],
+  "ts": 1797720900.0,
+  "tarih": "20.12.2026 05:06"
+ },
+ {
+  "id": "07ad5f467fdc518f03e007426821a46c",
+  "baslik_tr": "Persona 4 Revival oyununun sistem gereksinimleri açıklandı",
+  "bd6": true,
+  "ozet": "Persona 4 Revival oyununun Steam sayfasında sistem gereksinimleri paylaşıldı. PlayStation 2 dönemi yapımının yeniden yapımı olan oyun, serinin önceki oyunlarına kıyasla oldukça yüksek donanım gereksinimleri istiyor. 1080p çözünürlükte 60 FPS performans hedefleyen önerilen ayarlarda ekran kartı olarak güçlü modeller istenirken, minimum sistem gereksinimlerinde daha eski kartlar yer alıyor. Atlus imzalı yapımın 18 Şubat'ta çıkış yapması bekleniyor.",
+  "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
+  "puan": 5.57,
+  "linkler": [
+   "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/"
+  ],
+  "basliklar": [
+   "Persona 4 Revival's new graphics come with some beefy recommended hardware"
+  ],
+  "ts": 1797720102.0,
+  "tarih": "20.12.2026 05:06"
+ },
+ {
+  "id": "a2d8c479b2f37eacdc0319961abb9ba6",
+  "baslik_tr": "The Witcher 4 yönetmeni BioWare stüdyosunun kapanışından dolayı yas tuttuğunu belirtti",
+  "bd6": true,
+  "ozet": "The Witcher 4 oyununun yönetmeni Sebastian Kalemba, BioWare stüdyosunun kapanmasının hem kendisi hem de oyun sektörü için büyük bir kayıp olduğunu ifade ederek bu durumdan duyduğu üzüntüyü dile getirdi.",
+  "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
+  "puan": 5.57,
+  "linkler": [
+   "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/"
+  ],
+  "basliklar": [
+   "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'"
+  ],
+  "ts": 1797720077.0,
+  "tarih": "20.12.2026 05:06"
+ },
+ {
   "id": "a73103ea8ef9381759b0431f49dd24d5",
   "baslik_tr": "2027 yılı Süper Bowl yayını için Star Wars temalı büyük planlar yapıldı",
   "bd6": true,
@@ -165,14 +222,21 @@
   "ozet": "BioShock serisinin yaratıcısı Ken Levine, oyunun yeni yeniden yapım projesinde aktif olarak yer almadığını açıkladı. 2K ekibiyle sadece kısa bir görüşme gerçekleştirdiğini belirten Levine, projenin geliştirme sürecine anlamlı bir katkı sunmadığını ancak ortaya çıkan işi merakla beklediğini ifade etti. Ayrıca deneyimli yapımcı, oyun sektörü genelindeki yeniden yapım projelerine ve oyuncular için sundukları alternatiflere dair düşüncelerini paylaştı.",
   "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/17/ss-4ee0fb0453908893c1f21ef7b9a80b3d3b634e83-1920x1080-1797544456329.jpg",
   "puan": 5.65,
   "linkler": [
-   "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level"
+   "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+   "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
   ],
   "basliklar": [
-   "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\""
+   "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+   "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
   ],
   "ts": 1797692700.0,
   "tarih": "19.12.2026 20:51"
@@ -343,6 +407,10 @@
    {
     "ad": "Polygon",
     "link": "https://www.polygon.com/halo-movie-warcraft-show/"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
    }
   ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
@@ -355,7 +423,8 @@
    "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
    "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/",
    "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
-   "https://www.polygon.com/halo-movie-warcraft-show/"
+   "https://www.polygon.com/halo-movie-warcraft-show/",
+   "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
   ],
   "basliklar": [
    "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
@@ -365,7 +434,8 @@
    "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
    "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
    "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
-   "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance"
+   "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
+   "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead"
   ],
   "ts": 1797647134.0,
   "tarih": "19.12.2026 07:06"
@@ -4455,62 +4525,5 @@
   ],
   "ts": 1797435198.0,
   "tarih": "16.12.2026 19:07"
- },
- {
-  "id": "0589923c6b7fdb7f85427298a54aaea1",
-  "baslik_tr": "Steam Replay 2026 yayında: oyuncu istatistikleri açıklandı",
-  "bd6": true,
-  "ozet": "Valve, kullanıcıların 2026 yılındaki oyun alışkanlıklarını inceleyebileceği Steam Replay 2026 özetini erişime açtı. Bilgisayar istemcisi, mobil uygulama veya web sitesi üzerinden erişilebilen bu özet; oynanan oyun sayısını, kazanılan başarımları, kontrolcü ve klavye-fare kullanım oranlarını gösteriyor. Verilere göre Steam kullanıcıları 2026'da çıkan oyunlara zamanlarının yalnızca yüzde 10'unu harcarken, zamanın büyük kısmını daha eski yapımlara ayırdı.",
-  "link": "https://www.polygon.com/steam-replay-2026-games-summary-spotify-wrapped/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/polygon-steam-stock-art-bloom-v2.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.polygon.com/steam-replay-2026-games-summary-spotify-wrapped/"
-  ],
-  "basliklar": [
-   "Steam Replay 2026 Is Officially Live, and Here’s How to See Your Year in Games"
-  ],
-  "ts": 1797434210.0,
-  "tarih": "16.12.2026 19:07"
- },
- {
-  "id": "8a3b8aeb6c3868954cdd752d718d2919",
-  "baslik_tr": "Path of Exile 2 için yeni güncelleme yayınlandı, eşsiz eşyalar ve haritalar oyuna eklendi",
-  "bd6": true,
-  "ozet": "Grinding Gear Games, Path of Exile 2 için dengeleme çalışmaları ve yenilikler içeren bir açıklama yayınladı. Oyundaki zorlu görevler kolaylaştırılırken, Shadow ve The Duelist sınıflarında düzenlemeler yapıldı. Ayrıca daha önce devre dışı bırakılan beş eşsiz eşya, yeni son oyun haritaları ve sığınaklar oyuna geri eklendi.",
-  "link": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2-devs-fix-1-0-mission-that-was-just-too-hard-adjust-2-classes-restore-deactivated-uniques-and-more-in-massive-post-launch-update/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg",
-  "puan": 5.89,
-  "linkler": [
-   "https://www.gamesradar.com/games/action-rpg/path-of-exile-2-devs-fix-1-0-mission-that-was-just-too-hard-adjust-2-classes-restore-deactivated-uniques-and-more-in-massive-post-launch-update/"
-  ],
-  "basliklar": [
-   "Path of Exile 2 devs fix 1.0 mission that was “just too hard,” adjust 2 classes, and more"
-  ],
-  "ts": 1797433885.0,
-  "tarih": "16.12.2026 19:08"
- },
- {
-  "id": "c7eaae98931a19fbcea57c248032d484",
-  "baslik_tr": "Cranky Watermelon stüdyosu Xbox mağazasındaki Boomerang Fu oyununu kaldırdı",
-  "bd6": true,
-  "ozet": "Bağımsız stüdyo Cranky Watermelon, Microsoft ve Xbox markasını boykot etmek amacıyla ilk part parti oyunu Boomerang Fu'yu Xbox mağazasından kaldırdı. Stüdyo, BDS hareketine destek verdiğini ve diğer bağımsız geliştiricilerden ilham aldığını belirtti.",
-  "link": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Cranky-Watermelon.png?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games"
-  ],
-  "basliklar": [
-   "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games"
-  ],
-  "ts": 1797429600.0,
-  "tarih": "16.12.2026 17:06"
  }
 ]
