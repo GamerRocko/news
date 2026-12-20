@@ -1,5 +1,62 @@
 [
  {
+  "id": "11f016b079c5cf9f877917b6c583378e",
+  "baslik_tr": "CD Projekt Red geliştiricileri The Witcher 4 oyununda yan görevlere büyük odaklanacak",
+  "bd6": true,
+  "ozet": "CD Projekt Red ekibi, The Witcher 3 oyunundaki yan görevlerin büyük beğenisi sonrasında The Witcher 4 yapımında da aynı kalibrede yan görevlere odaklanmaya devam edecek. Anlatı tasarımcısı Philipp Weber, yan görevlerin ana hikayeye bağlı kalmadan korku, romantizm ve gerilim gibi farklı hikayeler anlatma özgürlüğü tanıdığını belirtti.",
+  "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-will-still-really-really-focus-on-why-people-love-the-rpg-series-side-quests-heres-a-horror-story-heres-a-romance-heres-a-thriller/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Kpvc4vXpxtSLgoC7baDrDH-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-will-still-really-really-focus-on-why-people-love-the-rpg-series-side-quests-heres-a-horror-story-heres-a-romance-heres-a-thriller/"
+  ],
+  "basliklar": [
+   "The Witcher 4 devs will \"still really, really focus on\" the RPG series' beloved side quests"
+  ],
+  "ts": 1797782336.0,
+  "tarih": "20.12.2026 19:06"
+ },
+ {
+  "id": "e453555216cb978560c4388fe96ca149",
+  "baslik_tr": "League of Legends oyununda Aram Mayhem modu rekor kırarak en popüler mod oldu",
+  "bd6": true,
+  "ozet": "Yıl sonu istatistik sitesi YearIn.LoL verilerine göre League of Legends oyununun Aram Mayhem modu, diğer tüm modları büyük bir farkla geride bırakarak en çok oynanan mod oldu. Küresel çapta yaklaşık 500 milyon kez oynanan mod, normal ARAM ve Summoner's Rift modlarını geride bıraktı. Ayrıca Caitlyn en çok tercih edilen şampiyon olurken, Rek'Sai en az seçilen şampiyon olarak kayıtlara geçti.",
+  "link": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
+  ],
+  "basliklar": [
+   "Dang, League of Legends players sure do love ARAM Mayehm"
+  ],
+  "ts": 1797778800.0,
+  "tarih": "20.12.2026 19:06"
+ },
+ {
+  "id": "884fef12054e9d4102a944cbdd1ae539",
+  "baslik_tr": "Command & Conquer serisinden esinlenen ücretsiz oyun Firestorm çıktı",
+  "bd6": true,
+  "ozet": "Command & Conquer: Renegade X geliştiricileri Totem Arts, Tiberian Sun oyunundan esinlenen Firestorm adlı ücretsiz FPS ve RTS karışımı yapımı oyuncularla buluşturdu. C&C evreninde geçen ve 48 kişiye kadar destekleyen bu yeni oyun, GDI ile NOD taraflarını büyük ölçekli savaşlarda karşı karşıya getiriyor. EA tarafından onaylanmayan ve lisans unsurları barındıran Firestorm, Steam yerine yalnızca Totem Arts web sitesindeki özel başlatıcı üzerinden indirilebiliyor.",
+  "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR-1920-80.png",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
+  ],
+  "basliklar": [
+   "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious"
+  ],
+  "ts": 1797776388.0,
+  "tarih": "20.12.2026 19:06"
+ },
+ {
   "id": "2b34d44978a2b1928f4b2709d954c1fc",
   "baslik_tr": "Tim Sweeney, Kotaku'nun yapay zeka tavsiyelerinin geliştiricileri felakete sürükleyeceğini söyledi",
   "bd6": true,
@@ -204,6 +261,10 @@
    {
     "ad": "PC Gamer",
     "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
@@ -211,12 +272,14 @@
   "linkler": [
    "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
    "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-   "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+   "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+   "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
   ],
   "basliklar": [
    "Megabonk Creator Finally Reveals Their Secret Identity",
    "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
-   "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
+   "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+   "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience"
   ],
   "ts": 1797709289.0,
   "tarih": "19.12.2026 23:05"
@@ -545,6 +608,10 @@
    {
     "ad": "GameSpot",
     "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
@@ -554,14 +621,16 @@
    "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week",
    "https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule",
    "https://www.gamesradar.com/entertainment/live-action-movies/the-legend-of-zelda-movie-nintendo-direct-set-for-next-week/",
-   "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
+   "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
+   "https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/"
   ],
   "basliklar": [
    "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
    "The First Footage Of Legend of Zelda Movie Will Premiere In A Nintendo Direct Next Week",
    "The Legend of Zelda Nintendo Direct Announced for Next Week, Giving First Look at the Live-Action Zelda Movie",
    "The Legend of Zelda movie Nintendo Direct set for next week, with the first trailer expected to be revealed",
-   "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week"
+   "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
+   "How to Watch The Legend of Zelda Movie Direct and What to Expect"
   ],
   "ts": 1797609410.0,
   "tarih": "19.12.2026 05:06"
@@ -4419,117 +4488,5 @@
   ],
   "ts": 1797441420.0,
   "tarih": "16.12.2026 21:07"
- },
- {
-  "id": "15ea0a84f3f8ac3c9e80a4f38cdd8321",
-  "baslik_tr": "Kotor Remake sızıntısı neredeyse yapımcının The Game Awards için para ödemesine yol açıyordu",
-  "bd6": true,
-  "ozet": "Star Wars: Knights of the Old Republic Remake fragmanının erken sızması, oyunun The Game Awards yayınından çıkarılması tehlikesini yarattı. İddialara göre sunucu Geoff Keighley, sızıntı nedeniyle fragmanı tamamen iptal etmeyi düşündü ve Saber Interactive stüdyosundan fragmanın gösterimde kalması için ücret talep etti. Bloomberg'e açıklama yapan CEO Matt Karch herhangi bir ödeme yapmadıklarını belirtti.",
-  "link": "https://www.gamesradar.com/games/rpg/kotor-remake-leak-reportedly-almost-led-to-its-developer-having-to-pay-a-fee-to-keep-the-star-wars-rpg-in-the-game-awards/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/GtHSCeqZQ34EDfa9i3sM8C-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamesradar.com/games/rpg/kotor-remake-leak-reportedly-almost-led-to-its-developer-having-to-pay-a-fee-to-keep-the-star-wars-rpg-in-the-game-awards/"
-  ],
-  "basliklar": [
-   "KOTOR Remake leak reportedly almost led to its dev having to pay to keep the RPG in The Game Awards"
-  ],
-  "ts": 1797440415.0,
-  "tarih": "16.12.2026 21:07"
- },
- {
-  "id": "f3bdd7da2e0fc55323993af87733b59c",
-  "baslik_tr": "Electronic Arts, Savvy Games Group ile birleşerek Savvy Entertainment şirketini kuruyor",
-  "bd6": true,
-  "ozet": "Electronic Arts, Suudi Arabistan Kamu Yatırım Fonu'na ait olan Savvy Games Group ile birleşme kararı aldı. Variety tarafından aktarılan bilgilere göre bu iki dev şirket Savvy Entertainment çatısı altında bir araya gelecek ve yeni yapının liderliğini EA CEO'su Andrew Wilson üstlenecek. Anlaşmanın yürürlüğe girmesi için resmi düzenleyici onaylarının alınması gerekiyor. Şirket portföylerinin bağımsız yaratıcı kimliklerini koruyacağı belirtilse de, anlaşmanın çalışanları ve gelecekteki projeleri nasıl etkileyeceği henüz bilinmiyor.",
-  "link": "https://gameinformer.com/2026/12/16/electronic-arts-will-merge-with-saudi-owned-savvy-games-group-to-form-savvy",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/"
-   },
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907"
-   },
-   {
-    "ad": "GamesIndustry.biz",
-    "link": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/"
-   },
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/ea-joins-pokemon-go-owner-in-new-saudi-arabian-games-company-led-by-andrew-wilson-after-usd55-billion-buyout/"
-   },
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
-   }
-  ],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2025/09/29/035ec311/ea-logo-black-white.jpg.webp",
-  "puan": 11.95,
-  "linkler": [
-   "https://gameinformer.com/2026/12/16/electronic-arts-will-merge-with-saudi-owned-savvy-games-group-to-form-savvy",
-   "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
-   "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907",
-   "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-   "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
-   "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
-   "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
-   "https://www.gamesradar.com/games/ea-joins-pokemon-go-owner-in-new-saudi-arabian-games-company-led-by-andrew-wilson-after-usd55-billion-buyout/",
-   "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
-   "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
-  ],
-  "basliklar": [
-   "Electronic Arts Will Merge With Saudi-Owned Savvy Games Group To Form Savvy Entertainment",
-   "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
-   "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
-   "Electronic Arts to become part of Savvy Entertainment",
-   "EA Merges With Pokémon Go Owner Savvy Games Group to Form Saudi Arabia Public Investment Fund Megacorp, Savvy Entertainment",
-   "Electronic Arts Enters New Era Under Savvy Entertainment",
-   "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
-   "EA joins Pokemon Go owner in new Saudi Arabian games company led by Andrew Wilson after $55b buyout",
-   "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
-   "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group"
-  ],
-  "ts": 1797435720.0,
-  "tarih": "16.12.2026 19:06"
- },
- {
-  "id": "8c261ad90ac7f3a0e752a2f473409992",
-  "baslik_tr": "Zelda ve Jak and Daxter esintili Demi and the_fractured dream şubat ayında çıkıyor",
-  "bd6": true,
-  "ozet": "Zelda ve Jak and_Daxter oyunlarından esinlenen Demi and the_Fractured Dream, 11 şubat tarihinde Steam üzerinden oyuncularla buluşacak. Yapım, zindanlar, bulmacalar ve platform öğelerini bir araya getirirken oyunculara PS2 dönemi hissi sunuyor.",
-  "link": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 6.0,
-  "linkler": [
-   "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising"
-  ],
-  "basliklar": [
-   "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising"
-  ],
-  "ts": 1797437050.0,
-  "tarih": "16.12.2026 19:06"
  }
 ]
