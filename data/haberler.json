@@ -1,5 +1,62 @@
 [
  {
+  "id": "d12a8cba4e660da7245c12cbd9bd26c7",
+  "baslik_tr": "The Witcher 4 yönetmeni sebaştian Kalemba, oyunun fragmanındaki Lynx Okulu ipuçlarını yakalamak için yirmi kez izlemek gerekeceğini söyledi",
+  "bd6": true,
+  "ozet": "The Witcher 4 oyununun yönetmeni Sebastian Kalemba, son yayınlanan fragmanda Lynx Okulu hakkında gizli ipuçları bulunduğunu belirtti. Kalemba, bu detayların fark edilmesi için fragmanın yirmi kez izlenmesi gerekebileceğini ifade etti.",
+  "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+  ],
+  "basliklar": [
+   "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice"
+  ],
+  "ts": 1797796776.0,
+  "tarih": "20.12.2026 23:05"
+ },
+ {
+  "id": "b53c0347166a7fcc724352c42c733d95",
+  "baslik_tr": "Final Fantasy 10 yapımcıları tek oyunculu RPG deneyiminin zirvesini hedeflemiş",
+  "bd6": true,
+  "ozet": "Yoshinori Kitase, sektörün çevrimiçi oyunlara yöneldiği dönemde Square Soft ekibinin Final Fantasy 10 ile tek oyunculu RPG deneyiminin zirvesini yaratmayı amaçladığını belirtti.",
+  "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-10-devs-aimed-to-create-the-culminations-of-the-single-player-rpg-experience-while-the-industry-believed-everything-is-going-to-be-online-from-here-on-out/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/y5zwukCe7nR6nV3X4ZZtcF-1920-80.jpg",
+  "puan": 5.84,
+  "linkler": [
+   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-10-devs-aimed-to-create-the-culminations-of-the-single-player-rpg-experience-while-the-industry-believed-everything-is-going-to-be-online-from-here-on-out/"
+  ],
+  "basliklar": [
+   "Final Fantasy 10 devs aimed to \"create the culminations of the single-player RPG experience\""
+  ],
+  "ts": 1797792635.0,
+  "tarih": "20.12.2026 23:06"
+ },
+ {
+  "id": "2fd9c3f59381e1c7f13b5473fb720df1",
+  "baslik_tr": "Star Wars: Knights of the Old Republic Remake, sadece ilk oyundan değil Kotor 2'den de ilham alıyor",
+  "bd6": true,
+  "ozet": "Saber Interactive geliştiricileri, Star Wars: Knights of the Old Republic Remake projesinde ilk RPG oyununun yanı sıra Kotor 2'den de ilham aldıklarını belirtti. Eş yönetmenler Ivan Zorkic ve Uros Banjesevic, hayran kitlesini ve orijinal yapımın etrafında gelişen evreni incelediklerini, Kotor 2'deki değişiklikleri ve bunların kendi sürümlerine nasıl uyarlanabileceğini değerlendirdiklerini ifade etti. Geliştirme sürecinin zorlu geçmesine rağmen oyun bu ayki the Game Awards 2026 etkinliğinde yeniden gösterilmişti.",
+  "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg",
+  "puan": 5.74,
+  "linkler": [
+   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/"
+  ],
+  "basliklar": [
+   "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG"
+  ],
+  "ts": 1797789768.0,
+  "tarih": "20.12.2026 23:06"
+ },
+ {
   "id": "e7ceacad2da1e9472f663bdeef434acb",
   "baslik_tr": "Steam'de 2026 yılındaki oynanma sürelerinin sadece yüzde onu yeni çıkan oyunlara gitti",
   "bd6": true,
@@ -4399,62 +4456,5 @@
   ],
   "ts": 1797438639.0,
   "tarih": "16.12.2026 21:17"
- },
- {
-  "id": "d1010afa1e2b00ee44c98f792cf310af",
-  "baslik_tr": "Yeni Nvidia Shield modeli yolda olabilir",
-  "bd6": true,
-  "ozet": "Android Open Source Project kodlarında ve GitHub üzerinde tespit edilen bazı ipuçları, yeni bir Nvidia Shield cihazının geliştirilmekte olabileceğini gösteriyor. Kodlarda darcy_nova adına rastlanırken, yeni cihazın 4 GB bellek ile gelebileceği ve Android 16 işletim sistemini kullanacağı belirtiliyor.",
-  "link": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/82YfSybWYwhPxQSN23VjUg-1920-80.jpg",
-  "puan": 5.74,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/"
-  ],
-  "basliklar": [
-   "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything"
-  ],
-  "ts": 1797437515.0,
-  "tarih": "16.12.2026 21:18"
- },
- {
-  "id": "3da7b58cdde5acc685cfb8bb3c4e6d8d",
-  "baslik_tr": "GTA 6 oynayışını kolaylaştıracak az bilinen bazı ipuçları",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 için hazırlanan yeni rehberde, oyuncuların işine yarayacak yirmi dörtten fazla pratik ipucu paylaşıldı. Vice City maceralarında soygunları hızlandırma, araçları elle itme, polisten saklanma ve hızlı silah değiştirme gibi detaylar öne çıkıyor.",
-  "link": "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/08/GTa-6-artwork-jason-lucia-1-1280x720.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942"
-  ],
-  "basliklar": [
-   "24 Advanced GTA 6 Tips You Probably Didn’t Know About"
-  ],
-  "ts": 1797444026.0,
-  "tarih": "16.12.2026 21:06"
- },
- {
-  "id": "bc302005769c02c14234c639c3fbb26d",
-  "baslik_tr": "Mass Effect: Priority Hagalaz masaüstü oyununda neden romantizm sisteminin yer almadığı açıklandı",
-  "bd6": true,
-  "ozet": "Mass Effect: Priority Hagalaz masa oyununun tasarımcıları Calvin Wong Tze Loon ve Eric M. Lang, oyuna bir romantizm sistemi eklemek istediklerini ancak BioWare şirketinin bu fikre karşı çıktığını belirtti. BioWare, serideki ilişkilerin tek bir görevde değil hikayenin tamamı boyunca geliştiğini savunarak bu sistemin kısa süreli masa oyunu deneyimine uygun olmayacağını ifade etti. Yaşadığı hayal kırıklığına rağmen tasarımcılar bu gerekçenin mantıklı olduğunu kabul ederek romantizm mekaniğini projeden çıkardı.",
-  "link": "https://www.gamesradar.com/games/quote-of-the-day-from-mass-effect-board-game-designer-im-going-to-ship-a-mass-effect-game-without-any-kissing-people-will-kill-me/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/agZ2zEwkACZKcD5TXWd6tP-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/quote-of-the-day-from-mass-effect-board-game-designer-im-going-to-ship-a-mass-effect-game-without-any-kissing-people-will-kill-me/"
-  ],
-  "basliklar": [
-   "Mass Effect board game designer: \"I’m going to ship a Mass Effect game without any kissing?\""
-  ],
-  "ts": 1797444000.0,
-  "tarih": "16.12.2026 21:06"
  }
 ]
