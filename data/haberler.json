@@ -1,5 +1,62 @@
 [
  {
+  "id": "e7ceacad2da1e9472f663bdeef434acb",
+  "baslik_tr": "Steam'de 2026 yılındaki oynanma sürelerinin sadece yüzde onu yeni çıkan oyunlara gitti",
+  "bd6": true,
+  "ozet": "Steam'in yayınladığı 2026 verilerine göre platformdaki toplam oynanma süresinin yalnızca yüzde onu bu yıl çıkan oyunlara ait oldu. Bu oran 2025'te yüzde on dörttü. Oyuncuların zamanının yüzde kırk ikisi bir ila yedi yıllık oyunlara, yüzde kırk altısı ise sekiz ve daha eski yapımlara gitti. Valve, 29 Aralık'ta daha detaylı verileri paylaşacak.",
+  "link": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.9,
+  "linkler": [
+   "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime"
+  ],
+  "basliklar": [
+   "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games"
+  ],
+  "ts": 1797787090.0,
+  "tarih": "20.12.2026 21:05"
+ },
+ {
+  "id": "9435c00e4236593d2565c6856a956d64",
+  "baslik_tr": "Eski Nintendo geliştiricileri, Ocarina of Time yeniden yapımının sektörde kaybedilenlerin kusursuz bir örneği olduğunu düşünüyor",
+  "bd6": true,
+  "ozet": "Eski Retro Studios geliştiricileri, The Legend of Zelda: Ocarina of Time oyununun Switch 2 yeniden yapımı üzerine konuştu. Jack Mathews ve Kynan Pearson, oyunun minimalist tasarımının ve her unsurun bir amaç taşımasının günümüz oyun sektöründe artık kaybolduğunu belirtti. Geliştiriciler, büyük ölçek odaklı yapımların ve psikolojik ödül döngülerinin oyun tasarımı anlayışına zarar verdiğini ifade etti.",
+  "link": "https://www.gamesradar.com/games/the-legend-of-zelda/former-metroid-prime-developers-think-zelda-ocarina-of-times-remake-is-a-perfect-example-of-what-has-been-lost-industry-wide/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/SiWgTCgqu39QeEQBQwy8Pj-1920-80.jpg",
+  "puan": 5.84,
+  "linkler": [
+   "https://www.gamesradar.com/games/the-legend-of-zelda/former-metroid-prime-developers-think-zelda-ocarina-of-times-remake-is-a-perfect-example-of-what-has-been-lost-industry-wide/"
+  ],
+  "basliklar": [
+   "Former Nintendo devs think Ocarina of Time remake \"is a perfect example of what has been lost\""
+  ],
+  "ts": 1797785443.0,
+  "tarih": "20.12.2026 21:06"
+ },
+ {
+  "id": "ba1d106173f7b168e8126e87fcdd2e53",
+  "baslik_tr": "Ken Levine: GTA 6 oyun sektörüne kıvılcım yaktı",
+  "bd6": true,
+  "ozet": "BioShock ve Judas yapımcısı Ken Levine, GTA 6 oyununun tüm sektöre bir kıvılcım yaktığını belirtti. Levine, Rockstar Games ekibinin büyük bütçelere ve risklere rağmen gerçekten yeni nesil hissettiren bir iş başardığını ve bu büyüklükteki bir ekibi yönetmenin ayrı bir beceri gerektirdiğini ifade etti. Öte yandan yeni oyunu Judas, 2027 yılında çıkış yapacak şekilde planlanıyor.",
+  "link": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg",
+  "puan": 5.62,
+  "linkler": [
+   "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine"
+  ],
+  "basliklar": [
+   "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine"
+  ],
+  "ts": 1797779100.0,
+  "tarih": "20.12.2026 21:06"
+ },
+ {
   "id": "0293cc4d93b35641c7f08cfff155b467",
   "baslik_tr": "Epic Games Store gizemli oyun kampanyasında bugün Graveyard Keeper ücretsiz oldu",
   "bd6": true,
@@ -4398,95 +4455,6 @@
    "Mass Effect board game designer: \"I’m going to ship a Mass Effect game without any kissing?\""
   ],
   "ts": 1797444000.0,
-  "tarih": "16.12.2026 21:06"
- },
- {
-  "id": "5f697da10ddf782970348e1521b35b60",
-  "baslik_tr": "Mass Effect oyuncusu serinin haklarının satın alınmasını ve ekibin geri dönmesini istiyor",
-  "bd6": true,
-  "ozet": "Mass Effect 3 oyununda Samantha Traynor karakterini seslendiren Alix Wilton Regan, BioWare stüdyosunun kapanmasının kendisini çok üzdüğünü belirtti. Oyuncu, birilerinin Mass Effect markasını satın almasını ve tüm ekibi yeniden bir araya getirmesini umduğunu ifade ederek, çağrı gelmesi durumunda hemen geri döneceklerini söyledi.",
-  "link": "https://www.gamesradar.com/games/mass-effect/mass-effect-actor-wants-someone-to-buy-the-ip-and-bring-the-og-cast-back-just-like-the-kotor-remake-we-would-all-step-back-in-a-heartbeat/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/vuVdC3v4yZuFejXoCUvyeE-1920-80.jpg",
-  "puan": 5.95,
-  "linkler": [
-   "https://www.gamesradar.com/games/mass-effect/mass-effect-actor-wants-someone-to-buy-the-ip-and-bring-the-og-cast-back-just-like-the-kotor-remake-we-would-all-step-back-in-a-heartbeat/"
-  ],
-  "basliklar": [
-   "Mass Effect actor wants \"someone to buy\" the IP and bring the cast back, just like the KOTOR Remake"
-  ],
-  "ts": 1797442820.0,
-  "tarih": "16.12.2026 21:06"
- },
- {
-  "id": "fb90830339e0e87340c0f8d964c31473",
-  "baslik_tr": "Blackbird Interactive çalışanları CWA Canada çatısı altında sendikalaştı",
-  "bd6": true,
-  "ozet": "Hardspace: Shipbreaker geliştiricisi Blackbird Interactive bünyesindeki 160'tan fazla çalışan, CWA Canada ile sendikalaşma karar aldı. Britanya Kolumbiyası, Ontario ve Quebec eyaletlerindeki personeli kapsayan bu süreçte çoğunluk desteği sağlandı. Şirket yönetimi ve sendika, olumlu bir çalışma ilişkisi kurmak üzere görüşmelere başladı.",
-  "link": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [
-   {
-    "ad": "Rock Paper Shotgun",
-    "link": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals"
-   },
-   {
-    "ad": "Game Developer",
-    "link": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/blackbird.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-   "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
-   "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
-  ],
-  "basliklar": [
-   "More than 160 Blackbird Interactive workers unionize with CWA Canada",
-   "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
-   "Blackbird Interactive unionizes with CWA Canada"
-  ],
-  "ts": 1797442630.0,
-  "tarih": "16.12.2026 21:06"
- },
- {
-  "id": "8ebe40c399cdb6cb7098a8b15212cade",
-  "baslik_tr": "Star Citizen yan oyunu Squadron 42 için nihayet çıkış tarihi açıklandı",
-  "bd6": true,
-  "ozet": "Yıllardır beklenen Star Citizen tek oyunculu yan oyunu Squadron 42, 30 Haziran 2027 tarihinde çıkış yapacak. Cloud Imperium Games tarafından duyurulan oyunun kadrosunda Mark Hamill, Gary Oldman, Henry Cavill ve Andy Serkis gibi çok sayıda ünlü isim yer alıyor. Yapım sürecindeki ertelenmeler ve tartışmalarla gündeme gelen oyun için yeni bir fragman da paylaşıldı.",
-  "link": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/squadron-42_BFBpAcF.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-   "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-   "https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/",
-   "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
-  ],
-  "basliklar": [
-   "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
-   "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-   "Star Citizen Spinoff Squadron 42 Officially Gets Release Date",
-   "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced"
-  ],
-  "ts": 1797442200.0,
   "tarih": "16.12.2026 21:06"
  }
 ]
