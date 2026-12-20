@@ -1,5 +1,24 @@
 [
  {
+  "id": "2b34d44978a2b1928f4b2709d954c1fc",
+  "baslik_tr": "Tim Sweeney, Kotaku'nun yapay zeka tavsiyelerinin geliştiricileri felakete sürükleyeceğini söyledi",
+  "bd6": true,
+  "ozet": "Epic Games CEO'su Tim Sweeney, Kotaku'nun oyun geliştiricilerine verdiği yapay zeka tavsiyelerinin onları felakete sürükleyeceğini belirtti. Sweeney, yapay zekanın yaratıcı ve üretkenlik faydalarını paylaşmak istediklerini ifade etti. Şirketin eski yöneticileri eleştirilere yanıt verirken, oyuncular ise Fortnite içinde yapay zeka kullanımına karşı çıkıyor.",
+  "link": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.98,
+  "linkler": [
+   "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq"
+  ],
+  "basliklar": [
+   "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
+  ],
+  "ts": 1797774970.0,
+  "tarih": "20.12.2026 17:06"
+ },
+ {
   "id": "1cf643dd5ea0b8ab87a881df4e0157d2",
   "baslik_tr": "Arrowhead, Helldivers 2 oyunundaki strateji sekmesi ve Hellpod yönlendirme sorunlarını şubat ayında çözecek",
   "bd6": true,
@@ -181,17 +200,23 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
   "puan": 5.95,
   "linkler": [
    "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-   "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+   "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+   "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
   ],
   "basliklar": [
    "Megabonk Creator Finally Reveals Their Secret Identity",
-   "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev"
+   "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+   "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
   ],
   "ts": 1797709289.0,
   "tarih": "19.12.2026 23:05"
@@ -665,14 +690,21 @@
   "ozet": "Sadece iki geliştirici tarafından hazırlanan ve ekim sonunda Steam'de oyuncularla buluşan rol yapma oyunu Queen's Domain, büyük bir satış başarısına ulaştı. Geliştirici Freshly Baked Games, oyunun resmi olarak 500.000 kopya sattığını duyurdu. PC Gamer tarafından 2026 yılının en iyi metroidvania oyunu seçilen yapım, tatil dönemi boyunca indirimli fiyatla satışta kalmaya devam ediyor.",
   "link": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/queens-domain-500000-copies-sold"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
   "puan": 5.26,
   "linkler": [
-   "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/"
+   "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+   "https://www.eurogamer.net/queens-domain-500000-copies-sold"
   ],
   "basliklar": [
-   "Queen's Domain, 2026's best metroidvania, has sold half a million copies"
+   "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+   "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
   ],
   "ts": 1797610317.0,
   "tarih": "19.12.2026 01:06"
@@ -4498,25 +4530,6 @@
    "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising"
   ],
   "ts": 1797437050.0,
-  "tarih": "16.12.2026 19:06"
- },
- {
-  "id": "4777039af471ddcc08ee77b16ee3cb21",
-  "baslik_tr": "Nightdive Studios tarafından geliştirilen Thief: The Dark Project Remastered oyuncuların beğenisini kazandı",
-  "bd6": true,
-  "ozet": "Nightdive Studios ekibi, gizlilik türünün klasik yapımlarından olan Thief: The Dark Project oyununu yenileyerek oyuncularla buluşturdu. Orijinal yapımı KEX Engine altyapısına taşıyan stüdyo; güncellenen animasyonlar, gelişmiş menüler ve mod desteği gibi yenilikler ekledi. Orijinal tasarımın büyük ölçüde korunduğu bu yenilenmiş sürüm, serinin hayranlarından ve eleştirmenlerden olumlu geri dönüşler alıyor.",
-  "link": "https://kotaku.com/thief-the-dark-project-remastered-looking-glass-nightdive-studios-2001009885",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/thief-remaster-1280x720.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://kotaku.com/thief-the-dark-project-remastered-looking-glass-nightdive-studios-2001009885"
-  ],
-  "basliklar": [
-   "Thief: The Dark Project Remastered Is Close To Perfect"
-  ],
-  "ts": 1797436840.0,
   "tarih": "16.12.2026 19:06"
  }
 ]
