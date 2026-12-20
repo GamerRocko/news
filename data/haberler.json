@@ -1,5 +1,24 @@
 [
  {
+  "id": "1cf643dd5ea0b8ab87a881df4e0157d2",
+  "baslik_tr": "Arrowhead, Helldivers 2 oyunundaki strateji sekmesi ve Hellpod yönlendirme sorunlarını şubat ayında çözecek",
+  "bd6": true,
+  "ozet": "Arrowhead, Helldivers 2 oyununda oyuncuları uzun süredir rahatsız eden strateji sekmesi ve Hellpod yönlendirme problemlerini gidermek için çalışmalara başladı. Yapımcı stüdyo, söz konusu sistemlerin oyunun büyümesiyle birlikte yetersiz kaldığını ve şubat ayında gelecek güncellemeyle bu mekaniklerin yeniden düzenleneceğini açıkladı.",
+  "link": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
+  "puan": 5.88,
+  "linkler": [
+   "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+  ],
+  "basliklar": [
+   "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
+  ],
+  "ts": 1797764968.0,
+  "tarih": "20.12.2026 15:06"
+ },
+ {
   "id": "67765d1aaabeef9c707e1c405baa0624",
   "baslik_tr": "Popüler Pokémon oyunu Pokémon Unite 2027 yılında kapanıyor",
   "bd6": true,
@@ -852,6 +871,10 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
    }
   ],
   "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blteea59a9ed415677f/6b25574b0f6dde296f47dc18/strangerthanheavensteam.jpg?width=720&quality=80&disable=upscale",
@@ -859,12 +882,14 @@
   "linkler": [
    "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
    "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
-   "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left"
+   "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+   "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans"
   ],
   "basliklar": [
    "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
    "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
-   "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left"
+   "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+   "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
   ],
   "ts": 1797612300.0,
   "tarih": "19.12.2026 00:36"
@@ -4492,25 +4517,6 @@
    "Thief: The Dark Project Remastered Is Close To Perfect"
   ],
   "ts": 1797436840.0,
-  "tarih": "16.12.2026 19:06"
- },
- {
-  "id": "3caacb957235ce15e0d2432bf0bc3c13",
-  "baslik_tr": "14 yıllık bekleyişin ardından Star Citizen geliştiricileri nihayet bir oyun çıkarıyor",
-  "bd6": true,
-  "ozet": "Star Citizen geliştiricisi Cloud Imperium Games, hikaye odaklı yan oyun Squadron 42'nin 30 Haziran 2027 tarihinde PC için çıkış yapacağını duyurdu. Mark Hamill, Gary Oldman ve Henry Cavill gibi ünlü isimlerin yer aldığı yapım, Wing Commander serisinin ruhani devamı niteliğini taşıyor.",
-  "link": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/montZ77Btm4tNsd3DhGUEh-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/"
-  ],
-  "basliklar": [
-   "After 14 years, Star Citizen devs are finally releasing a game"
-  ],
-  "ts": 1797436828.0,
   "tarih": "16.12.2026 19:06"
  }
 ]
