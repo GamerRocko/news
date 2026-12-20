@@ -1,5 +1,24 @@
 [
  {
+  "id": "67765d1aaabeef9c707e1c405baa0624",
+  "baslik_tr": "Popüler Pokémon oyunu Pokémon Unite 2027 yılında kapanıyor",
+  "bd6": true,
+  "ozet": "Beş yıldır yayında olan oynaması ücretsiz MOBA türündeki Pokémon Unite oyununun sunucuları 22 Mart 2027 tarihinde kalıcı olarak kapatılacak. Nintendo Switch, Android ve iOS platformlarında oynanabilen yapımın kapatılma nedeni açıklanmadı. Kararın ardından oyun içi elmas satışları durdurulurken kullanılmayan elmasların iade edileceği belirtildi. Ayrıca oyuncuların kapanış sonrasında istatistiklerini ve kilit açma işlemlerini görebilmeleri için yeni bir kütüphane özelliği sunulacak.",
+  "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.polygon.com/pokemon-unite-shutting-down-2027/"
+  ],
+  "basliklar": [
+   "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
+  ],
+  "ts": 1797732916.0,
+  "tarih": "20.12.2026 07:05"
+ },
+ {
   "id": "8be1c2db327281971b2f3bb4c3d18d10",
   "baslik_tr": "Riftbound geliştiricileri ikinci yılda güç maliyetlerini ayarlayacak",
   "bd6": true,
@@ -4493,43 +4512,5 @@
   ],
   "ts": 1797436828.0,
   "tarih": "16.12.2026 19:06"
- },
- {
-  "id": "e959ced46014f93607f347b9b46afdec",
-  "baslik_tr": "Pearl Abyss stüdyosu Pokémon rakibi DokeV oyununun ilk oynanış videosunu paylaştı",
-  "bd6": true,
-  "ozet": "Crimson Desert geliştiricisi Pearl Abyss, yıllar sonra DokeV oyununun ilk oynanış fragmanını yayınladı. Yarı açık dünyada geçen yapımda oyuncular, Dokebi adlı yaratıklarla maceralara atılacak. Eskiden bir MMO olarak tasarlanan ancak yapısı değiştirilen aksiyon macera oyununun 2028 yılında çıkması planlanıyor.",
-  "link": "https://www.polygon.com/pokemon-competitor-dokev-pearl-abyss-gameplay-trailer/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/16/dokev-the-creature-collecting-rpg-by-the-makers-of-crimson-desert-reemerges-with-new"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/games/open-world/dokev-looks-like-pixars-grand-theft-auto-in-new-gameplay-trailer-but-im-starting-to-wonder-where-the-pokemon-influences-have-gone/"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window"
-   }
-  ],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dokv-hed-cropped.jpg",
-  "puan": 5.96,
-  "linkler": [
-   "https://www.polygon.com/pokemon-competitor-dokev-pearl-abyss-gameplay-trailer/",
-   "https://gameinformer.com/2026/12/16/dokev-the-creature-collecting-rpg-by-the-makers-of-crimson-desert-reemerges-with-new",
-   "https://www.gamesradar.com/games/open-world/dokev-looks-like-pixars-grand-theft-auto-in-new-gameplay-trailer-but-im-starting-to-wonder-where-the-pokemon-influences-have-gone/",
-   "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window"
-  ],
-  "basliklar": [
-   "Crimson Desert Devs Officially Show Off Pokémon Rival in Gameplay Deep Dive",
-   "DokeV, The Creature-Collecting RPG By The Makers Of Crimson Desert, Reemerges With New Gameplay Trailer",
-   "DokeV looks like Pixar's Grand Theft Auto in new gameplay trailer",
-   "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028"
-  ],
-  "ts": 1797436040.0,
-  "tarih": "16.12.2026 19:07"
  }
 ]
