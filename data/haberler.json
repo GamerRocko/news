@@ -1,5 +1,24 @@
 [
  {
+  "id": "ecd6357d89a5fbd94006c7892f3d13af",
+  "baslik_tr": "Square Enix, Final Fantasy 40. yıla özel albümünü duyurdu",
+  "bd6": true,
+  "ozet": "Square Enix, serinin 40. Yıl kutlamaları kapsamında tüm ana oyunların müziklerini içeren özel bir albüm çıkaracağını açıkladı. Final Fantasy 40th Anniversary Crystal Edition adı verilen albüm, plak ve CD formatlarında 6 Ocak 2027 tarihinde piyasaya sürülecek. Ön siparişe açılan koleksiyon parçasının içerisinde on altı ana oyundan unutulmaz eserler yer alıyor.",
+  "link": "https://www.polygon.com/final-fantasy-40th-anniversary-release/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/yuna-ff10-promo-art.jpg",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.polygon.com/final-fantasy-40th-anniversary-release/"
+  ],
+  "basliklar": [
+   "Final Fantasy 40th Anniversary Deluxe Release Set for January 2027"
+  ],
+  "ts": 1797821117.0,
+  "tarih": "21.12.2026 07:06"
+ },
+ {
   "id": "6548674e0a5efd0bde77920389f97236",
   "baslik_tr": "Steam platformuna eklenen PS1 oyunları, orijinal yapımcılarının adlarına yer verilmediği için oyuncuların tepkisini çekiyor",
   "bd6": true,
@@ -4411,25 +4430,6 @@
    "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game"
   ],
   "ts": 1797445867.0,
-  "tarih": "16.12.2026 23:08"
- },
- {
-  "id": "41e6fa4eaf77c84798e584ccc275cf51",
-  "baslik_tr": "2026 yılında PlayStation 5 konsolunun durumu",
-  "bd6": true,
-  "ozet": "PlayStation 5, 2026 yılında artan fiyatlarına ve ekonomik zorluklara rağmen güçlü satış rakamlarına ulaşarak yüz milyon barajını aştı. Konsolun fiyatları donanım maliyetleri ve gümrük vergileri nedeniyle yükselirken, PlayStation Plus abonelik ücretlerine de zam yapıldı. Buna karşın sistem yazılımı güncellemeleri, yeni güvenlik önlemleri ve kütüphaneye eklenen yapımlar oyunculara sunulmaya devam ediyor.",
-  "link": "https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2020/12/rhgl4at4vj2ppqwqhbix-1280x720.jpg",
-  "puan": 5.8,
-  "linkler": [
-   "https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956"
-  ],
-  "basliklar": [
-   "The State Of PlayStation 5 In 2026"
-  ],
-  "ts": 1797445832.0,
   "tarih": "16.12.2026 23:08"
  }
 ]
