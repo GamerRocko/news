@@ -1,5 +1,24 @@
 [
  {
+  "id": "a3985f91669466f43b7ae0875f07d361",
+  "baslik_tr": "Pokémon Legends: Z-A oyununda şimdiye kadarki en büyük indirim fırsatı",
+  "bd6": true,
+  "ozet": "Target mağazalarında Pokémon Legends: Z-A oyununun fiziksel sürümü şimdiye kadarki en düşük fiyatı olan 29,99 dolara satışa sunuldu. Sadece ana oyunu kapsayan bu indirim, Nintendo Switch sürümü için geçerli olmakla birlikte oyun Switch 2 üzerinde geriye dönük uyumlulukla oynanabiliyor. Aksiyon odaklı rol yapma oyunundaki bu fırsat, hayranların dikkatini çekmeyi başarıyor.",
+  "link": "https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pokemon-legends-z-a-alpha-mega-charizard.png",
+  "puan": 5.96,
+  "linkler": [
+   "https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/"
+  ],
+  "basliklar": [
+   "'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch"
+  ],
+  "ts": 1797882527.0,
+  "tarih": "21.12.2026 23:06"
+ },
+ {
   "id": "beb22338237d130d9ad3823ad45569aa",
   "baslik_tr": "Palworld geliştiricisi Pocketpair, yeni projeler ve hayranların büyük içerik talepleri üzerine çalışıyor",
   "bd6": true,
@@ -29,17 +48,23 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/doom-tda-revelations-slayer-1.jpeg",
   "puan": 5.88,
   "linkler": [
    "https://www.polygon.com/doom-id-software-perfect-dark-reboot/",
-   "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea"
+   "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
+   "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
   ],
   "basliklar": [
    "Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise",
-   "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea"
+   "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
+   "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game"
   ],
   "ts": 1797877516.0,
   "tarih": "21.12.2026 22:22"
@@ -4322,25 +4347,6 @@
    "Where to buy PS5 and PS5 Pro this holiday season, last-minute restocks across the US and UK"
   ],
   "ts": 1797517675.0,
-  "tarih": "17.12.2026 19:01"
- },
- {
-  "id": "514218bac679932bc2d3deda8b376b3c",
-  "baslik_tr": "PlayStation Plus kütüphanesine Mass Effect Legendary Edition eklendi",
-  "bd6": true,
-  "ozet": "PlayStation Plus aboneleri için aralık ayı oyunları arasına Mass Effect Legendary Edition katıldı. BioWare imzasını taşıyan bu üçleme, serinin üç oyununu ve tüm tek oyunculu ek içerikleri 4K çözünürlük desteğiyle bir arada sunuyor. Oyuncular, Commander Shepard rolünü üstlenerek galakside barışı sağlamaya çalışıyor.",
-  "link": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23592187/playstation_plus_stock.jpg",
-  "puan": 5.8,
-  "linkler": [
-   "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/"
-  ],
-  "basliklar": [
-   "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free"
-  ],
-  "ts": 1797517412.0,
   "tarih": "17.12.2026 19:01"
  }
 ]
