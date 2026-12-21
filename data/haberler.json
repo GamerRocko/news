@@ -1,5 +1,24 @@
 [
  {
+  "id": "654912ffd22500ee161b156e68c16444",
+  "baslik_tr": "Mahkeme, Sony lehine karar vererek tüketici tazminat davasını reddetti",
+  "bd6": true,
+  "ozet": "ABD mahkemesi, Sony'nin gümrük vergisi iadelerini tüketicilere dağıtması gerektiğini savunan davayı reddetti. Yargıç Charles Breyer, yüksek fiyatlarla PS5 alan tüketicilerin bu iadelerden pay alamayacağına hükmetti.",
+  "link": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+  ],
+  "basliklar": [
+   "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour"
+  ],
+  "ts": 1797845350.0,
+  "tarih": "21.12.2026 13:06"
+ },
+ {
   "id": "ecd6357d89a5fbd94006c7892f3d13af",
   "baslik_tr": "Square Enix, Final Fantasy 40. yıla özel albümünü duyurdu",
   "bd6": true,
@@ -4412,24 +4431,5 @@
   ],
   "ts": 1797446707.0,
   "tarih": "16.12.2026 23:07"
- },
- {
-  "id": "1b205fd417c733c00f0cf88fb01d30fd",
-  "baslik_tr": "Tainted Grail serisinin yeni oyunu A King Foretold duyuruldu",
-  "bd6": true,
-  "ozet": "Questline stüdyosu, Tainted Grail evreninde geçen bağımsız yeni macera oyunu Tainted Grail: A King Foretold'u duyurdu. İlk olarak indirilebilir içerik olarak tasarlanan ancak geliştirme sürecinde kapsamı büyüyen oyun, Avalon yerine Tuathan adlı ölümsüzler diyarında geçecek. Yaklaşık 20 ila 25 saat uzunluğa sahip olması beklenen yapımda 50 zindan ve uçan adalar ile ters dönmüş kaleler gibi dikkat çekici unsurlar yer alacak. Yeni hareket, üretim ve ilerleme sistemleri barındıracak oyunun ilkbahar 2027 tarihinde çıkması planlanıyor.",
-  "link": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/KPNWYgUS5YhrwigwuYwG8c-1920-80.jpg",
-  "puan": 5.8,
-  "linkler": [
-   "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/"
-  ],
-  "basliklar": [
-   "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game"
-  ],
-  "ts": 1797445867.0,
-  "tarih": "16.12.2026 23:08"
  }
 ]
