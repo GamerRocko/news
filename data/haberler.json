@@ -1,5 +1,24 @@
 [
  {
+  "id": "014f0778ad43dfbf01276e43149f7f91",
+  "baslik_tr": "The Witcher 4 yönetmeni sebaştian Kalemba, Ciri ve Zayin arasındaki ortak mücadelenin umut taşıdığını belirtti",
+  "bd6": true,
+  "ozet": "The Witcher 4 yönetmeni Sebastian Kalemba, oyunun fragmanında Ciri ile birlikte dövüşen yeni karakter Zayin'in hikayede önemli bir vaat barındırdığını ifade etti. Kalemba, serinin karanlık dünyasında karakterler arasındaki dostluğun ve birlikte mücadele etmenin umut ışığı olduğunu vurguladı.",
+  "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
+  "puan": 5.7,
+  "linkler": [
+   "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/"
+  ],
+  "basliklar": [
+   "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'"
+  ],
+  "ts": 1797804824.0,
+  "tarih": "21.12.2026 03:39"
+ },
+ {
   "id": "37c0b07803832a8c6f110e1805eca39e",
   "baslik_tr": "Hooded Horse yöneticilerine göre niş türlerdeki her başarı tüm sektöre fayda sağlıyor",
   "bd6": true,
@@ -241,7 +260,8 @@
    "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
   ],
   "basliklar": [
-   "Dang, League of Legends players sure do love ARAM Mayehm"
+   "Dang, League of Legends players sure do love ARAM Mayehm",
+   "Dang, League of Legends players sure do love ARAM Mayhem"
   ],
   "ts": 1797778800.0,
   "tarih": "20.12.2026 19:06"
@@ -4424,24 +4444,5 @@
   ],
   "ts": 1797444900.0,
   "tarih": "16.12.2026 21:15"
- },
- {
-  "id": "9aad726034b4885a48cecd379b44b977",
-  "baslik_tr": "Ubisoft şirketinden Watch Dogs serisi için yeni hamle",
-  "bd6": true,
-  "ozet": "Ubisoft, serinin en çok eleştirilen oyunu Watch Dogs: Legion için yeni bir sürüm hazırlığı içinde. Geliştirme aşamasındaki yeni Watch Dogs filminin post-prodüksiyon sürecinin sonuna yaklaşıldığı belirtiliyor.",
-  "link": "https://www.polygon.com/watch-dogs-legion-remaster-directors-cut-2027/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6643305/WD2_art_marcusrooftop_e3_160613_230pm_1465823196.0.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.polygon.com/watch-dogs-legion-remaster-directors-cut-2027/"
-  ],
-  "basliklar": [
-   "Watch Dogs Reportedly Set to Return in 2027"
-  ],
-  "ts": 1797443265.0,
-  "tarih": "16.12.2026 21:16"
  }
 ]
