@@ -1,5 +1,24 @@
 [
  {
+  "id": "6548674e0a5efd0bde77920389f97236",
+  "baslik_tr": "Steam platformuna eklenen PS1 oyunları, orijinal yapımcılarının adlarına yer verilmediği için oyuncuların tepkisini çekiyor",
+  "bd6": true,
+  "ozet": "Team Buddies ve Alundra gibi klasik PS1 oyunları, orijinal geliştiricilerinin adı geçmeden Steam üzerinde listelendi. Oyuncular bu sürümlerde yapay zeka tarafından ölçeklendirilmiş dokular ve yapay zeka üretimi sahneler fark ederek duruma tepki gösterdi. Topluluk, bu yapımların düşük çabayla hazırlandığını savunuyor.",
+  "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
+  "puan": 5.87,
+  "linkler": [
+   "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+  ],
+  "basliklar": [
+   "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports"
+  ],
+  "ts": 1797815114.0,
+  "tarih": "21.12.2026 05:06"
+ },
+ {
   "id": "014f0778ad43dfbf01276e43149f7f91",
   "baslik_tr": "The Witcher 4 yönetmeni sebaştian Kalemba, Ciri ve Zayin arasındaki ortak mücadelenin umut taşıdığını belirtti",
   "bd6": true,
@@ -4412,37 +4431,5 @@
   ],
   "ts": 1797445832.0,
   "tarih": "16.12.2026 23:08"
- },
- {
-  "id": "c28048c665755dacc987e8f4de777f46",
-  "baslik_tr": "1047 Games, Splitgate ve Empulse projelerindeki hatalarını açıkladı",
-  "bd6": true,
-  "ozet": "1047 Games stüdyosu, işten çıkarmalara ve kapanma iddialarına yol açan süreç hakkında kapsamlı bir değerlendirme paylaştı. Geliştiriciler Splitgate serisinde ve Empulse oyununda yapılan hataları maddeler halinde inceledi. Stüdyo kurucuları, ilk oyunun ardından gelen ani başarının ikinci yapımda kapsamın aşılmasına neden olduğunu ve bazı kararların aceleye getirildiğini belirtti. Yaşanan sorunların ardından stüdyoyu kapatmayı düşünen ekip, bunun yerine daha küçük bağımsız oyunlara odaklanma kararı aldı. Ayrıca Empulse yapımı oynaması ücretsiz modele geçerken, oyunu daha önce satın alanlara stüdyonun bir sonraki oyunu ücretsiz verilecek.",
-  "link": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
-  "kaynak": "Game Developer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/"
-   },
-   {
-    "ad": "PCGamesN",
-    "link": "https://www.pcgamesn.com/empulse/1047-challenging-changes"
-   }
-  ],
-  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt43f191d7b77ed352/66d71f7e7c2beb1bac5b8e3c/Splitgate_2.png?width=720&quality=80&disable=upscale",
-  "puan": 6.0,
-  "linkler": [
-   "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
-   "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
-   "https://www.pcgamesn.com/empulse/1047-challenging-changes"
-  ],
-  "basliklar": [
-   "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
-   "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
-   "1047 Games reveals changes coming to Empulse and Splitgate, and what the studio has learned from challenging launches"
-  ],
-  "ts": 1797444900.0,
-  "tarih": "16.12.2026 21:15"
  }
 ]
