@@ -1,5 +1,138 @@
 [
  {
+  "id": "7a7aa5028f71e92af7ad93b9c4e32b57",
+  "baslik_tr": "Valve, üçüncü taraf Steam etkinlikleri için kuralları katılaştırıyor",
+  "bd6": true,
+  "ozet": "Valve, Şubat 2027 için iptal edilen Steam Next Fest boşluğunu doldurmak isteyen üçüncü taraf etkinlik başvurularının onaylanmayacağını duyurdu. Şirket, bu tür alternatif etkinliklerin aynı sorunlara yol açarak platformun inceleme sürecini yavaşlattığını belirtti. Yeni yönergelerle birlikte, etkinliklerin temalarının daha dar ve spesifik olması şart koşulurken, bu etkinlikler algoritmik ana sayfa sistemine dahil edilecek.",
+  "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale",
+  "puan": 5.98,
+  "linkler": [
+   "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
+  ],
+  "basliklar": [
+   "Steam tightens rules around third-party events, eliminates Next Fest replacements"
+  ],
+  "ts": 1797983157.0,
+  "tarih": "23.12.2026 02:56"
+ },
+ {
+  "id": "55b200fe174f58921fa9f81a7351012b",
+  "baslik_tr": "Epic Games CEO'su Tim Sweeney, yapay zeka kullanmayan geliştiricilerin işten çıkarmalarla karşı karşıya kalacağını söyledi",
+  "bd6": true,
+  "ozet": "Epic Games CEO'su Tim Sweeney, üretken yapay zekayı başarılı bir şekilde benimsemeyen oyun geliştiricilerinin 2027 yılında büyük işten çıkarmalarla karşılaşabileceğini belirtti. Sweeney, yapay zekanın oyunları daha hızlı ve iyi yaparak işleri kurtaracağını savunurken, şirketlerin bu sayede büyüme hedeflediğini ifade etti. Öte yandan Epic Games, daha önce yapay zeka entegrasyonu sürecinde personel çıkarmış ve şirketin bu hamlesi tepki çekmişti.",
+  "link": "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/03/Official-Fortnite-promo-image-1280x720.jpeg",
+  "puan": 5.93,
+  "linkler": [
+   "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383"
+  ],
+  "basliklar": [
+   "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027"
+  ],
+  "ts": 1797981629.0,
+  "tarih": "23.12.2026 02:56"
+ },
+ {
+  "id": "1d47986c6ec8983a39f76c7771b7eb67",
+  "baslik_tr": "Ryn: And the Thread of Life için yayınlanan demo, PS2 dönemi platform oyunlarını ve metroidvania türünü bir araya getiriyor",
+  "bd6": true,
+  "ozet": "Ryn: And the Thread of Life oyununun erken aşamadaki demosu denendi; yapım PS2 dönemindeki klasik platform oyunlarının atmosferini metroidvania mekanikleriyle buluşturuyor. Oyuncular dev makaslar kullanarak düşmanlarla savaşıyor ve platform unsurlarını deneyimliyor. Henüz keşif alanı kısıtlı olsa da yapım, estetik ve oynanış tarzıyla dikkat çekiyor.",
+  "link": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/ryn-and-the-thread-of-life.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two"
+  ],
+  "basliklar": [
+   "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two"
+  ],
+  "ts": 1797979860.0,
+  "tarih": "23.12.2026 02:56"
+ },
+ {
+  "id": "4da0d352cb3c85c59f2b68d69e784a4b",
+  "baslik_tr": "GTA 6 oyuncuları, karakteri Lucia'ya saygısızlık ettiği için oyuncuya ölüm tehditleri gönderdi",
+  "bd6": true,
+  "ozet": "GTA 6 oyununda Boobie Ike karakterini canlandıran oyuncu Mike Forbs, canlandırdığı karakterin Lucia'ya karşı saygısız tavırları nedeniyle topluluktan nefret mesajları ve ölüm tehditleri aldığını açıkladı.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/"
+  ],
+  "basliklar": [
+   "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia"
+  ],
+  "ts": 1797977294.0,
+  "tarih": "23.12.2026 02:56"
+ },
+ {
+  "id": "44203a6e4ddd65229d5cd50d6eaa013b",
+  "baslik_tr": "Rockstar, GTA 6 oyununda Niko Bellic karakterinin hikayeye dahil olma nedenini açıkladı",
+  "bd6": true,
+  "ozet": "Rockstar North eş stüdyo başkanı Rob Nelson, GTA 6 hikayesinde Niko Bellic karakterine yer vermelerinin başlangıçta planlanmadığını belirtti. Karakterin senaryodaki varlığı, gerçek hayattaki bazı olaylardan ilham alınarak geliştirilen Giorgio karakterinin hikayesiyle ortaya çıktı.",
+  "link": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-gun-1797959430619.jpg",
+  "puan": 5.64,
+  "linkler": [
+   "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story"
+  ],
+  "basliklar": [
+   "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story"
+  ],
+  "ts": 1797973455.0,
+  "tarih": "23.12.2026 02:56"
+ },
+ {
+  "id": "f47cf5c11563431c34b47a561b9b6e8f",
+  "baslik_tr": "Rockstar, GTA 6 oyunundaki son sığınak hakkında açıklamalarda bulundu",
+  "bd6": true,
+  "ozet": "Rockstar, GTA 6 oyununun son kısmının neden ana hikayenin sonrasına yerleştirilmediğini açıkladı. Geliştirici ekip, karakterlerin suç hayatını geride bırakma hedefleri nedeniyle farklı senaryoların mantıklı durmadığını belirtti.",
+  "link": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-bruised-1797971760039.jpg",
+  "puan": 5.64,
+  "linkler": [
+   "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working"
+  ],
+  "basliklar": [
+   "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working"
+  ],
+  "ts": 1797973283.0,
+  "tarih": "23.12.2026 02:56"
+ },
+ {
+  "id": "c732e07a8a9a056116dad05db46b5ecd",
+  "baslik_tr": "Mass Effect ve Aliens projeleriyle tanınan usta oyuncu Lance Henriksen hayatını kaybetti",
+  "bd6": true,
+  "ozet": "Aliens filmindeki Bishop rolüyle ünlenen ve Mass Effect üçlemesinde Amiral Steven Hackett'ı seslendiren tanınmış oyuncu Lance Henriksen 86 yaşında yaşamını yitirdi. Oyun dünyasında Call of Duty: Modern Warfare 2, Detroit: Become Human, The Quarry ve Star Wars: The Old Republic gibi yapımlarda da yer alan sanatçının vefatı, ailesi ve yakınları tarafından sosyal medyada paylaşılan bir açıklamayla duyuruldu.",
+  "link": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/bishop-in-aliens.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 3.0,
+  "linkler": [
+   "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien"
+  ],
+  "basliklar": [
+   "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died"
+  ],
+  "ts": 1797858240.0,
+  "tarih": "23.12.2026 02:57"
+ },
+ {
   "id": "445f832c7b383dc42a2ee264eeb6db5b",
   "baslik_tr": "2000'lerin internet kültürünü ve iblis sırlarını harmanlayan Schnudergoof duyuruldu",
   "bd6": true,
@@ -4258,138 +4391,5 @@
   ],
   "ts": 1797600480.0,
   "tarih": "18.12.2026 17:07"
- },
- {
-  "id": "bb1581b4243eaefd368c9bc867e41a22",
-  "baslik_tr": "Sony, PS5 ve DualSense kontrolcülerinin dayanıklılık testlerini paylaştı",
-  "bd6": true,
-  "ozet": "Sony, PS5 konsollarının ve DualSense kontrolcülerinin geliştirme sürecinde tabi tutulduğu dayanıklılık testlerini gösteren bir video yayınladı. Paylaşılan görüntülerde düşürme, titreşim ve analog çubuğu ömür testleri gibi aşamalar yer alırken, DualSense kontrolcülerinde yıllardır yaşanan analog sürüklenmesi sorunlarına değinilmemesi dikkat çekti.",
-  "link": "https://www.gamesradar.com/hardware/gaming-controllers/sony-shows-off-the-durability-testing-your-ps5-has-been-through-including-thumbstick-lifespan-tests-for-the-dualsense-so-i-guess-your-stick-drift-problems-are-just-made-up/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/jCU8UXxBi4KNt9bGK8wswm-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamesradar.com/hardware/gaming-controllers/sony-shows-off-the-durability-testing-your-ps5-has-been-through-including-thumbstick-lifespan-tests-for-the-dualsense-so-i-guess-your-stick-drift-problems-are-just-made-up/"
-  ],
-  "basliklar": [
-   "Sony shows off the durability testing your PS5 has had, so I guess your stick drift is made up"
-  ],
-  "ts": 1797598749.0,
-  "tarih": "18.12.2026 17:07"
- },
- {
-  "id": "f68a8bac37803aa29b52aaf762abd478",
-  "baslik_tr": "PlayStation Portal, PS5 bulamayanlar için GTA 6 alternatifi sunuyor",
-  "bd6": true,
-  "ozet": "PlayStation Portal, konsola ihtiyaç duymadan bulut üzerinden oyun akışı sağlayabiliyor. PS Plus Premium üyeliği gerektiren bu yöntem sayesinde, PS5 stok sorunu yaşayan oyuncular GTA 6 deneyimi yaşayabiliyor. Ancak bu sistem aylık abonelik ücreti ve stabil bir internet bağlantısı gerektiriyor.",
-  "link": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/u5auVNnTKkXcZ4nuh2MBBG-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/"
-  ],
-  "basliklar": [
-   "Should you buy a PlayStation Portal for GTA 6?"
-  ],
-  "ts": 1797598608.0,
-  "tarih": "18.12.2026 17:07"
- },
- {
-  "id": "9933c229fcbc15210089cbe987c31dc0",
-  "baslik_tr": "Bungie ile görüşen Destiny 2 hayran projeleri geliştirmeyi durdurdu",
-  "bd6": true,
-  "ozet": "Bungie ile oyunun geleceği hakkında görüşen çeşitli Destiny ve Destiny 2 hayran projeleri, stüdyonun planlarından ikna olarak çalışmalarını kendi kararlarıyla durdurduklarını açıkladı. Project Golden Age, Project Sunrise ve Project Dawn ekipleri, yapılan toplantıların ardından serinin çıkarlarını gözeterek bu kararı aldıklarını belirtti. Bungie, canlı hizmet sürecinde oyundan kaldırılan içeriklerin geri getirileceğini duyurmuştu.",
-  "link": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg",
-  "puan": 5.82,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/"
-  ],
-  "basliklar": [
-   "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'"
-  ],
-  "ts": 1797597540.0,
-  "tarih": "18.12.2026 17:08"
- },
- {
-  "id": "8abd1fc56ea1cd756d11195e8b4de4eb",
-  "baslik_tr": "Konami, güvenlik ihlali incelemesi kapsamında çevrim içi mağazasını kapattı",
-  "bd6": true,
-  "ozet": "Konami, Japonya'daki çevrim içi mağazasında yaşanan büyük bir güvenlik ihlalinin ardından mağazayı kapattı ve inceleme başlattı. Şirket, bu ihlal nedeniyle milyonlarca kullanıcının kişisel bilgilerinin sızdırılmış olabileceğini duyurdu. İnceleme sürerken kullanıcıların dikkatli olması uyarısında bulunuldu.",
-  "link": "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/n77vkrofRKhpHuApDBWaSX-1920-80.jpg",
-  "puan": 5.74,
-  "linkler": [
-   "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/"
-  ],
-  "basliklar": [
-   "Konami shuts online store down as it investigates security breach potentially leaking PC games"
-  ],
-  "ts": 1797595270.0,
-  "tarih": "18.12.2026 17:09"
- },
- {
-  "id": "2a4be2dd6bce62849ae50a98ab29f31f",
-  "baslik_tr": "Heroes of Might and Magic: Olden Era için yeni güncelleme yayınlandı",
-  "bd6": true,
-  "ozet": "Strateji rol yapma oyunu Heroes of Might and Magic: Olden Era için yeni bir güncelleme duyuruldu. Geliştirici Unfrozen tarafından hazırlanan bu yama, serinin geçmişinden iki klasik haritayı ve yeni bir senaryoyu oyuna ekliyor. Ayrıca Fata Morgana, Temporal Dragon, Mystic Dragon ve Frost Dragon adında dört yeni ejderha türü ile birlikte on iki yeni efsanevi eser de oyuncuların erişimine sunuldu.",
-  "link": "https://www.gamesradar.com/games/strategy/heroes-of-might-and-magic-olden-eras-latest-update-adds-4-more-of-its-most-powerful-unit-type-classic-maps-new-cinematics-and-so-much-more/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/9HF25eRhJN96KXgMf3KepP-1920-80.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.gamesradar.com/games/strategy/heroes-of-might-and-magic-olden-eras-latest-update-adds-4-more-of-its-most-powerful-unit-type-classic-maps-new-cinematics-and-so-much-more/"
-  ],
-  "basliklar": [
-   "Heroes of Might and Magic: Olden Era adds dragons, classic maps, new cinematics, and so much more"
-  ],
-  "ts": 1797593834.0,
-  "tarih": "18.12.2026 15:06"
- },
- {
-  "id": "bc1e69c656953d8d905ef73c115c7c97",
-  "baslik_tr": "Path of Exile 2 oyuncularının bulduğu ölümsüzlük açığı hızlıca düzeltildi",
-  "bd6": true,
-  "ozet": "Path of Exile 2 oyuncuları, belirli bir eşya ve yeteneği birleştirerek karakterlerini tamamen ölümsüz kılan bir açık keşfetti. Grinding Gear Games, bu hatayı fark eder etmez hızlı bir düzeltme yaması yayınlayarak Cradle of Blood adlı eşyaya saniyede bir kullanım sınırı getirdi.",
-  "link": "https://www.gamesradar.com/games/action-rpg/grinding-gear-games-smashes-path-of-exile-2-hotfix-button-within-hours-of-players-discovering-hilariously-simple-invincibility-build/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.gamesradar.com/games/action-rpg/grinding-gear-games-smashes-path-of-exile-2-hotfix-button-within-hours-of-players-discovering-hilariously-simple-invincibility-build/"
-  ],
-  "basliklar": [
-   "Path of Exile 2 devs smash hotfix button within hours of players finding hilariously simple invincibility build"
-  ],
-  "ts": 1797593483.0,
-  "tarih": "18.12.2026 15:06"
- },
- {
-  "id": "e8011a05e3619235cc0ccfda19fc17c3",
-  "baslik_tr": "Denshattack oyununun yeni güncellemesiyle Rhythm Showdown modu eklendi",
-  "bd6": true,
-  "ozet": "Denshattack oyunu için eylül ayından bu yana gelen en büyük güncelleme yayınlandı. Güncellemeyle birlikte oyuna hikaye modundaki Guitar Hero tarzı bölümden ilham alan Rhythm Showdown modu eklendi. Oyuncular bu modu hikayeyi tamamlayarak açabilir veya ana menüde özel bir hile kodu kullanarak doğrudan erişebilirler.",
-  "link": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Denshattack-Rhythm-Showdown.jpeg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level"
-  ],
-  "basliklar": [
-   "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level"
-  ],
-  "ts": 1797593470.0,
-  "tarih": "18.12.2026 15:06"
  }
 ]
