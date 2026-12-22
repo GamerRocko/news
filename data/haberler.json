@@ -1,5 +1,62 @@
 [
  {
+  "id": "70c2486a02f76bec135a20059940c12b",
+  "baslik_tr": "Half-Life 3 subreddit topluluğu The Game Awards hayal kırıklığı sonrası çıldırdı",
+  "bd6": true,
+  "ozet": "The Game Awards etkinliğinde yeni bir Half-Life duyurusu yapılmamasının ardından r/HalfLife3 alt dizini tamamen mizah ve saçma paylaşımların merkezine dönüştü. Yıllardır süren söylentiler ve veri madenciliği çabaları sonuçsuz kalırken, hayranlar Valve ve Gabe Newell'dan gelecek olası bir haberi beklemeye devam ediyor. Serinin hayranları, Half-Life: Alyx çıkışına ve Valve'ın yirminci yıl dönümündeki açıklamalarına rağmen yeni bir oyun duyurusu konusunda belirsizlik yaşıyor.",
+  "link": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/prm6jtF2SJvdAsXF59cJp-1920-80.png",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/"
+  ],
+  "basliklar": [
+   "The Half-Life 3 subreddit has gone feral"
+  ],
+  "ts": 1797897303.0,
+  "tarih": "22.12.2026 04:46"
+ },
+ {
+  "id": "4e5b707372e177a39ce8fdcbb6cae981",
+  "baslik_tr": "Final Fantasy X oyununun yirmi beşinci yıl dönümü kutlanıyor",
+  "bd6": true,
+  "ozet": "Kuzey Amerika çıkışının yirmi beşinci yıl dönümünü kutlayan Final Fantasy X, serinin en kusursuz yapımı olarak gösteriliyor. Oyunun grafikleri, sıra tabanlı oynanış mekanikleri, müzikleri ve Spira dünyasının renkli tasarımı büyük övgü topluyor. Sphere Grid sistemiyle sunulan karakter geliştirme özgürlüğü ve geleneksel RPG yapısı, yapımı serinin en ideal noktası haline getiriyor.",
+  "link": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/ffx-event-018-1280x720.jpg",
+  "puan": 5.57,
+  "linkler": [
+   "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743"
+  ],
+  "basliklar": [
+   "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game"
+  ],
+  "ts": 1797891645.0,
+  "tarih": "22.12.2026 04:46"
+ },
+ {
+  "id": "b3cd80bf499c3d8c146dcf0f0b30b692",
+  "baslik_tr": "Bungie yöneticisi, gelecek yılın Destiny ve Marathon için önemli bir dönüm noktası olacağını belirtti",
+  "bd6": true,
+  "ozet": "Bungie yöneticisi Josh Deane, hayranların tepkilerinin ardından Destiny ve Marathon projelerinin geleceği hakkında umutlu konuştu. Gelecek yılın, Destiny evrenini ve Marathon'u daha da ileri taşımak için büyük bir yolculuğun başlangıcı olacağını ifade etti.",
+  "link": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg",
+  "puan": 5.56,
+  "linkler": [
+   "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/"
+  ],
+  "basliklar": [
+   "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
+  ],
+  "ts": 1797891383.0,
+  "tarih": "22.12.2026 04:47"
+ },
+ {
   "id": "25fd720f266042caafddaaf75ede64e3",
   "baslik_tr": "Bungie yöneticisi, Destiny 2 sonrası için Guardians kalıcı yuvasına kavuşacak dedi",
   "bd6": true,
@@ -166,6 +223,10 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+   },
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/doom-tda-revelations-slayer-1.jpeg",
@@ -173,12 +234,14 @@
   "linkler": [
    "https://www.polygon.com/doom-id-software-perfect-dark-reboot/",
    "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
-   "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+   "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+   "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804"
   ],
   "basliklar": [
    "Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise",
    "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
-   "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game"
+   "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+   "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot"
   ],
   "ts": 1797877516.0,
   "tarih": "21.12.2026 22:22"
@@ -746,17 +809,24 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games"
+   },
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/SFrYduvqVY2dBjvrHgZq84-1920-80.jpg",
   "puan": 5.77,
   "linkler": [
    "https://www.gamesradar.com/games/sony-asks-about-your-best-playstation-physical-game-memories-with-no-concept-of-the-elephant-in-the-room/",
-   "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games"
+   "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
+   "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797"
   ],
   "basliklar": [
    "Sony asks about your best PlayStation physical game memories with no concept of the elephant in the room",
-   "Playstation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games"
+   "Playstation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
+   "PlayStation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
+   "PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping"
   ],
   "ts": 1797855341.0,
   "tarih": "21.12.2026 17:07"
@@ -4297,69 +4367,5 @@
   ],
   "ts": 1797511170.0,
   "tarih": "17.12.2026 19:07"
- },
- {
-  "id": "27a9b80f4b4725f57ca825a70849cd07",
-  "baslik_tr": "World of Warcraft Forever için Hardcore modu ve yeni kurallar duyuruldu",
-  "bd6": true,
-  "ozet": "Blizzard, World of Warcraft Forever için kalıcı ölüm mekaniğine sahip Hardcore modunun 4 Şubat'ta geleceğini açıkladı. Yeni mod ile birlikte PvP trollerine karşı sıkı önlemler alınırken, ticaret ve posta özelliklerini kısıtlayan Self-Found modu da oyunculara sunulacak.",
-  "link": "https://www.pcgamesn.com/world-of-warcraft/wow-forever-hardcore-announced",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/"
-   }
-  ],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/World-of-warcraft-forever-wow-hardcore-realms-1.jpg",
-  "puan": 5.5,
-  "linkler": [
-   "https://www.pcgamesn.com/world-of-warcraft/wow-forever-hardcore-announced",
-   "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/"
-  ],
-  "basliklar": [
-   "Hardcore is coming to World of Warcraft Forever, and Blizzard has clamped down on PvP trolling",
-   "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early"
-  ],
-  "ts": 1797509189.0,
-  "tarih": "17.12.2026 19:07"
- },
- {
-  "id": "426f833a589bef364e4aa5ccbfb78d89",
-  "baslik_tr": "GTA 6 oyuncusu Cheryl Stern, kendi karakterinin motosikletini çalarken yaşadığı eğlenceli anları paylaştı",
-  "bd6": true,
-  "ozet": "GTA 6 oyununda Peggy karakterine hayat veren Cheryl Stern, oyunu oynarken kendi performansını izlediği eğlenceli bir video paylaştı. Karakterinin hareketli motosikletini çaldığı yan görevi oynayan oyuncu, kovalamaca sırasında yoldan geçen bir iguanadan korktuğu anlarla dikkat çekti. Stern, oyunun yaratacağı çılgınlığı ve aldığı tepkileri sosyal medyada paylaştı.",
-  "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/17/peggy-gta-6-1797506124616.png",
-  "puan": 5.4,
-  "linkler": [
-   "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter"
-  ],
-  "basliklar": [
-   "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana"
-  ],
-  "ts": 1797506378.0,
-  "tarih": "17.12.2026 19:08"
- },
- {
-  "id": "f2f821efe46e44f7dcda0eaa4d40ec7a",
-  "baslik_tr": "The Witcher 4 geliştiricisi, GTA 6 başarısının tek kişilik oyunlar için çok iyi olduğunu belirtti",
-  "bd6": true,
-  "ozet": "The Witcher 4 yapım direktörü Małgorzata Mitręga, GTA 6 oyununun the Game Awards 2026 törenindeki büyük başarısının tek kişilik yapımlar adına sevindirici olduğunu ifade etti. Mitręga, bu başarının oyuncuların hâlâ güçlü hikayelere sahip deneyimler arzuladığını gösterdiğini vurguladı.",
-  "link": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/"
-  ],
-  "basliklar": [
-   "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games"
-  ],
-  "ts": 1797522359.0,
-  "tarih": "17.12.2026 18:59"
  }
 ]
