@@ -1,5 +1,24 @@
 [
  {
+  "id": "109e9913f47ad2c22f841fc1c69bf711",
+  "baslik_tr": "Alundra geliştiricisi Matrix Corporation, Steam sürümü için hukuki adım atacak",
+  "bd6": true,
+  "ozet": "Klasik rol yapma oyunu Alundra'nın orijinal geliştiricisi Matrix Corporation, Steam platformunda ortaya çıkan şüpheli sürümle hiçbir bağlarının bulunmadığını açıkladı. Şirket, orijinal yayıncı Sony ile birlikte konuyu incelediklerini ve izinsiz port çalışmasına karşı yasal yollar dahil olmak üzere gerekli adımları atacaklarını duyurdu.",
+  "link": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Alundra-Kaeru-Interactive-version.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved"
+  ],
+  "basliklar": [
+   "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved"
+  ],
+  "ts": 1797935720.0,
+  "tarih": "22.12.2026 13:40"
+ },
+ {
   "id": "70c2486a02f76bec135a20059940c12b",
   "baslik_tr": "Half-Life 3 subreddit topluluğu The Game Awards hayal kırıklığı sonrası çıldırdı",
   "bd6": true,
@@ -4355,24 +4374,5 @@
   ],
   "ts": 1797517410.0,
   "tarih": "17.12.2026 19:06"
- },
- {
-  "id": "6d98c78d0a503b3eb6c446792dc97822",
-  "baslik_tr": "The Witcher 4 geliştiricisi CD Projekt Red, Iorveth karakterinin oyunda neden yer alacağını açıkladı",
-  "bd6": true,
-  "ozet": "The Witcher 2 oyununda sevilen elfin asireti Iorveth, The Witcher 3'te yer almamıştı. CD Projekt Red geliştiricileri, yeni oyunda Cintra bölgesindeki kurguya bu karakterin tam olarak uyduğunu ve hikaye için biçilmiş kaftan olduğunu belirtti.",
-  "link": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.57,
-  "linkler": [
-   "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red"
-  ],
-  "basliklar": [
-   "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4"
-  ],
-  "ts": 1797511170.0,
-  "tarih": "17.12.2026 19:07"
  }
 ]
