@@ -253,14 +253,21 @@
   "ozet": "Başarımlara göre GTA 6 ana hikayesini bitiren oyuncuların oranı PlayStation ve Xbox platformlarında yalnızca yüzde 11 civarında seyrediyor. Oyuncuların büyük kısmı Vice City haritasında vakit geçirmeyi tercih ederken, bu oranın çevrimiçi mod çıkana kadar yavaşça artması bekleniyor.",
   "link": "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-vice-city-style-01-1797875587854.jpg",
   "puan": 5.82,
   "linkler": [
-   "https://www.ign.com/articles/gta-6-main-story-completion-rate-low"
+   "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
+   "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies"
   ],
   "basliklar": [
-   "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story"
+   "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story",
+   "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3"
   ],
   "ts": 1797875710.0,
   "tarih": "21.12.2026 22:23"
