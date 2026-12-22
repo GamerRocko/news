@@ -1,5 +1,164 @@
 [
  {
+  "id": "1140068bdc9f98c645c8dc2ef0b6c6d5",
+  "baslik_tr": "Bir oyuncu beş dolara bilgisayarını ve televizyonunu uyandıran sistem geliştirdi",
+  "bd6": true,
+  "ozet": "Bir Reddit kullanıcısı, sadece beş dolar harcayarak Steam Controller ile bilgisayarı ve televizyonu uzaktan uyandırmayı başaran özel bir devre kartı geliştirdi. Cihaz, Bluetooth sinyalleri ve Home Assistant entegrasyonu sayesinde çalışıyor.",
+  "link": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/PPeUgPLyMSJCkf7eAxhwhZ-1920-80.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/"
+  ],
+  "basliklar": [
+   "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too"
+  ],
+  "ts": 1797947049.0,
+  "tarih": "22.12.2026 17:06"
+ },
+ {
+  "id": "5d2055a97db9a3beb42f216b0bc38696",
+  "baslik_tr": "RTX 5060 ekran kartlı MSI Crosshair A16 HX dizüstü bilgisayar dikkat çeken bir indirimle satışta",
+  "bd6": true,
+  "ozet": "Yılbaşı yaklaşırken uygun fiyatlı bir oyuncu dizüstü bilgisayarı arayanlar için MSI Crosshair A16 HX modeli cazip bir seçenek olarak öne çıkıyor. On bin dokuz yüz doksan dokuz dolar fiyat etiketiyle satılan cihaz, on iki çekirdekli AMD Ryzen 7 8840HX işlemci, 240 Hz ekran ve 1 TB SSD depolama alanı sunuyor. Yüzde yüz on beş güç limitine sahip RTX 5060 ekran kartı barındıran bu taşınabilir bilgisayar, sınıfına göre oldukça güçlü teknik özellikleriyle dikkat çekiyor.",
+  "link": "https://www.pcgamer.com/hardware/gaming-laptops/if-youve-got-everyone-elses-gifts-sorted-this-12-core-rtx-5060-gaming-laptop-for-usd1-099-would-make-a-great-christmas-present-to-yourself/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/wzhA8VZsutjWgkhhmhhhSQ-1920-80.jpg",
+  "puan": 5.85,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/gaming-laptops/if-youve-got-everyone-elses-gifts-sorted-this-12-core-rtx-5060-gaming-laptop-for-usd1-099-would-make-a-great-christmas-present-to-yourself/"
+  ],
+  "basliklar": [
+   "If you’ve got everyone else’s gifts sorted, this  12-core RTX 5060 gaming laptop for $1,099 would make a great Christmas present to yourself"
+  ],
+  "ts": 1797943953.0,
+  "tarih": "22.12.2026 17:07"
+ },
+ {
+  "id": "7ecd671759d41917c8822f881de5eaf2",
+  "baslik_tr": "Xbox Live çöktü ve oyuncular hesaplarına erişemiyor",
+  "bd6": true,
+  "ozet": "Xbox Live sisteminde yaşanan kesinti nedeniyle oyuncular hesaplarına giriş yapamıyor ve tek kişilik oyunları oynamakta zorlanıyor. Xbox Destek ekibi sorunun araştırıldığını duyururken, uzmanlar çevrimdışı moda geçilmesini öneriyor.",
+  "link": "https://kotaku.com/xbox-live-is-down-along-with-most-of-microsoft-services-360-2001012157",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/xbox-online-services-are-down-in-widespread-outage-but-microsoft-is-working-on-the-issue/"
+   }
+  ],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/xbox-red-ring3-1280x720.jpg",
+  "puan": 5.82,
+  "linkler": [
+   "https://kotaku.com/xbox-live-is-down-along-with-most-of-microsoft-services-360-2001012157",
+   "https://www.gamesradar.com/games/xbox-online-services-are-down-in-widespread-outage-but-microsoft-is-working-on-the-issue/"
+  ],
+  "basliklar": [
+   "Xbox Live Is Down Right Now, With Players Locked Out Of Their Accounts",
+   "Xbox online services are down in widespread outage but Microsoft is \"working on the issue\""
+  ],
+  "ts": 1797943213.0,
+  "tarih": "22.12.2026 17:07"
+ },
+ {
+  "id": "9510b0114bd1d902f3f8762917070a56",
+  "baslik_tr": "Bungie ve Halo yapım sürecini konu alacak mizahi komedi filmi duyuruldu",
+  "bd6": true,
+  "ozet": "Bungie ekibinin ve ilk oyunun geliştirilme sürecini konu alan Halo'd adlı satirsel komedi filmi geliyor. Steve Haske'nin eserine dayanan yapımın senaryosunu Sam Mazany ile David Schneider kaleme alacak. Oyuncu kadrosunda Ólafur Darri Ólafsson'un yer alacağı filmin çekimlerinin 2027 yılında başlaması planlanıyor.",
+  "link": "https://kotaku.com/halo-bungie-movie-satirical-comedy-halod-olafsson-microsoft-343-2001012135",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/halod-1280x720.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://kotaku.com/halo-bungie-movie-satirical-comedy-halod-olafsson-microsoft-343-2001012135"
+  ],
+  "basliklar": [
+   "The Origin Story Of Halo Is Being Made Into A ‘Satirical Comedy’ Movie"
+  ],
+  "ts": 1797942611.0,
+  "tarih": "22.12.2026 17:07"
+ },
+ {
+  "id": "55dd7424cc7a5482d8602151e46d3d0d",
+  "baslik_tr": "BioShock yaratıcısı Ken Levine yeni yapım için kısa süreliğine danışmanlık yaptığını açıkladı",
+  "bd6": true,
+  "ozet": "BioShock serisinin yaratıcısı Ken Levine, geliştirme aşamasındaki yeni BioShock yeniden yapımı için 2K ile kısa bir görüşme gerçekleştirdiğini ve oyunda büyük bir rolü olmadığını belirtti. Certain Affinity tarafından geliştirilen ve 2028 yılında çıkması planlanan yapım hakkında konuşan Levine, bu tür projelerde her zaman işe yarayıp yaramayacağına dair bir risk bulunduğunu ifade etti.",
+  "link": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.79,
+  "linkler": [
+   "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k"
+  ],
+  "basliklar": [
+   "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\""
+  ],
+  "ts": 1797942340.0,
+  "tarih": "22.12.2026 17:07"
+ },
+ {
+  "id": "ad5a6674e04dd0b525edc027494f8fe3",
+  "baslik_tr": "Zelda: Ocarina of Time oyunu ABD pazarında Modern Warfare 4 satışlarını geride bıraktı",
+  "bd6": true,
+  "ozet": "Circana analisti Mat Piscatella, 2026 yılı kasım ayı satış tahminlerini paylaştı. Açıklanan verilere göre The Legend of Zelda: Ocarina of Time yeniden yapımı, satış listesinde beşinci sırada yer alan Call of Duty: Modern Warfare 4 yapımını geride bırakmayı başardı. Bu durum, Activision yöneticisi Tyler Bahl'ın daha önce yaptığı açıklamalarla tezat oluşturdu.",
+  "link": "https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-is-outselling-modern-warfare-4-in-the-us-analyst-says-months-after-an-activision-exec-called-call-of-duty-and-gta-6-the-the-2-biggest-games-of-the-year/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/z4DqNyWzmYeWeysAvkQjgR-1920-80.jpg",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-is-outselling-modern-warfare-4-in-the-us-analyst-says-months-after-an-activision-exec-called-call-of-duty-and-gta-6-the-the-2-biggest-games-of-the-year/"
+  ],
+  "basliklar": [
+   "Zelda: Ocarina of Time is outselling Modern Warfare 4 in the US, analyst says"
+  ],
+  "ts": 1797942174.0,
+  "tarih": "22.12.2026 17:08"
+ },
+ {
+  "id": "8d0c426c20718c881c3b26ce4606cf6a",
+  "baslik_tr": "GTA 6 haritalama projesi sona erdi ancak arkasındaki ekip için çalışma henüz yeni başlıyor",
+  "bd6": true,
+  "ozet": "Rockstar hayranları, sızıntılar ve fragmanlar sayesinde GTA 6 haritasını yıllarca titizlikle çıkardı. Topluluk, farklı açılardan elde edilen görselleri ve gerçek Florida fotoğraflarını karşılaştırarak binaları ve bölgeleri triangülasyon yöntemiyle yerleştirdi. Cyberleek sızıntıları ve Xbox kaynak kodları, ekibin harita yükseltilerini ve topoğrafyasını tam olarak ayarlamasını sağladı.",
+  "link": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/22/gtavi-55-1797936668395.jpg",
+  "puan": 5.6,
+  "linkler": [
+   "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun"
+  ],
+  "basliklar": [
+   "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun"
+  ],
+  "ts": 1797936831.0,
+  "tarih": "22.12.2026 17:08"
+ },
+ {
+  "id": "5422468e3e5e1eefea668234e273e583",
+  "baslik_tr": "Bağımsız yapımcının oyununu yirmi dakikada yapay zekayla kopyalayan kişi ders vermek istediğini söyledi",
+  "bd6": true,
+  "ozet": "Rozz Games adlı bağımsız geliştirici, beş yıldır geliştirdiği SPGP Super Polygon Grand Prix oyununun yapay zeka kullanılarak yirmi dakikada kopyalanmasının ardından sektörden ayrılma kararı aldı. Oyunu kopyalayan drhalto adlı kullanıcı, bu hamleyi geliştiriciye yapay zeka karşıtlığı nedeniyle ders vermek amacıyla yaptığını belirtti. Geliştirici, yaşananların ardından topluluktan yoğun taciz gördüğünü ve oyunun tam sürümünü ocak ayında tamamladıktan sonra sektörü bırakacağını ifade etti.",
+  "link": "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/22/ss-f9729261adee14c66cbd95cb698854df1bd702ce-1920x1080-1797932074299.jpg",
+  "puan": 5.52,
+  "linkler": [
+   "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai"
+  ],
+  "basliklar": [
+   "Person Who Used ChatGPT to Clone Indie Dev's Game in 20 Minutes Says He Wanted to Teach Him a Lesson for Being anti-AI"
+  ],
+  "ts": 1797934517.0,
+  "tarih": "22.12.2026 17:09"
+ },
+ {
   "id": "b0efe4c0094f1efd7001b1900bd44034",
   "baslik_tr": "PlayStation Portal cihazı GTA 6 ile birlikte yeniden değer kazandı",
   "bd6": true,
@@ -63,14 +222,21 @@
   "ozet": "Ünlü yayıncı xQc, Claude yapay zeka aracını kullanarak henüz çıkmamış Steam bağımsız oyunu Basement to the Sky yapımına çok benzeyen bir oyun kodladı. Oyunun geliştiricisi Orange3000K, xQc'nin yayında oyunun sayfasına bakarak benzer bir projeyi hayata geçirmesinden ötürü endişe duyduğunu ve stres yaşadığını belirtti. Geliştirici, yayıncıya e-posta yoluyla ulaştığını ancak henüz bir yanıt alamadığını ifade etti.",
   "link": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
   "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/xqc-basement-to-the-sky-indie-game-ai-copycat-controversy/"
+   }
+  ],
   "gorsel": "https://kotaku.com/app/uploads/2026/12/XQCs-vibecoded-version-of-Basement-To-The-Sky-Twitch-1280x720.jpg",
   "puan": 5.94,
   "linkler": [
-   "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132"
+   "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+   "https://www.polygon.com/xqc-basement-to-the-sky-indie-game-ai-copycat-controversy/"
   ],
   "basliklar": [
-   "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo"
+   "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
+   "Twitch Streamer xQc Under Fire After Vibe Coding Indie Game Copycat"
   ],
   "ts": 1797939528.0,
   "tarih": "22.12.2026 15:07"
@@ -127,7 +293,8 @@
    "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830"
   ],
   "basliklar": [
-   "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year"
+   "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
+   "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year"
   ],
   "ts": 1797937229.0,
   "tarih": "22.12.2026 15:08"
@@ -4219,172 +4386,5 @@
   ],
   "ts": 1797533209.0,
   "tarih": "17.12.2026 23:07"
- },
- {
-  "id": "02321986870f8505090cc81068634ad7",
-  "baslik_tr": "Sony CEO'su Hiroki Totoki yapay zeka ve yaratıcılık hakkında konuştu",
-  "bd6": true,
-  "ozet": "Sony CEO'su Hiroki Totoki, yapay zeka teknolojisinin yaratıcı süreçleri hızlandırma potansiyeline sahip olduğunu ancak her yapay zeka içeriğinin popüler olmayacağını belirtti. İnsanların sanatçıların kendi hikayelerinden etkilendiğini vurgulayan Totoki, yapay zekanın maliyetleri düşürme ve içerik üretimini verimli hale getirme konusunda faydalı olabileceğini ifade etti.",
-  "link": "https://www.gamesradar.com/games/sony-ceo-knows-its-easy-to-believe-ai-will-disrupt-the-content-industry-but-people-are-drawn-to-the-stories-of-the-artists-themselves/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/Ew9bQTUUihnM5rx7nh6UHD-1920-80.jpg",
-  "puan": 5.82,
-  "linkler": [
-   "https://www.gamesradar.com/games/sony-ceo-knows-its-easy-to-believe-ai-will-disrupt-the-content-industry-but-people-are-drawn-to-the-stories-of-the-artists-themselves/",
-   "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376"
-  ],
-  "basliklar": [
-   "In the age of AI, Sony CEO knows \"people are drawn to the stories of the artists themselves\"",
-   "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’"
-  ],
-  "ts": 1797532909.0,
-  "tarih": "17.12.2026 23:07"
- },
- {
-  "id": "31bd5a7b099ed5a74fac89f90091962f",
-  "baslik_tr": "Lost Records: Bloom & Rage oyununun televizyon uyarlaması geliyor",
-  "bd6": true,
-  "ozet": "Don't Nod geliştiricisi, 2025 çıkışlı oyunu Lost Records: Bloom & Rage için bir televizyon dizisi uyarlaması yapılacağını duyurdu. Warner Bros. Television projenin haklarını satın aldı ve yapımcılığı 72nd Street Productions ile Story Kitchen üstleniyor. Bu dizi anlaşması, gelir düşüşü yaşayan ve mali zorluklarla karşı karşıya kalan stüdyo için moral oldu.",
-  "link": "https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/lost-records-four-characters.jpg",
-  "puan": 5.79,
-  "linkler": [
-   "https://www.polygon.com/lost-records-bloom-and-rage-tv-show-announced-life-is-strange-dont-nod/"
-  ],
-  "basliklar": [
-   "Life Is Strange’s Spiritual Successor Officially Lands a TV Show"
-  ],
-  "ts": 1797531935.0,
-  "tarih": "17.12.2026 23:07"
- },
- {
-  "id": "7cab7e4f6da0f007110e60ac98695933",
-  "baslik_tr": "Noita oyunundaki göz bulmacası yedi yılın ardından yapay zeka yardımıyla çözüldü",
-  "bd6": true,
-  "ozet": "Noita oyununun topluluğunun yedi yıldır çözmeye çalıştı karmaşık göz bulmacaları, yapay zeka kullanılarak çözüme ulaştırıldı. Bu durum oyun topluluğu içinde farklı tepkilere neden oldu. Bazı oyuncular yapay zekanın başarısını hayranlıkla karşılarken, bazıları ise sürecin bulmacayla bizzat uğraşmanın anlamını yitirdiğini savundu.",
-  "link": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/hdSiuYBDAzk6Bo3VDpxYLD-1920-80.jpg",
-  "puan": 5.77,
-  "linkler": [
-   "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/"
-  ],
-  "basliklar": [
-   "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-   "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'"
-  ],
-  "ts": 1797531270.0,
-  "tarih": "17.12.2026 23:07"
- },
- {
-  "id": "760d2747e70898fde6505700ec61fa4d",
-  "baslik_tr": "BioWare'in kapanışı hakkında Mass Effect ve Dragon Age oyuncusundan açıklamalar",
-  "bd6": true,
-  "ozet": "Tomb Raider, Mass Effect ve Dragon Age yapımlarıyla tanınan oyuncu Alix Wilton Regan, BioWare stüdyosunun kapanmasını hayal kırıklığı ve adaletsizlik olarak nitelendirdi. Haber detaylarında stüdyonun video oyun kültürü için önemine vurgu yapılırken, Larian ve Remedy gibi geliştiricilerin BioWare'in kurduğu temeller üzerinde yükseldiği ifade edildi.",
-  "link": "https://www.gamesradar.com/games/rpg/rpgs-like-baldurs-gate-3-stand-on-the-shoulders-of-what-bioware-helped-build-says-mass-effect-and-dragon-age-star/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/sNVjsSTFAEaGhD6nTpGSJT-1920-80.jpg",
-  "puan": 5.68,
-  "linkler": [
-   "https://www.gamesradar.com/games/rpg/rpgs-like-baldurs-gate-3-stand-on-the-shoulders-of-what-bioware-helped-build-says-mass-effect-and-dragon-age-star/"
-  ],
-  "basliklar": [
-   "RPGs like Baldur's Gate 3 \"stand on the shoulders of what BioWare helped build,\" says Mass Effect and Dragon Age star"
-  ],
-  "ts": 1797528818.0,
-  "tarih": "17.12.2026 23:07"
- },
- {
-  "id": "acfffa6bdc9a37436e8b232aad53de00",
-  "baslik_tr": "GTA 6 oyuncuları oyunun Lucia'yı Jason'dan daha fazla hedef aldığını öne sürüyor",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 oyuncuları arasında, oyunun ana karakterlerden Jason ile Lucia'ya aynı şekilde yaklaşmadığına dair bir inanç yayılıyor. Sosyal medyada viral olan ve Lucia'nın daha fazla şiddete veya kazaya maruz kaldığını öne süren videolar \"Lucia teorisi\" olarak adlandırılıyor. Bazı içerik üreticileri bu durumu test etmek için incelemeler yaparken, oyuncular yapay zeka ve NPC tepkilerinin cinsiyete göre değiştiğini düşünüyor. Ancak bu tür etkileşimlerin karakterlerin cinsiyetine göre gerçekçi senaryolar sunmak amacıyla tasarlandığı da ifade ediliyor.",
-  "link": "https://www.polygon.com/gta-6-lucia-theory-explained/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-holds-gun.jpg",
-  "puan": 5.68,
-  "linkler": [
-   "https://www.polygon.com/gta-6-lucia-theory-explained/"
-  ],
-  "basliklar": [
-   "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason"
-  ],
-  "ts": 1797528618.0,
-  "tarih": "17.12.2026 23:08"
- },
- {
-  "id": "b0015a43626666ee0d80898ec289e023",
-  "baslik_tr": "Steam 2026 Kış indirimi başladı",
-  "bd6": true,
-  "ozet": "Geleneksel Steam 2026 Kış İndirimi binlerce oyunda büyük indirimlerle oyuncularla buluştu. Etkinlik kapsamında ayrıca Steam Ödülleri oylaması da başlarken, kazanan isimler 2 Ocak tarihinde duyurulacak. Oyuncular aynı zamanda kişisel Steam Replay verilerine de erişebiliyor. İndirim dönemi 4 Ocak tarihine kadar devam edecek.",
-  "link": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/G7NbZ2yghHahJFD5etbckd-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-   "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/"
-  ],
-  "basliklar": [
-   "The Steam Winter Sale returns for 2026",
-   "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026"
-  ],
-  "ts": 1797530467.0,
-  "tarih": "17.12.2026 21:06"
- },
- {
-  "id": "8590b0b10bc39d8925937981b9905ab6",
-  "baslik_tr": "CD Projekt Red yöneticileri lady gagaiın The Witcher 4 sürecindeki çalışmalarını anlattı",
-  "bd6": true,
-  "ozet": "CD Projekt Red yetkilileri, Lady Gaga'nın The Witcher 4 yapımındaki Aurelia karakterine büyük bir tutkuyla yaklaştığını belirtti. Geliştiriciler, ünlü ismin projeye erken aşamadan itibaren soruları ve fikirleriyle katkı sağladığını vurguladı.",
-  "link": "https://www.gamesradar.com/games/the-witcher/quote-of-the-day-from-witcher-4-dev-on-lady-gaga-she-is-aurelia-she-is-on-all-the-layers-amazing/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/LrR4yUNpygotVwyvxwoVoS-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/the-witcher/quote-of-the-day-from-witcher-4-dev-on-lady-gaga-she-is-aurelia-she-is-on-all-the-layers-amazing/"
-  ],
-  "basliklar": [
-   "Witcher 4 dev on Lady Gaga: \"She is Aurelia, she is, on all the layers, amazing\""
-  ],
-  "ts": 1797530400.0,
-  "tarih": "17.12.2026 21:06"
- },
- {
-  "id": "113f747a4db935d49204800d1ab84bab",
-  "baslik_tr": "Sga geliştiricisi RGG Studio yeni oyunu Stranger Than Heaven için demo yayınladı",
-  "bd6": true,
-  "ozet": "RGG Studio, Yakuza evreninde geçen yeni aksiyon macera oyunu Stranger Than Heaven için bir prolog demosu yayınladı. PlayStation 5 ve Xbox Series platformları için çıkan demoda oyuncular 1915 Kokura dönemini deneyimleyebilirken, ilerlemeleri oyunun 15 Ocak 2027'deki çıkışına aktarılabilecek. Demoyu oynayanlar ayrıca Bamboo Bokuto silahına sahip olacak.",
-  "link": "https://www.polygon.com/stranger-than-heaven-playable-prologue-released/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-06-at-3-53-56-pm.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.polygon.com/stranger-than-heaven-playable-prologue-released/"
-  ],
-  "basliklar": [
-   "Sega’s Massive Like a Dragon Spinoff Is Officially Playable Now Ahead of 2027 Release"
-  ],
-  "ts": 1797529978.0,
-  "tarih": "17.12.2026 21:06"
  }
 ]
