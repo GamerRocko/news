@@ -1,5 +1,24 @@
 [
  {
+  "id": "770292685bf3ea085f567f26b68b567d",
+  "baslik_tr": "Saber Interactive ekibi Mass Effect serisini canlandırma fikrini değerlendirmiş",
+  "bd6": true,
+  "ozet": "Saber Interactive yöneticisi Karch, stüdyo içinde Mass Effect serisini devam ettirme ihtimalini görüştüklerini açıkladı. Karch, serinin hak sahibi EA ile bu durumun konuşulup konuşulmadığını bilmediğini ancak projeyi ele almaları halinde serinin eski geliştiricileriyle çalışmayı çok isteyeceklerini belirtti. BioWare kurucu ortağı Trent Oster da daha önce benzer bir girişimde bulunmuş, ancak yatırımcı bulma konusunda zorluk yaşandığı ifade edilmişti. Öte yandan EA'in hakları satmaya yanaşmayabileceği de vurgulanıyor.",
+  "link": "https://www.gamesradar.com/games/mass-effect/star-wars-kotor-remake-devs-discussed-reviving-mass-effect-ceo-says-but-itd-need-to-be-done-respectfully-with-the-help-of-experts/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/YoHjYzC6L5uhG7SGFhDffn-1920-80.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.gamesradar.com/games/mass-effect/star-wars-kotor-remake-devs-discussed-reviving-mass-effect-ceo-says-but-itd-need-to-be-done-respectfully-with-the-help-of-experts/"
+  ],
+  "basliklar": [
+   "Star Wars KOTOR Remake devs discussed reviving Mass Effect, CEO says"
+  ],
+  "ts": 1798042456.0,
+  "tarih": "23.12.2026 19:50"
+ },
+ {
   "id": "f5b33e3e646887e17908051ecd5c7bb2",
   "baslik_tr": "Final Fantasy 7 üçlemesinin yönetmeni Naoki Hamaguchi yapımın üç parçaya bölünmesinin doğru bir karar olduğunu söylüyor",
   "bd6": true,
@@ -146,14 +165,21 @@
   "ozet": "Bir The Legend of Zelda hayranı, canlı aksiyon filminin ilk fragmanında serinin tanınmış grubu Bilgeler'e dair ipuçları yer aldığını iddia etti. Fragmandaki farklı ırklara ait karakterlerin ve Ruh Taşları'na benzer nesnelerin görünmesi, filmin Bilgeler etrafında şekillenen bir macerayı konu alabileceği ihtimalini gündeme getirdi.",
   "link": "https://www.gamesradar.com/entertainment/fantasy-movies/one-legend-of-zelda-fan-has-a-theory-that-the-sages-are-hiding-in-plain-sight-in-the-movies-first-trailer/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/He3EH8K2y8PsV32DKqGTzV-1920-80.jpg",
   "puan": 5.97,
   "linkler": [
-   "https://www.gamesradar.com/entertainment/fantasy-movies/one-legend-of-zelda-fan-has-a-theory-that-the-sages-are-hiding-in-plain-sight-in-the-movies-first-trailer/"
+   "https://www.gamesradar.com/entertainment/fantasy-movies/one-legend-of-zelda-fan-has-a-theory-that-the-sages-are-hiding-in-plain-sight-in-the-movies-first-trailer/",
+   "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963"
   ],
   "basliklar": [
-   "One Legend of Zelda fan has a theory that the Sages are hiding in plain sight in the movie's first trailer"
+   "One Legend of Zelda fan has a theory that the Sages are hiding in plain sight in the movie's first trailer",
+   "The Zelda Movie Trailer Might Have Just Teased One Of The Series’ Coolest Mechanics"
   ],
   "ts": 1798026826.0,
   "tarih": "23.12.2026 15:06"
@@ -804,6 +830,10 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
+   },
+   {
+    "ad": "GamesRadar",
+    "link": "https://www.gamesradar.com/games/after-cloning-a-game-live-on-stream-xqc-tells-the-indie-dev-he-plagiarized-that-his-ai-generated-version-is-better-so-you-have-to-lock-in/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg",
@@ -811,12 +841,14 @@
   "linkler": [
    "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
    "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
-   "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
+   "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+   "https://www.gamesradar.com/games/after-cloning-a-game-live-on-stream-xqc-tells-the-indie-dev-he-plagiarized-that-his-ai-generated-version-is-better-so-you-have-to-lock-in/"
   ],
   "basliklar": [
    "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
    "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone",
-   "Backlash erupts as popular streamer xQc AI-clones indie game live on camera"
+   "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+   "After cloning a game live on stream, xQc tells the dev he copied that his gen-AI version is \"better\""
   ],
   "ts": 1797964804.0,
   "tarih": "22.12.2026 23:07"
@@ -3065,7 +3097,8 @@
   "basliklar": [
    "What free games are on Epic Games Store today (Dec. 20)?",
    "What free games are on Epic Games Store today (Dec. 21)?",
-   "What free games are on Epic Games Store today (Dec. 22)?"
+   "What free games are on Epic Games Store today (Dec. 22)?",
+   "What free games are on Epic Games Store today (Dec. 23)?"
   ],
   "ts": 1797783023.0,
   "tarih": "20.12.2026 19:17"
@@ -4396,24 +4429,5 @@
   ],
   "ts": 1797615306.0,
   "tarih": "18.12.2026 21:06"
- },
- {
-  "id": "a37eaf72ee89c67e5aa80b699df3c26f",
-  "baslik_tr": "CD Projekt, The Witcher 4 oyununa tamamen yeni canavarlar ekleyecek ve eskileri yeniden tasarlayacak",
-  "bd6": true,
-  "ozet": "CD Projekt, The Witcher 4 oyununda yepyeni canavarların yer alacağını ve eski canavarların baştan aşağı yenilendiğini açıkladı. Oyun direktörü Sebastian Kalemba, Kürelerin Birleşimi olayının dünyaya yeni yaratıklar getireceğini belirtti. Stüdyo, oyuncuların profesyonel bir canavar avcısı gibi hissetmesini sağlayacak sürükleyici bir deneyim sunmayı amaçlıyor.",
-  "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/"
-  ],
-  "basliklar": [
-   "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'"
-  ],
-  "ts": 1797614422.0,
-  "tarih": "18.12.2026 21:07"
  }
 ]
