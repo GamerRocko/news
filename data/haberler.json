@@ -1,5 +1,43 @@
 [
  {
+  "id": "c78c246f3133640abc4130c2b8e45dba",
+  "baslik_tr": "Fable yaratıcısı Peter Molyneux, GTA 6 oyununun nesilde bir kez gelebilecek bir yapım olduğunu söyledi",
+  "bd6": true,
+  "ozet": "Fable serisinin yaratıcısı Peter Molyneux, GTA 6 oyunundan etkilendiğini belirterek oyunun nesilde bir kez karşımıza çıkabilecek bir yapım olduğunu ifade etti. Molyneux, devasa dünyası ve birbirine uyumlu sistemleriyle bu projenin büyük bir başarı olduğunu vurgulayarak RockstarGames ekibini tebrik etti.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/N6rB5F3mBGz4tn4FbYbZkF-1920-80.jpg",
+  "puan": 5.84,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/"
+  ],
+  "basliklar": [
+   "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\""
+  ],
+  "ts": 1797986987.0,
+  "tarih": "23.12.2026 05:06"
+ },
+ {
+  "id": "5a751fbd3877558233eb9d17bbdb8635",
+  "baslik_tr": "Steam üzerinde dikkat çeken rehin pazarlığı nişancı oyunu Standard Procedures oyuncuların beğenisini kazandı",
+  "bd6": true,
+  "ozet": "Altı kişilik bir ekip tarafından geliştirilen Steam yapımı Standard Procedures, rehin pazarlığı dinamiklerini ve fizik tabanlı komik mekanikleri bir araya getiren bir birinci şahıs nişancı oyunudur. Polisler ve rehin alanlar arasında geçen rekabetçi maçlarda oyuncular para kazanmak için müzakere yapabilir veya tuzaklar kurabilirler. Karmaşık kontrolleri ve ragdoll fizik sistemiyle dikkat çeken yapım, kısa sürede binlerce olumlu inceleme alarak oyuncu kitlesini genişletmeyi başardı.",
+  "link": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/syQzkhrJx5P32ABh68zTLc-1920-80.jpg",
+  "puan": 5.79,
+  "linkler": [
+   "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
+  ],
+  "basliklar": [
+   "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls"
+  ],
+  "ts": 1797985652.0,
+  "tarih": "23.12.2026 05:06"
+ },
+ {
   "id": "7a7aa5028f71e92af7ad93b9c4e32b57",
   "baslik_tr": "Valve, üçüncü taraf Steam etkinlikleri için kuralları katılaştırıyor",
   "bd6": true,
@@ -591,12 +629,14 @@
   "linkler": [
    "https://www.ign.com/articles/nintendo-finally-releases-first-official-the-legend-of-zelda-live-action-movie-trailer",
    "https://kotaku.com/the-legend-of-zelda-movie-trailer-sure-is-leaning-on-breath-of-the-wild-2001012171",
-   "https://www.ign.com/articles/the-legend-of-zelda-movie-nintendo-direct-first-look-trailer"
+   "https://www.ign.com/articles/the-legend-of-zelda-movie-nintendo-direct-first-look-trailer",
+   "https://www.ign.com/articles/the-legend-of-zelda-movie-appears-to-have-used-the-same-locations-as-the-lord-of-the-rings-films-based-on-shots-from-the-trailer"
   ],
   "basliklar": [
    "Nintendo Finally Releases First Official The Legend of Zelda Live-Action Movie Trailer",
    "The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom",
-   "The Legend of Zelda Nintendo Direct: Debut Trailer for Live-Action Movie and Everything Announced"
+   "The Legend of Zelda Nintendo Direct: Debut Trailer for Live-Action Movie and Everything Announced",
+   "The Legend of Zelda Movie Appears to Have Used the Same Locations as The Lord of the Rings Films, Based on Shots from the Trailer"
   ],
   "ts": 1797948910.0,
   "tarih": "22.12.2026 21:14"
@@ -2577,11 +2617,13 @@
   "puan": 5.74,
   "linkler": [
    "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
-   "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books"
+   "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+   "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo"
   ],
   "basliklar": [
    "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
-   "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2"
+   "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+   "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO"
   ],
   "ts": 1797789768.0,
   "tarih": "20.12.2026 23:06"
@@ -4353,43 +4395,5 @@
   ],
   "ts": 1797601521.0,
   "tarih": "18.12.2026 17:06"
- },
- {
-  "id": "ccd7cb19a11505ee4096469a52bc1ada",
-  "baslik_tr": "GTA 6, çıkışından üç hafta sonra oyuncuların oyun süresinin yüzde 55'ini oluşturmaya devam ediyor",
-  "bd6": true,
-  "ozet": "Open World veri araştırma şirketinin raporuna göre GTA 6, çıkışının üzerinden üç hafta geçmesine rağmen oyuncuların toplam oyun süresinin yüzde 55'ini oluşturmayı sürdürüyor. Diğer yapımlar ise kaybettikleri oyuncuların ve ön oynama sürelerinin bir kısmını yavaş yavaş geri kazanmaya başladı. Rainbow Six Siege eski oyun sürelerinin yüzde 99'una ulaşırken, Fortnite ve Call of Duty gibi yapımlar da kısmi bir toparlanma yaşadı. Araştırma ekibi, oyuncuların henüz tamamen eski oyun düzenlerine dönmediğini ve boştaki zamanlarının büyük kısmının diğer oyunlara kaymadığını belirtti.",
-  "link": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-  "kaynak": "GamesIndustry.biz",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/gta-6-cal-hampton-jason-duval.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.93,
-  "linkler": [
-   "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data"
-  ],
-  "basliklar": [
-   "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data"
-  ],
-  "ts": 1797600860.0,
-  "tarih": "18.12.2026 17:07"
- },
- {
-  "id": "1454141a007db53d011ac166d1b7bd37",
-  "baslik_tr": "PS1 klasiği Alundra, yapay zeka ve hırsızlık iddiaları eşliğinde PC'ye çıkış yaptı",
-  "bd6": true,
-  "ozet": "PlayStation 1 dönemi rol yapma oyunu Alundra, güncellenmiş grafik ve kontrollerle Steam üzerinden PC için yeniden yayımlandı. Ancak yapımın arkasındaki ekibin orijinal geliştirici Matrix Corporation veya yayımcı Sony ile bağı bulunmuyor. Görsellerdeki hatalar ve tuhaf portreler, projede üretken yapay zeka kullanıldığı yönünde iddialara yol açtı. Geliştiriciler Steam forumlarında eleştirel gönderileri silerken, telif hakları ve Sony'nin onayı konusundaki soruları geçiştiriyor. Benzer şekilde Team Buddies oyununun yeniden yayımında da benzer suçlamalar ve geliştirici sansürleri yaşanmıştı.",
-  "link": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/ss_0b0dbcb1c7f1cf7dfeb98716e3ef92d42ac3b95b.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft"
-  ],
-  "basliklar": [
-   "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft"
-  ],
-  "ts": 1797600480.0,
-  "tarih": "18.12.2026 17:07"
  }
 ]
