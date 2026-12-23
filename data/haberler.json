@@ -1,5 +1,24 @@
 [
  {
+  "id": "f5b33e3e646887e17908051ecd5c7bb2",
+  "baslik_tr": "Final Fantasy 7 üçlemesinin yönetmeni Naoki Hamaguchi yapımın üç parçaya bölünmesinin doğru bir karar olduğunu söylüyor",
+  "bd6": true,
+  "ozet": "Yönetmen Naoki Hamaguchi, Final Fantasy 7 yeniden yapımının üç ayrı oyun olarak tasarlanmasının başlangıçta tartışma yarattığını ancak serinin kalitesi görüldükçe oyuncuların bu karardan memnun kaldığını belirtti. Yapımcı Yoshinori Kitase ise tek bir oyun yerine üçleme yapmanın ekip için dünya haritası ve dövüş sistemleri konusunda daha fazla alan sağladığını ifade etti.",
+  "link": "https://www.gamesradar.com/games/final-fantasy/even-final-fantasy-7-remake-doubters-are-glad-its-split-into-3-parts-now-director-believes-after-a-turbulent-reaction-to-the-trilogy/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/r3HU5jHG5vnmvVnVkHbmQc-1920-80.jpg",
+  "puan": 5.9,
+  "linkler": [
+   "https://www.gamesradar.com/games/final-fantasy/even-final-fantasy-7-remake-doubters-are-glad-its-split-into-3-parts-now-director-believes-after-a-turbulent-reaction-to-the-trilogy/"
+  ],
+  "basliklar": [
+   "Even Final Fantasy 7 Remake doubters are \"glad\" it's split into 3 parts now, director believes"
+  ],
+  "ts": 1798039095.0,
+  "tarih": "23.12.2026 19:06"
+ },
+ {
   "id": "ba2ed1446800aa4bafb03fed038e8d44",
   "baslik_tr": "Evangelion, Sonic Racing: CrossWorlds oyununa geliyor",
   "bd6": true,
@@ -63,14 +82,21 @@
   "ozet": "Gears of War serisiyle bilinen Cliff Bleszinski, oyun geliştiricilerinin yapay zeka kullanımını gizliden sürdürdüğünü belirtti. Bir podcast yayınında konuşan Bleszinski, bu durumu Hollywood'daki estetik ameliyatlara ve zayıflama ilaçlarına benzeterek neredeyse herkesin bunu yaptığını ancak kimsenin itiraf etmediğini söyledi. Yapay zekayı bir araç olarak kullanan yapımlar ile tamamen yapay zekayla üretilen oyunların birbirinden ayrılması gerektiğini savunan isim, gelecekte yapay zeka destekli oyunlar için uygun etiketlerin kullanılmasını umduğunu ifade etti.",
   "link": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/23/gettyimages-1234739799-1798030424486.jpg",
   "puan": 5.85,
   "linkler": [
-   "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai"
+   "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
+   "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/"
   ],
   "basliklar": [
-   "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic"
+   "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
+   "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'"
   ],
   "ts": 1798030490.0,
   "tarih": "23.12.2026 17:06"
@@ -174,6 +200,10 @@
    {
     "ad": "Kotaku",
     "link": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911"
+   },
+   {
+    "ad": "Game Informer",
+    "link": "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/BgGYpgTpKTAvTFvaMGumCL-1920-80.jpg",
@@ -183,14 +213,16 @@
    "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
    "https://www.polygon.com/hollow-knight-silksong-steelslayer-announcement/",
    "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
-   "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911"
+   "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911",
+   "https://gameinformer.com/2026/12/23/hollow-knight-silksongs-2nd-free-expansion-steelslayer-arrives-next-year"
   ],
   "basliklar": [
    "Silksong's new DLC Steelslayer is coming in 2027, bringing an enemy we've been waiting 9 years for",
    "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
    "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
    "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
-   "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027"
+   "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027",
+   "Hollow Knight: Silksong’s 2nd Free Expansion, Steelslayer, Arrives Next Year"
   ],
   "ts": 1798025252.0,
   "tarih": "23.12.2026 15:06"
@@ -272,14 +304,21 @@
   "ozet": "Obsession yapımıyla tanınan oyuncu Inde Navarrette, bir röportajda sinemada görmek istediği en iyi oyunların Outlast ve The Wolf Among Us olduğunu belirtti. Zengin hikayelere olan hayranlığını dile getiren oyuncu, Outlast oyununun sinema uyarlamasının geliştirilme aşamasında olduğunu ve NEON tarafından hazırlandığını öğrendi. Genç oyuncu ayrıca geçmişte Twitch yayınları yaptığını ve ilerleyen dönemde Resident Evil serisinde seslendirme yapmak istediğini ifade etti.",
   "link": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/obsession-mcu-x-men-inde-navarrete-outlast-wolf-among-us-film/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/23/inde-navarrette-outlast-1797987750048.jpg",
   "puan": 5.63,
   "linkler": [
-   "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made"
+   "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+   "https://www.polygon.com/obsession-mcu-x-men-inde-navarrete-outlast-wolf-among-us-film/"
   ],
   "basliklar": [
-   "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made"
+   "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made",
+   "Obsession’s Breakout Star Officially Names Her Dream Video Game Adaptations"
   ],
   "ts": 1797988013.0,
   "tarih": "23.12.2026 07:06"
@@ -761,17 +800,23 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg",
   "puan": 5.82,
   "linkler": [
    "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
-   "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai"
+   "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
+   "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky"
   ],
   "basliklar": [
    "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
-   "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone"
+   "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone",
+   "Backlash erupts as popular streamer xQc AI-clones indie game live on camera"
   ],
   "ts": 1797964804.0,
   "tarih": "22.12.2026 23:07"
@@ -4369,25 +4414,6 @@
    "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'"
   ],
   "ts": 1797614422.0,
-  "tarih": "18.12.2026 21:07"
- },
- {
-  "id": "e81d1634059b6c5429ac016ea05a6652",
-  "baslik_tr": "Mass Effect oyuncusu Mark Meer aslında uzaylı karakteri seslendirmek istiyormuş",
-  "bd6": true,
-  "ozet": "Mass Effect serisinin erkek ana karakteri Commander Shepard'ı seslendiren Mark Meer, aslında bu rolü beklemediğini ve seride sadece uzaylı bir karakteri oynamak istediğini açıkladı. BioWare ekibine uzaylı türlerinin seslendirmeleri için sunum yapan sanatçı, özellikle Salarian barmeni seslendirmeyi umuyordu. Ancak geliştirici stüdyo onun Shepard yorumunu beğendi ve kendisini başrol için deneme çekimlerine davet etti. Sürecin ardından başrolü alan Meer, yine de bazı uzaylı seslendirmeleri de yaptı.",
-  "link": "https://www.gamesradar.com/games/mass-effect/the-voice-of-mass-effects-male-commander-shepard-wasnt-expecting-the-role-he-just-wanted-to-be-some-alien-i-was-hoping-id-eventually-get-to-play-the-salarian/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/EtxJkYFEP8VyYKdxvu2XGS-1920-80.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.gamesradar.com/games/mass-effect/the-voice-of-mass-effects-male-commander-shepard-wasnt-expecting-the-role-he-just-wanted-to-be-some-alien-i-was-hoping-id-eventually-get-to-play-the-salarian/"
-  ],
-  "basliklar": [
-   "Mass Effect's Commander Shepard actor wasn't expecting the role, he just wanted to be some alien"
-  ],
-  "ts": 1797614189.0,
   "tarih": "18.12.2026 21:07"
  }
 ]
