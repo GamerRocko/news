@@ -1,5 +1,24 @@
 [
  {
+  "id": "522778ae65773764f91cd281f56ca82a",
+  "baslik_tr": "Oyuncu Inde Navarrette, uyarlanmasını istediği video oyunlarını açıkladı",
+  "bd6": true,
+  "ozet": "Obsession yapımıyla tanınan oyuncu Inde Navarrette, bir röportajda sinemada görmek istediği en iyi oyunların Outlast ve The Wolf Among Us olduğunu belirtti. Zengin hikayelere olan hayranlığını dile getiren oyuncu, Outlast oyununun sinema uyarlamasının geliştirilme aşamasında olduğunu ve NEON tarafından hazırlandığını öğrendi. Genç oyuncu ayrıca geçmişte Twitch yayınları yaptığını ve ilerleyen dönemde Resident Evil serisinde seslendirme yapmak istediğini ifade etti.",
+  "link": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/23/inde-navarrette-outlast-1797987750048.jpg",
+  "puan": 5.63,
+  "linkler": [
+   "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made"
+  ],
+  "basliklar": [
+   "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made"
+  ],
+  "ts": 1797988013.0,
+  "tarih": "23.12.2026 07:06"
+ },
+ {
   "id": "c78c246f3133640abc4130c2b8e45dba",
   "baslik_tr": "Fable yaratıcısı Peter Molyneux, GTA 6 oyununun nesilde bir kez gelebilecek bir yapım olduğunu söyledi",
   "bd6": true,
@@ -4368,32 +4387,6 @@
    "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag"
   ],
   "ts": 1797602409.0,
-  "tarih": "18.12.2026 17:06"
- },
- {
-  "id": "2152c2d79d7aaf747ce2b8ea90d4d4de",
-  "baslik_tr": "Sony yöneticisi Hiroki Totoki, PS6 konsolunun şu anda öncelikli olmadığını doğruladı",
-  "bd6": true,
-  "ozet": "Sony CEO'su Hiroki Totoki, şirketin yeni nesle geçiş yapmak için acele etmediğini ve PS6'nın yakın zamanda öncelik taşımadığını açıkladı. Yüksek satış rakamları ve güçlü oyuncu etkileşimi sayesinde PlayStation 5 güçlü kalmaya devam ediyor.",
-  "link": "https://www.polygon.com/sony-playstation-6-not-priority-ceo/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
-   }
-  ],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/c568cfbd5d3e9b5dc1c099420ca32d5d56d0256e.jpg",
-  "puan": 5.96,
-  "linkler": [
-   "https://www.polygon.com/sony-playstation-6-not-priority-ceo/",
-   "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
-  ],
-  "basliklar": [
-   "Sony Boss Officially Confirms the PS6 Is Not a Priority",
-   "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says"
-  ],
-  "ts": 1797601521.0,
   "tarih": "18.12.2026 17:06"
  }
 ]
