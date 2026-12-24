@@ -1,5 +1,24 @@
 [
  {
+  "id": "3abfa4eaa163fc7f997a3f2b7a825d9f",
+  "baslik_tr": "Aralık 2026 için yeni Monopoly Go ücretsiz zar bağlantıları yayınlandı",
+  "bd6": true,
+  "ozet": "Monopoly Go oyuncularının bekleme süresi olmadan ücretsiz zar ve ödüller alabilmesi için yeni bağlantılar paylaşıldı. 15. Seviyeye ulaşan oyuncular bu bağlantıları kullanarak oyun içi hediyeleri toplayabiliyor. Ayrıca günlük bonuslar, görevler ve çıkartma albümleri tamamlanarak da ekstra zar elde edilebiliyor.",
+  "link": "https://www.pcgamesn.com/monopoly-go/dice-links-free",
+  "kaynak": "PCGamesN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2024/04/monopoly-go-dice-links-free-11.jpg",
+  "puan": 3.53,
+  "linkler": [
+   "https://www.pcgamesn.com/monopoly-go/dice-links-free"
+  ],
+  "basliklar": [
+   "Monopoly Go free dice links (December 2026)"
+  ],
+  "ts": 1798045118.0,
+  "tarih": "24.12.2026 15:45"
+ },
+ {
   "id": "1aae9964930135eb0785da9e00f30b5c",
   "baslik_tr": "Valve, Deadlock oyununa eklediği dengesiz yılbaşı eşyalarıyla oyuncuları şaşırtıyor",
   "bd6": true,
@@ -285,14 +304,21 @@
   "ozet": "Pragmata yapımcısı Naoto Oyama, Capcom'un oyun geliştirme sürecindeki başarı sırlarını ve dahili kalite kontrol departmanının önemini paylaştı. Oyama, şirket içindeki sert test geri bildirimlerinin ve sık yapılan ön sürüm oynamalarının oyunların kalitesini doğrudan artırdığını belirtti. Ayrıca bu titiz sürecin ve dahili test sisteminin, Capcom'un son yıllardaki istikrarlı çıkış serisinin temelini oluşturduğunu vurguladı.",
   "link": "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/JChzaEzwGCxm3r7j8bbxrk-1920-80.jpg",
   "puan": 5.89,
   "linkler": [
-   "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/"
+   "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/",
+   "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
   ],
   "basliklar": [
-   "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon"
+   "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon",
+   "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\""
   ],
   "ts": 1798060467.0,
   "tarih": "24.12.2026 01:08"
@@ -400,14 +426,21 @@
   "ozet": "Evil Empire stüdyosu, yapay zeka kullanılarak hazırlanan kötü amaçlı modların artması sebebiyle Brotato oyununun Steam Workshop desteğini geçici olarak askıya aldı. Oyuncuların güvenliğini ön planda tutan geliştiriciler, bundan sonra atölyeye yüklenecek tüm modların yayınlanmadan önce onay sürecinden geçeceğini açıkladı. Tatil dönemi nedeniyle bu sürecin ve yeni mod eklemelerinin bir süre askıda kalacağı belirtildi.",
   "link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
   "puan": 5.96,
   "linkler": [
-   "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+   "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+   "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
   ],
   "basliklar": [
-   "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
+   "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+   "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page"
   ],
   "ts": 1798055319.0,
   "tarih": "23.12.2026 23:06"
@@ -4362,55 +4395,5 @@
   ],
   "ts": 1797647134.0,
   "tarih": "19.12.2026 07:06"
- },
- {
-  "id": "fb092e4ceecb19dc1e882da9c313bfd2",
-  "baslik_tr": "Nintendo, yeni The Legend of Zelda filmi için özel bir Direct duyurdu",
-  "bd6": true,
-  "ozet": "Nintendo, 2027 yılında vizyona girecek olan canlı aksiyon The Legend of Zelda filmine odaklanacak özel bir Direct yayını yapacağını duyurdu. Salı günü gerçekleştirilecek etkinlikte oyuna dair herhangi bir bilgi paylaşılmayacak. Serinin kırk yıllık geçmişinden izler taşıyacak filmin yönetmenliğini Wes Ball üstleniyor.",
-  "link": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/entertainment/live-action-movies/the-legend-of-zelda-movie-nintendo-direct-set-for-next-week/"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/TolZ-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 16.73,
-  "linkler": [
-   "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-   "https://gameinformer.com/2026/12/18/the-first-footage-of-legend-of-zelda-movie-will-premiere-in-a-nintendo-direct-next-week",
-   "https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule",
-   "https://www.gamesradar.com/entertainment/live-action-movies/the-legend-of-zelda-movie-nintendo-direct-set-for-next-week/",
-   "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
-   "https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/"
-  ],
-  "basliklar": [
-   "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-   "The First Footage Of Legend of Zelda Movie Will Premiere In A Nintendo Direct Next Week",
-   "The Legend of Zelda Nintendo Direct Announced for Next Week, Giving First Look at the Live-Action Zelda Movie",
-   "The Legend of Zelda movie Nintendo Direct set for next week, with the first trailer expected to be revealed",
-   "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
-   "How to Watch The Legend of Zelda Movie Direct and What to Expect"
-  ],
-  "ts": 1797609410.0,
-  "tarih": "19.12.2026 05:06"
  }
 ]
