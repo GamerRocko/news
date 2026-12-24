@@ -1,5 +1,24 @@
 [
  {
+  "id": "d5b57d22ae5250099c4084cf40b80187",
+  "baslik_tr": "Fable 4 yapımcıları oyuncuların dünyayı birbirine katmasını eğlenceli buluyor",
+  "bd6": true,
+  "ozet": "Playground Games yöneticisi Ralph Fulton, Fable 4 oyununun oyunculara kaosa neden olma ve kuralları esnetme özgürlüğü sunacağını belirtti. Yapımcıya göre bu tarz özgürlükler oyunculara eğlenceli anlar yaşatacak.",
+  "link": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/"
+  ],
+  "basliklar": [
+   "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'"
+  ],
+  "ts": 1798149730.0,
+  "tarih": "25.12.2026 01:06"
+ },
+ {
   "id": "3a0e6f5a72480b9a1db531bac3167712",
   "baslik_tr": "Fable 4 oyununda romantik ilişkiler ve evlilikler için bir sınır bulunmuyor",
   "bd6": true,
@@ -200,10 +219,12 @@
   "gorsel": "https://cdn.mos.cms.futurecdn.net/9WraauTXtvt6PyL8Xgn8ia-1920-80.jpg",
   "puan": 5.78,
   "linkler": [
-   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-director-is-now-on-his-51st-playthrough-of-the-jrpg-but-hes-only-completed-the-original-4-or-5-times/"
+   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-director-is-now-on-his-51st-playthrough-of-the-jrpg-but-hes-only-completed-the-original-4-or-5-times/",
+   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/"
   ],
   "basliklar": [
-   "Final Fantasy 7 Revelation lead is on his 51st playthrough of the JRPG before it's even out"
+   "Final Fantasy 7 Revelation lead is on his 51st playthrough of the JRPG before it's even out",
+   "Final Fantasy 7 Revelation lets you tone down MAI after players told the devs she was too much"
   ],
   "ts": 1798107548.0,
   "tarih": "24.12.2026 15:06"
@@ -3824,6 +3845,10 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg",
@@ -3834,7 +3859,8 @@
    "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
    "https://www.ign.com/articles/new-mass-effect-game-saber-interactive",
    "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-was-too-big-for-its-original-devs-but-saber-boss-is-so-confident-about-the-rpg-that-he-wishes-it-was-coming-out-tomorrow/"
+   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-was-too-big-for-its-original-devs-but-saber-boss-is-so-confident-about-the-rpg-that-he-wishes-it-was-coming-out-tomorrow/",
+   "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
   ],
   "basliklar": [
    "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
@@ -3842,7 +3868,8 @@
    "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
    "Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game",
    "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-   "Star Wars: Knights of the Old Republic Remake \"was too big\" for its original devs, says Saber CEO"
+   "Star Wars: Knights of the Old Republic Remake \"was too big\" for its original devs, says Saber CEO",
+   "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
   ],
   "ts": 1797789768.0,
   "tarih": "20.12.2026 23:06"
@@ -4300,25 +4327,6 @@
    "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan"
   ],
   "ts": 1797699600.0,
-  "tarih": "19.12.2026 20:51"
- },
- {
-  "id": "c36baf1f7aa8c50bfa966f83b4a00721",
-  "baslik_tr": "BioShock remake oyununun istek listesi sayısı bir milyonu geçti",
-  "bd6": true,
-  "ozet": "Game Awards etkinliğinde duyurulan BioShock remake projesi, bir haftadan kısa sürede bir milyon istek listesini geride bıraktı. Certain Affinity tarafından geliştirilen yapım, 2028 yılının başlarında PC, PS5 ve Xbox Series X/S platformları için çıkış yapacak. Ayrıca Cloud Chamber stüdyosu adını Lightkeeper olarak değiştirirken, Rod Fergusson liderliğindeki ekip BioShock Memento Mori projesi üzerinde çalışıyor. Öte yandan BioShock: Legacy Collection güncellemesi de oyunculara sunuldu.",
-  "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-  "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.83,
-  "linkler": [
-   "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
-  ],
-  "basliklar": [
-   "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
-  ],
-  "ts": 1797697870.0,
   "tarih": "19.12.2026 20:51"
  }
 ]
