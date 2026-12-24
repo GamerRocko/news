@@ -1,5 +1,43 @@
 [
  {
+  "id": "d1c1b4eca7f0aac75578aabfe5f26848",
+  "baslik_tr": "GDC Side Quest podcast programında New York Times şirketinin Crossplay yapımı anlatılıyor",
+  "bd6": true,
+  "ozet": "GDC Side Quest programının son bölümünde, New York Times ekibinden Shafiq Quoraishee ve Amra Khullar, Beth Elderkin'e konuk oldu. Programda şirketin ilk bağımsız mobil oyunu olan Crossplay'in geliştirilme süreci ele alındı. Ekip, Wordle oyunundan çıkarılan derslerin Crossplay yapımına nasıl katkı sağladığını ve bulmaca türündeki yapımların video oyun sektöründeki yerini tartıştı.",
+  "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+  "kaynak": "Game Developer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blta120712b4d060815/6b257f2abcb6ea62faeb12b7/12_15_B_Crossplay.png?width=720&quality=80&disable=upscale",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay"
+  ],
+  "basliklar": [
+   "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay"
+  ],
+  "ts": 1798126440.0,
+  "tarih": "24.12.2026 19:06"
+ },
+ {
+  "id": "022e8aacaaed36faf842f1fc7b18d7e4",
+  "baslik_tr": "Final Fantasy Resonance yapımcısı 3d aksiyon RYO'ların bazı oyuncular için erişilebilir olmadığını belirtti",
+  "bd6": true,
+  "ozet": "Final Fantasy Resonance yapımcısı Keisuke Nakashima, günümüzdeki tamamen üç boyutlu ve aksiyon odaklı rol yapma oyunlarının bazı oyuncular için erişilebilir olmadığını ifade etti. Bu nedenle yapımcılar, oyuncuların kendi hızlarında ilerleyebilmesi amacıyla oyunda iki boyutlu grafiklere ve sıra tabanlı dövüş sistemine yer verdiklerini açıkladı.",
+  "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-resonance-lead-says-3d-action-focused-rpgs-can-be-less-accessible-for-some-players-including-himself-so-he-wanted-to-avoid-the-trend/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/KXouDAgfbzjXpowZ2ruZvM-1920-80.jpg",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-resonance-lead-says-3d-action-focused-rpgs-can-be-less-accessible-for-some-players-including-himself-so-he-wanted-to-avoid-the-trend/"
+  ],
+  "basliklar": [
+   "Final Fantasy Resonance lead says 3D action-focused RPGs can be \"less accessible for some players\""
+  ],
+  "ts": 1798126200.0,
+  "tarih": "24.12.2026 19:06"
+ },
+ {
   "id": "3abfa4eaa163fc7f997a3f2b7a825d9f",
   "baslik_tr": "Aralık 2026 için yeni Monopoly Go ücretsiz zar bağlantıları yayınlandı",
   "bd6": true,
@@ -4301,101 +4339,5 @@
   ],
   "ts": 1797682601.0,
   "tarih": "19.12.2026 16:30"
- },
- {
-  "id": "165519a7a6d3acc46799b66b597dd3ff",
-  "baslik_tr": "Cyan Worlds eş kurucusu Rand Miller emekli oluyor",
-  "bd6": true,
-  "ozet": "Myst serisinin eş kurucusu Rand Miller, stüdyonun kuruluşundan 40 yıl sonra Cyan Worlds'ten emekli olmaya hazırlanıyor. Miller'ın son günü 1 Ocak 2027 olacak. Görevi devralacak isimlerden Hannah Gamiel yeni baş yönetici, Eric A. Anderson ise baş yaratıcı yönetmen olacak. Stüdyo bundan sonra tamamen Myst serisine odaklanacak.",
-  "link": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/"
-   }
-  ],
-  "gorsel": "https://assetsio.gnwcdn.com/myst-atrus.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 7.21,
-  "linkler": [
-   "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-   "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/"
-  ],
-  "basliklar": [
-   "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-   "Rand Miller, creator of Myst, is retiring from Cyan Worlds"
-  ],
-  "ts": 1797616060.0,
-  "tarih": "19.12.2026 11:05"
- },
- {
-  "id": "30501f374762908944d70535177b9ddb",
-  "baslik_tr": "Xbox ve Skydance ortaklığıyla Halo filmi ve Warcraft dizisi geliyor",
-  "bd6": true,
-  "ozet": "Xbox ve Skydance, popüler video oyunları Halo için bir film ve Warcraft için bir dizi projesi üzerinde birlikte çalışacaklarını duyurdu. Daha önce Minecraft ve Call of Duty projelerinde de ortaklık yapan iki şirket, bu yeni uyarlamalarla serilerin zengin evrenini izleyicilerle buluşturmayı hedefliyor. Halo filmi için detaylar henüz netleşmezken, Warcraft dizisinin yapımcılığını Fallout dizisinin de arkasındaki Jonathan Nolan, Lisa Joy ve Athena Wickham üstlenecek.",
-  "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [
-   {
-    "ad": "Kotaku",
-    "link": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879"
-   },
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
-   },
-   {
-    "ad": "GamesIndustry.biz",
-    "link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox"
-   },
-   {
-    "ad": "GamesRadar",
-    "link": "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/"
-   },
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/halo-movie-warcraft-show/"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
-   },
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/2026/12/21/xbox-announces-a-halo-movie-and-warcraft-tv-show"
-   }
-  ],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
-  "puan": 5.79,
-  "linkler": [
-   "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-   "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
-   "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
-   "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-   "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-   "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/",
-   "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
-   "https://www.polygon.com/halo-movie-warcraft-show/",
-   "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-   "https://gameinformer.com/2026/12/21/xbox-announces-a-halo-movie-and-warcraft-tv-show"
-  ],
-  "basliklar": [
-   "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-   "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
-   "New Halo Movie And Warcraft TV Series Announced By Skydance",
-   "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-   "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-   "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
-   "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
-   "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
-   "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-   "Xbox Announces A Halo Movie And Warcraft TV Show"
-  ],
-  "ts": 1797647134.0,
-  "tarih": "19.12.2026 07:06"
  }
 ]
