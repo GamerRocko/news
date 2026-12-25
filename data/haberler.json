@@ -1,5 +1,24 @@
 [
  {
+  "id": "323e40c40b54bd8b2f1d020e04b47d73",
+  "baslik_tr": "PC Gamer Hardware Awards değerlendirmesinde 2026 yılının en iyi bilgisayar oyun kolu GameSir Nova Lite 2 seçildi",
+  "bd6": true,
+  "ozet": "PC Gamer Hardware Awards 2026 kapsamında yapılan değerlendirmede GameSir Nova Lite 2, yılın en iyi bilgisayar oyun kolu seçildi. Otuz dolarlık uygun fiyatıyla dikkat çeken cihaz; Hall effect çubuklar ve tetikler, kablosuz bağlantı desteği, mekanik yön tuşları ve bin hertz tarama hızı gibi özellikler sunuyor. İncelemede plastik gövde hissi ve küçük omuz tuşları gibi bazı eksileri belirtilse de sunduğu fiyat performans oranı bu ödülü kazandırdı.",
+  "link": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/VPMrSuhzLgYJsqYZSQSkFQ-1920-80.png",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/"
+  ],
+  "basliklar": [
+   "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2"
+  ],
+  "ts": 1798207200.0,
+  "tarih": "25.12.2026 17:06"
+ },
+ {
   "id": "36dbe66bb2101c812e5be138341c8462",
   "baslik_tr": "RPS ekibinden ilk yılbaşı şakası",
   "bd6": true,
@@ -693,10 +712,12 @@
   "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2023/11/zzz-codes-billy.jpg",
   "puan": 5.9,
   "linkler": [
-   "https://www.pcgamesn.com/zenless-zone-zero/codes"
+   "https://www.pcgamesn.com/zenless-zone-zero/codes",
+   "https://www.pcgamesn.com/roblox/practical-basketball-codes"
   ],
   "basliklar": [
-   "ZZZ codes (December 2026)"
+   "ZZZ codes (December 2026)",
+   "Practical Basketball codes (December 2026)"
   ],
   "ts": 1798053488.0,
   "tarih": "23.12.2026 23:06"
@@ -4309,24 +4330,5 @@
   ],
   "ts": 1797709289.0,
   "tarih": "19.12.2026 23:05"
- },
- {
-  "id": "c151cf0688aff1e53b5df4d69a782772",
-  "baslik_tr": "Nintendo 3DS tarzından ilham alan 3d metroidvania türündeki Moonblade: The Goddess of the Abyss duyuruldu",
-  "bd6": true,
-  "ozet": "Nintendo 3DS estetiğinden ilham alan 3D metroidvania oyunu Moonblade: The Goddess of the Abyss duyuruldu. Yirmi bin yıldır kapalı olan bir kapının ardında gizlenen içi boş bir dünyada geçen yapımda, mızrak ve tabanca kullanan ana karakter yer alıyor. Henüz çıkış tarihi açıklanmayan oyun için Steam üzerinden istek listesine ekleme yapmak mümkün.",
-  "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/moonblade.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.85,
-  "linkler": [
-   "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years"
-  ],
-  "basliklar": [
-   "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
-  ],
-  "ts": 1797706440.0,
-  "tarih": "19.12.2026 23:06"
  }
 ]
