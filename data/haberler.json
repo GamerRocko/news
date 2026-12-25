@@ -1,5 +1,24 @@
 [
  {
+  "id": "4948fa274d3ca032eeffe0d4a9621185",
+  "baslik_tr": "Path of Exile 2 oyunundaki Karui grubu cumartesi günü büyük bir silah kullanmaya hazırlanıyor",
+  "bd6": true,
+  "ozet": "Path of Exile 2 oyununda mücadele eden Karui grubu, sıralamada geride kalmasının ardından cumartesi günü gizemli bir yolsuzluk silahı salmaya hazırlanıyor. Geliştiricilerin yaptığı duyuruya göre, bu silaha ev sahipliği yapan kaleyi ele geçiren diğer gruplar da silahı kullanma şansı elde edebilir.",
+  "link": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/qprKfUiH7Z4kCRzH9MV8tT-1920-80.jpg",
+  "puan": 5.58,
+  "linkler": [
+   "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
+  ],
+  "basliklar": [
+   "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
+  ],
+  "ts": 1798150636.0,
+  "tarih": "25.12.2026 04:39"
+ },
+ {
   "id": "d5b57d22ae5250099c4084cf40b80187",
   "baslik_tr": "Fable 4 yapımcıları oyuncuların dünyayı birbirine katmasını eğlenceli buluyor",
   "bd6": true,
@@ -4309,24 +4328,5 @@
   ],
   "ts": 1797703200.0,
   "tarih": "19.12.2026 21:05"
- },
- {
-  "id": "f61ebadd2d1384f3693bdc4500ca302b",
-  "baslik_tr": "Resident Evil yapımcısı Shinji Mikami'nin Capcom'u GTA 3 için nasıl ikna ettiğini anlattı",
-  "bd6": true,
-  "ozet": "Resident Evil serisinin geliştiricisi Shinji Mikami, geçmişte yurt dışından getirdiği Grand Theft Auto 3 oyununa hayran kalarak Capcom yönetiminden oyunun Japonca yerelleştirmesini yapmasını istemişti. Mikami'nin bu çabası sonucunda oyun Capcom tarafından Japonya'ya getirildi ve bu süreç Japonya'daki video oyunu derecelendirme kuruluşu CERO'nun kurulmasında rol oynadı.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg",
-  "puan": 5.89,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/"
-  ],
-  "basliklar": [
-   "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan"
-  ],
-  "ts": 1797699600.0,
-  "tarih": "19.12.2026 20:51"
  }
 ]
