@@ -1,5 +1,24 @@
 [
  {
+  "id": "36dbe66bb2101c812e5be138341c8462",
+  "baslik_tr": "RPS ekibinden ilk yılbaşı şakası",
+  "bd6": true,
+  "ozet": "Yılbaşı döneminde okuyucularıyla eğlenceli içerikler paylaşan RPS ekibi, Castlevania temalı bir Noel şakasına yer verdi.",
+  "link": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+  "kaynak": "Rock Paper Shotgun",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026"
+  ],
+  "basliklar": [
+   "The first RPS Christmas Cracker 2026"
+  ],
+  "ts": 1798192800.0,
+  "tarih": "25.12.2026 13:05"
+ },
+ {
   "id": "4948fa274d3ca032eeffe0d4a9621185",
   "baslik_tr": "Path of Exile 2 oyunundaki Karui grubu cumartesi günü büyük bir silah kullanmaya hazırlanıyor",
   "bd6": true,
@@ -4309,24 +4328,5 @@
   ],
   "ts": 1797706440.0,
   "tarih": "19.12.2026 23:06"
- },
- {
-  "id": "814a13333f6fbcc3eeb78616967a153c",
-  "baslik_tr": "Metal Gear Solid 1 oyunu hayran yapımı mod ile 60 FPS desteğine kavuştu",
-  "bd6": true,
-  "ozet": "Metal Gear Solid Master Collection Vol 1 sürümündeki Metal Gear Solid 1 için geliştirilen MGSM2Fix 4.0 modu, oyunun 60 kare hızında çalışmasını sağlıyor. Normalde 30 veya 25 FPS ile sınırlı olan yapım, yeni yama sayesinde oyunculara daha akıcı bir deneyim sunuyor. Mod ayrıca geniş ekran arayüz desteği ve çeşitli hata düzeltmeleri de getiriyor.",
-  "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/vo4xYWMcu8ucogLrMjRgan-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/"
-  ],
-  "basliklar": [
-   "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
-  ],
-  "ts": 1797703200.0,
-  "tarih": "19.12.2026 21:05"
  }
 ]
