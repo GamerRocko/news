@@ -1,5 +1,24 @@
 [
  {
+  "id": "5f72d7adc2ccf7b0ff5b74a7e7ad4a8e",
+  "baslik_tr": "Switch 2 aksesuarları arasında dört veya beş yıldız alan otuz beş ürün belirlendi",
+  "bd6": true,
+  "ozet": "Nintendo konsolunun çıkışından bu yana test edilen Switch 2 aksesuarlarından 35 tanesi dört veya daha yüksek yıldız aldı. Seyahat dock istasyonlarından ergonomik kollara kadar pek çok yan ürün, yüksek puanları hak etmeyi başardı.",
+  "link": "https://www.gamesradar.com/hardware/weve-been-testing-switch-2-accessories-since-the-handhelds-launch-these-are-the-35-gadgets-we-awarded-4-5-stars-or-more/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/tc5YmEScA6Rj3GeCsWHdmc-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesradar.com/hardware/weve-been-testing-switch-2-accessories-since-the-handhelds-launch-these-are-the-35-gadgets-we-awarded-4-5-stars-or-more/"
+  ],
+  "basliklar": [
+   "We've been testing Switch 2 accessories since the handheld's launch, these are the 35 gadgets awarded 4/5 stars or more"
+  ],
+  "ts": 1798210800.0,
+  "tarih": "25.12.2026 19:05"
+ },
+ {
   "id": "323e40c40b54bd8b2f1d020e04b47d73",
   "baslik_tr": "PC Gamer Hardware Awards değerlendirmesinde 2026 yılının en iyi bilgisayar oyun kolu GameSir Nova Lite 2 seçildi",
   "bd6": true,
@@ -4292,43 +4311,5 @@
   ],
   "ts": 1797710956.0,
   "tarih": "20.12.2026 01:06"
- },
- {
-  "id": "47f5743793ec1beb228d0031afba095e",
-  "baslik_tr": "Megabonk yapımcısı vedinad gizli kimliğini açıkladı",
-  "bd6": true,
-  "ozet": "Yaz aylarında büyük bir çıkış yakalayan bağımsız oyun Megabonk'un geliştiricisi vedinad gizli kimliğini duyurdu. Dört yıllık bir aranın ardından YouTube platformuna dönen Dani, yayınladığı yeni videoda vedinad olduğunu doğruladı. Sosyal medya popülaritesi olmadan başarılı olabileceğini kanıtlamak istediğini belirten geliştirici, oyunun geliştirme sürecini de paylaştı. Steam sayfasında geliştirici olarak adı eklenen Dani, oyuna çok oyunculu mod eklemeyi planlıyor.",
-  "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
-   },
-   {
-    "ad": "PC Gamer",
-    "link": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
-   }
-  ],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
-  "puan": 5.95,
-  "linkler": [
-   "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-   "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-   "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-   "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
-  ],
-  "basliklar": [
-   "Megabonk Creator Finally Reveals Their Secret Identity",
-   "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
-   "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-   "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience"
-  ],
-  "ts": 1797709289.0,
-  "tarih": "19.12.2026 23:05"
  }
 ]
