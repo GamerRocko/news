@@ -1,5 +1,43 @@
 [
  {
+  "id": "5a36e9fa90a106ecf714ef3b6aadf1ff",
+  "baslik_tr": "Jak X: Combat Racing oyunu OpenGOAL projesi sayesinde bilgisayara uyarlandı",
+  "bd6": true,
+  "ozet": "Naughty Dog'un popüler serisinin yan oyunu olan Jak X: Combat Racing, OpenGOAL ekibi tarafından hazırlanan resmi olmayan bir beta sürümüyle bilgisayar platformuna taşındı. Çevrim içi desteği henüz bulunmayan bu sürüm, çevrim dışı modlar ve yerel ekran bölme özelliğiyle oynanabiliyor. Geliştirici ekip, projenin tamamında yapay zeka kullanımına karşı katı bir politika izliyor.",
+  "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/PEgvFJKn7TpFp7pZin7suR-1920-80.jpg",
+  "puan": 5.96,
+  "linkler": [
+   "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/"
+  ],
+  "basliklar": [
+   "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port"
+  ],
+  "ts": 1798314266.0,
+  "tarih": "26.12.2026 23:06"
+ },
+ {
+  "id": "cd504aa4df5ef9a91eb636e5f78dccdf",
+  "baslik_tr": "Spike Chunsoft, sızdırılan Danganronpa 2x2 görüntüleri için yasal işlem başlatacağını duyurdu",
+  "bd6": true,
+  "ozet": "Spike Chunsoft şirketi, internette yasadışı yollarla dolaşıma giren Danganronpa 2x2 görüntüleri hakkında uyarıda bulundu. Şirket, sızdırılan içeriklerin kaldırılması için kesin adımlar atacaklarını ve ciddi durumlarda yasal yollara başvuracaklarını belirtti.",
+  "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
+  ],
+  "basliklar": [
+   "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases"
+  ],
+  "ts": 1798309795.0,
+  "tarih": "26.12.2026 23:06"
+ },
+ {
   "id": "01a10fc432b68fd2ea1d1acc9f8405b5",
   "baslik_tr": "Analist tahminine göre PS6 çıkış fiyatı korkulduğu kadar yüksek olmayabilir",
   "bd6": true,
@@ -4283,45 +4321,6 @@
    "The Witcher 4 devs will \"still really, really focus on\" the RPG series' beloved side quests"
   ],
   "ts": 1797782336.0,
-  "tarih": "20.12.2026 19:06"
- },
- {
-  "id": "e453555216cb978560c4388fe96ca149",
-  "baslik_tr": "League of Legends oyununda Aram Mayhem modu rekor kırarak en popüler mod oldu",
-  "bd6": true,
-  "ozet": "Yıl sonu istatistik sitesi YearIn.LoL verilerine göre League of Legends oyununun Aram Mayhem modu, diğer tüm modları büyük bir farkla geride bırakarak en çok oynanan mod oldu. Küresel çapta yaklaşık 500 milyon kez oynanan mod, normal ARAM ve Summoner's Rift modlarını geride bıraktı. Ayrıca Caitlyn en çok tercih edilen şampiyon olurken, Rek'Sai en az seçilen şampiyon olarak kayıtlara geçti.",
-  "link": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
-  ],
-  "basliklar": [
-   "Dang, League of Legends players sure do love ARAM Mayehm",
-   "Dang, League of Legends players sure do love ARAM Mayhem"
-  ],
-  "ts": 1797778800.0,
-  "tarih": "20.12.2026 19:06"
- },
- {
-  "id": "884fef12054e9d4102a944cbdd1ae539",
-  "baslik_tr": "Command & Conquer serisinden esinlenen ücretsiz oyun Firestorm çıktı",
-  "bd6": true,
-  "ozet": "Command & Conquer: Renegade X geliştiricileri Totem Arts, Tiberian Sun oyunundan esinlenen Firestorm adlı ücretsiz FPS ve RTS karışımı yapımı oyuncularla buluşturdu. C&C evreninde geçen ve 48 kişiye kadar destekleyen bu yeni oyun, GDI ile NOD taraflarını büyük ölçekli savaşlarda karşı karşıya getiriyor. EA tarafından onaylanmayan ve lisans unsurları barındıran Firestorm, Steam yerine yalnızca Totem Arts web sitesindeki özel başlatıcı üzerinden indirilebiliyor.",
-  "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR-1920-80.png",
-  "puan": 5.78,
-  "linkler": [
-   "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/"
-  ],
-  "basliklar": [
-   "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious"
-  ],
-  "ts": 1797776388.0,
   "tarih": "20.12.2026 19:06"
  }
 ]
