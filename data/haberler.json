@@ -1,5 +1,81 @@
 [
  {
+  "id": "e301f59f1b7b4b00597893b201a2610b",
+  "baslik_tr": "Steam, Epic Games ve Amazon Luna platformlarında ücretsiz sunulan oyunlar listelendi",
+  "bd6": true,
+  "ozet": "Epic Games yılbaşı kutlamaları kapsamında her gün ücretsiz oyun dağıtırken, Arkane Studios ve Bethesda Softworks yapımı Deathloop sınırlı süreyle oyunculara sunuldu. Öte yandan Xbox hafta sonu deneme oyunlarını atlasa da, Amazon Luna platformunda Amazon Prime üyelerinin alabileceği Arcadia Fallen, Bloodshed, Warhammer 40,000: Space Marine - Master Crafted Edition, WarBreeds, Abriss: Build to Destroy, The Coma 2B: Catacomb ve Unrailed gibi yapımlar yer alıyor.",
+  "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steam-warhammer-space-marine.jpg",
+  "puan": 5.94,
+  "linkler": [
+   "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/"
+  ],
+  "basliklar": [
+   "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)"
+  ],
+  "ts": 1798298433.0,
+  "tarih": "26.12.2026 18:50"
+ },
+ {
+  "id": "12f776011b54234ca41ab83636404dff",
+  "baslik_tr": "Final Fantasy 7 Revelation oyununun sonu, orijinal yapımın çözülmemiş gizemini aydınlatacak",
+  "bd6": true,
+  "ozet": "Yaratıcı yönetmen Tetsuya Nomura, Final Fantasy 7 Revelation oyununun orijinal yapımın sonundaki belirsiz bir gizemi çözeceğini açıkladı. Senarist Kazushige Nojima ise üçlemenin finalinin en başından beri planlandığını belirtti.",
+  "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg",
+  "puan": 5.92,
+  "linkler": [
+   "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelations-ending-resolves-one-mystery-the-original-jrpg-left-hanging-lead-says/"
+  ],
+  "basliklar": [
+   "Final Fantasy 7 Revelation's ending resolves \"one mystery\" the original JRPG left hanging"
+  ],
+  "ts": 1798298062.0,
+  "tarih": "26.12.2026 18:50"
+ },
+ {
+  "id": "0c965b56d9d7e4f6851c8c9916aa5424",
+  "baslik_tr": "Genki Covert Dock 3, taşınabilir yapısıyla Nintendo Switch 2 oyuncularına kolaylık sağlıyor",
+  "bd6": true,
+  "ozet": "Genki Covert Dock 3, cep boyutundaki tasarımı ve 65W güç desteği ile Nintendo Switch 2 kullanıcılarına hareket halindeyken ekrana bağlanma imkanı sunuyor. 4K çözünürlük desteğine sahip olan adaptör, ROG Ally ve Steam Deck gibi el bilgisayarlarıyla da uyumlu çalışıyor.",
+  "link": "https://www.gamesradar.com/hardware/if-i-made-one-upgrade-to-my-switch-2-travel-bag-in-2027-it-would-be-this/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/RQpDXmGCpM8jh6DEdZLEvi-1920-80.jpg",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.gamesradar.com/hardware/if-i-made-one-upgrade-to-my-switch-2-travel-bag-in-2027-it-would-be-this/"
+  ],
+  "basliklar": [
+   "If I made one upgrade to my Switch 2 travel bag in 2027 it would be this"
+  ],
+  "ts": 1798297200.0,
+  "tarih": "26.12.2026 18:51"
+ },
+ {
+  "id": "ce8fe0c28d5140c6c09d1f1d2feb943f",
+  "baslik_tr": "Final Fantasy 7 Rebirth oyununun en ünlü sahnelerinden biri son anda eklenmiş",
+  "bd6": true,
+  "ozet": "Game Informer ile yaptığı bir söyleşide Naoki Hamaguchi, Final Fantasy 7 Rebirth oyunundaki Aerith sahnelerinin yapım sürecine dair detaylar paylaştı. Yapımcı Yoshinori Kitase'nin isteği üzerine oyunun çıkışına bir yıl kala projeye dahil edilen bu sahne, ekip için zorlu bir süreç olsa da yapımın en unutulmaz anları arasına girdi.",
+  "link": "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ff7-promises-to-keep.jpg",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/"
+  ],
+  "basliklar": [
+   "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition"
+  ],
+  "ts": 1798295454.0,
+  "tarih": "26.12.2026 18:51"
+ },
+ {
   "id": "99b4859b7944fe4a911f5cabe13b2c39",
   "baslik_tr": "Rockstar Games şirketinin yaptığı SixM tescili GTA 6 Rp sunucuları için umutları artırdı",
   "bd6": true,
@@ -619,14 +695,21 @@
   "ozet": "Akademik bir araştırma, Steam incelemelerini analiz ederek oyuncuların maliyet düşürmek amacıyla kullanılan üretken yapay zekayı büyük ölçüde reddettiğini ortaya koydu. Oyuncular, bu teknolojinin yaratıcılıktan uzak ve özenilmemiş hissiyat yarattığını belirtirken, insan odaklı ve oyuncu ihtiyaçlarını karşılayan yapay zeka kullanımlarına ise daha olumlu yaklaşabiliyor.",
   "link": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
   "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg",
   "puan": 5.91,
   "linkler": [
-   "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/"
+   "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
+   "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/"
   ],
   "basliklar": [
-   "Steam review study finds players reject gen AI that misses \"what players need\""
+   "Steam review study finds players reject gen AI that misses \"what players need\"",
+   "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends"
   ],
   "ts": 1798061045.0,
   "tarih": "24.12.2026 01:08"
@@ -707,10 +790,12 @@
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg",
   "puan": 5.82,
   "linkler": [
-   "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/"
+   "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+   "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/"
   ],
   "basliklar": [
-   "The Lord of the Rings Officially Heads to Fortnite in New Year's Event"
+   "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+   "Fortnite Officially Announces Lord of the Rings Crossover with Epic Trailer"
   ],
   "ts": 1798058352.0,
   "tarih": "24.12.2026 01:09"
@@ -4238,81 +4323,5 @@
   ],
   "ts": 1797764968.0,
   "tarih": "20.12.2026 15:06"
- },
- {
-  "id": "67765d1aaabeef9c707e1c405baa0624",
-  "baslik_tr": "Popüler Pokémon oyunu Pokémon Unite 2027 yılında kapanıyor",
-  "bd6": true,
-  "ozet": "Beş yıldır yayında olan oynaması ücretsiz MOBA türündeki Pokémon Unite oyununun sunucuları 22 Mart 2027 tarihinde kalıcı olarak kapatılacak. Nintendo Switch, Android ve iOS platformlarında oynanabilen yapımın kapatılma nedeni açıklanmadı. Kararın ardından oyun içi elmas satışları durdurulurken kullanılmayan elmasların iade edileceği belirtildi. Ayrıca oyuncuların kapanış sonrasında istatistiklerini ve kilit açma işlemlerini görebilmeleri için yeni bir kütüphane özelliği sunulacak.",
-  "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
-  "puan": 5.77,
-  "linkler": [
-   "https://www.polygon.com/pokemon-unite-shutting-down-2027/"
-  ],
-  "basliklar": [
-   "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
-  ],
-  "ts": 1797732916.0,
-  "tarih": "20.12.2026 07:05"
- },
- {
-  "id": "8be1c2db327281971b2f3bb4c3d18d10",
-  "baslik_tr": "Riftbound geliştiricileri ikinci yılda güç maliyetlerini ayarlayacak",
-  "bd6": true,
-  "ozet": "Riot Games tarafından hazırlanan Riftbound kart oyununun tasarımcıları, ilk yıldan çıkarılan dersler doğrultusunda gelecekteki setlerde güç maliyetlerini ve birim dengelerini değiştireceklerini açıkladı. Oyun tasarımcısı Paulo Vitor Damo da Rosa, özellikle birim kartlarının güç maliyetlerinin dengelenmesinde geçmişte bazı hatalar yapıldığını ve ikinci yılda bu durumun düzeltileceğini belirtti. Öte yandan metayı olumsuz etkileyen Riven ve Kennen gibi aşırı güçlü karakterler için kısa süre önce yasaklamalar getirilmişti. Serinin altıncı seti Legacy ise 29 Ocak 2027 tarihinde oyuncularla buluşacak.",
-  "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example"
-  ],
-  "basliklar": [
-   "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example"
-  ],
-  "ts": 1797729156.0,
-  "tarih": "20.12.2026 05:14"
- },
- {
-  "id": "1c28bd60396aacc96090e2613d464b5c",
-  "baslik_tr": "Vampire Survivors geliştiricisinden yeni parti oyunu Vampire Party çıktı",
-  "bd6": true,
-  "ozet": "Vampire Survivors ekibi, serinin yeni yan oyunu Vampire Party'yi duyurdu ve yapım hafta sonu boyunca ücretsiz olarak oynanabilecek. Konami'nin PS1 dönemindeki Poy Poy oyunundan esinlenen bu yapımda, oyuncular dört kişiye kadar kaya, füze ve hatta birbirlerini fırlatarak mücadele ediyor. Antonio, Arca, Mortaccio ve Poe gibi tanınmış karakterlerin yer aldığı bu eğlenceli parti oyunu, ister tek başınıza CPU karakterlerine karşı ister arkadaşlarınızla oynanabiliyor.",
-  "link": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.6,
-  "linkler": [
-   "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of"
-  ],
-  "basliklar": [
-   "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
-  ],
-  "ts": 1797720900.0,
-  "tarih": "20.12.2026 05:06"
- },
- {
-  "id": "07ad5f467fdc518f03e007426821a46c",
-  "baslik_tr": "Persona 4 Revival oyununun sistem gereksinimleri açıklandı",
-  "bd6": true,
-  "ozet": "Persona 4 Revival oyununun Steam sayfasında sistem gereksinimleri paylaşıldı. PlayStation 2 dönemi yapımının yeniden yapımı olan oyun, serinin önceki oyunlarına kıyasla oldukça yüksek donanım gereksinimleri istiyor. 1080p çözünürlükte 60 FPS performans hedefleyen önerilen ayarlarda ekran kartı olarak güçlü modeller istenirken, minimum sistem gereksinimlerinde daha eski kartlar yer alıyor. Atlus imzalı yapımın 18 Şubat'ta çıkış yapması bekleniyor.",
-  "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
-  "puan": 5.57,
-  "linkler": [
-   "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/"
-  ],
-  "basliklar": [
-   "Persona 4 Revival's new graphics come with some beefy recommended hardware"
-  ],
-  "ts": 1797720102.0,
-  "tarih": "20.12.2026 05:06"
  }
 ]
