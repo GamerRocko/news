@@ -1,5 +1,43 @@
 [
  {
+  "id": "5455f88fd87dc090346936ec4b0ea64f",
+  "baslik_tr": "Bağımsız stüdyo yapay zeka klonlarının önüne geçmek için Draw a Lie oyununu Roblox platformunda yayınladı",
+  "bd6": true,
+  "ozet": "Bağımsız geliştirici Bluespy Studios, yapay zeka klonlarının kendi oyununu kopyalayıp erken yayınlamasını önlemek amacıyla kart parti oyunu Draw a Lie'ı Roblox üzerinde kullanıma sundu. Yapay zeka araçları ve kodlama yöntemiyle başkalarının fikirlerini hızla kopyalaması, geliştiriciler arasında büyük bir endişe kaynağı oluşturuyor. Bu durum, özellikle tek başına çalışan ve yeterli kaynağı olmayan bağımsız yapımcıları riske atıyor. Draw a Lie oyununun 14 Ocak 2027 tarihinde Steam platformunda çıkış yapması planlanıyor.",
+  "link": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/draw-a-lie-steam.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/"
+  ],
+  "basliklar": [
+   "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones"
+  ],
+  "ts": 1798499124.0,
+  "tarih": "29.12.2026 02:29"
+ },
+ {
+  "id": "398476b2e20abb69716788db4bf039f4",
+  "baslik_tr": "Tabletop Simulator geliştiricisi yapay zeka destekli programlama kullandığını doğruladı",
+  "bd6": true,
+  "ozet": "Berserk Games ekibi, Tabletop Simulator oyununun 2.0 güncellemesinde oyuncuların yapay zeka kuşkularına yanıt verdi. Stüdyo, oyunda hiçbir yapay zeka üretimi görsel veya varlık bulunmadığını ancak kod yazma sürecini hızlandırmak için yapay zeka destekli programlama araçlarından yararlandıklarını açıkladı.",
+  "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+  "puan": 5.9,
+  "linkler": [
+   "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
+  ],
+  "basliklar": [
+   "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions"
+  ],
+  "ts": 1798497768.0,
+  "tarih": "29.12.2026 02:29"
+ },
+ {
   "id": "f13609a6a3a845995cd5dbe6e8dc4fab",
   "baslik_tr": "Obsidian kurucusu Chris Avellone, Star Wars: Knights of the Old Republic 2 oyununun çıkışını \"sefil\" olarak nitelendirdi",
   "bd6": true,
@@ -396,7 +434,8 @@
   ],
   "basliklar": [
    "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-   "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL"
+   "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
+   "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL"
   ],
   "ts": 1798414113.0,
   "tarih": "28.12.2026 05:06"
@@ -4242,43 +4281,5 @@
   ],
   "ts": 1797866761.0,
   "tarih": "21.12.2026 19:08"
- },
- {
-  "id": "1d724af1208cc3517ed2c70c03599ed4",
-  "baslik_tr": "Best Buy üzerinde 32 GB DDR5 bellekli RX 9070 Gre oyuncu bilgisayarı indirime girdi",
-  "bd6": true,
-  "ozet": "Best Buy mağazasında satışta olan 32 GB DDR5 RAM ve RX 9070 Gre ekran kartına sahip orta seviye oyuncu bilgisayarı, mevcut bellek krizine rağmen fiyatıyla dikkat çekiyor. Sistem; Ryzen 7 9700F işlemci ve 1 TB SSD donanımlarıyla birlikte sunuluyor.",
-  "link": "https://www.pcgamer.com/hardware/gaming-pcs/with-usd250-off-this-is-the-32-gb-rx-9070-gre-gaming-pc-id-try-to-squeeze-into-a-stocking-this-christmas/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/GDhG3iZavkMam5RYkHoo5a-1920-80.jpg",
-  "puan": 5.91,
-  "linkler": [
-   "https://www.pcgamer.com/hardware/gaming-pcs/with-usd250-off-this-is-the-32-gb-rx-9070-gre-gaming-pc-id-try-to-squeeze-into-a-stocking-this-christmas/"
-  ],
-  "basliklar": [
-   "With $250 off, this is the 32 GB RX 9070 GRE gaming PC I’d try to squeeze into a stocking this Christmas"
-  ],
-  "ts": 1797866659.0,
-  "tarih": "21.12.2026 19:08"
- },
- {
-  "id": "117f61e8bfcf04a553b5a2f175f68e15",
-  "baslik_tr": "Fizik simülasyonu Sandcastle oyununda dev dalgalar inşa ettiklerinizi yok ediyor",
-  "bd6": true,
-  "ozet": "Kumsal temalı fizik simülasyonu Sandcastle oyununda oyuncular kumlardan kaleler inşa ediyor ve deniz dalgalarının bu yapıları zamanla aşındırmasına tanıklık ediyor. Ekranın köşesindeki dalga oluşturma düğmesi ise tüm yapıları tek hamlede yıkmayı sağlıyor.",
-  "link": "https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Sandcastle-big-wave.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses"
-  ],
-  "basliklar": [
-   "Just try to resist pressing the button in seaside physics simulation Sandcastle that summons up a tidal wave to wipe out all your carefully built fortresses"
-  ],
-  "ts": 1797865200.0,
-  "tarih": "21.12.2026 19:09"
  }
 ]
