@@ -1,5 +1,43 @@
 [
  {
+  "id": "9c9fbf4a00b00b91adfec51b1c2fdf6d",
+  "baslik_tr": "Saber Interactive stüdyosu Mass Effect serisini yeniden canlandırmak istiyor",
+  "bd6": true,
+  "ozet": "Saber Interactive yöneticisi Matt Karch, Star Wars: Knights of the Old Republic yeniden yapımının ardından Mass Effect serisiyle ilgilenebileceklerini açıkladı. Şirket içinde bu konunun tartışıldığını belirten Karch, projenin hayata geçmesi durumunda serinin eski geliştiricileriyle çalışmak istediklerini ifade etti. Ancak Electronic Arts şirketinin fikri mülkiyet haklarını elinde tutması ve satış yapmaya sıcak bakmaması nedeniyle bu durumun gerçekleşme ihtimali düşük görülüyor.",
+  "link": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/mass-effect-3-shep.jpg",
+  "puan": 5.82,
+  "linkler": [
+   "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/"
+  ],
+  "basliklar": [
+   "Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR"
+  ],
+  "ts": 1798461677.0,
+  "tarih": "28.12.2026 17:06"
+ },
+ {
+  "id": "411beb2c926d7d0df29f853cf876c90c",
+  "baslik_tr": "Game Freak stüdyosu, Pokémon Winds and Waves oyununun geliştirme sürecinin iyi gittiğini açıkladı",
+  "bd6": true,
+  "ozet": "Game Freak, Famitsu dergisine yaptığı açıklamada Pokémon Winds and Waves ve Pokopia genişletme paketinin geliştirme sürecinin sorunsuz ilerlediğini belirtti. Stüdyo, oyunların 2027 çıkış penceresinde bir değişiklik yapmadı. Öte yandan tatil döneminde Centro Leaks tarafından oyunun erken geliştirme sürümüne ait olduğu iddia edilen oynanış videoları sızdırıldı. Nintendo, Game Freak ve The Pokémon Company sızıntı hakkında henüz bir açıklama yapmadı. Switch 2 için özel olarak geliştirilen oyunlar, serinin 30. Yıl dönümünde duyurulmuştu.",
+  "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.78,
+  "linkler": [
+   "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
+  ],
+  "basliklar": [
+   "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas"
+  ],
+  "ts": 1798460410.0,
+  "tarih": "28.12.2026 17:06"
+ },
+ {
   "id": "448eecb0e5695196a9cb3ed608fac914",
   "baslik_tr": "GameSir Pocket Taco oyuncu kontrolcüsü iOS cihazlarda retro oyun deneyimini geliştiriyor",
   "bd6": true,
@@ -101,14 +139,21 @@
   "ozet": "PlayStation UK hesabı, oyuncuların PS5 konsol kutularını atmasında sakınca olmadığını belirten bir paylaşım yaptı. Ancak şirketin iade politikasında ürünlerin orijinal ambalajıyla gönderilmesi gerektiği yer aldığı için bu durum sosyal medyada tepki topladı. Kullanıcılar, Sony'nin kendi kurallarıyla çeliştiğini belirterek gönderinin altına şirketin iade şartlarını hatırlatan ekran görüntüleri ekledi.",
   "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg",
   "puan": 5.52,
   "linkler": [
-   "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite"
+   "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+   "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
   ],
   "basliklar": [
-   "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite"
+   "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+   "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy"
   ],
   "ts": 1798445632.0,
   "tarih": "28.12.2026 15:07"
@@ -4240,44 +4285,6 @@
    "007 First Light 2 won't involve Robert Pattinson's Bond no matter what \"an amazing choice\" he is"
   ],
   "ts": 1797854510.0,
-  "tarih": "21.12.2026 15:06"
- },
- {
-  "id": "b206829cb966a2ea3f00033f96d95201",
-  "baslik_tr": "CD Projekt Red stüdyosunun açıklamasına göre The Witcher 4 oyunu, önceki projelerden elde edilen tüm dersleri barındıracak",
-  "bd6": true,
-  "ozet": "CD Projekt Red geliştiricileri, The Witcher 4 yapımında Cyberpunk 2077 ve The Witcher 3 süreçlerinden çıkarılan dersleri bir araya getirecek. Oyun yönetmeni Sebastian Kalemba, seriyi modernize ederken önceki tüm oyunlardan ve ek paketlerden edindikleri deneyimleri projeye aktardıklarını belirtti.",
-  "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-uses-all-the-lessons-learned-from-cyberpunk-2077-the-witcher-3-and-all-their-expansions-cd-projekt-red-lead-says/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/QLRwpfkKXBcoJ55z5aEJn8-1920-80.png",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.gamesradar.com/games/the-witcher/the-witcher-4-uses-all-the-lessons-learned-from-cyberpunk-2077-the-witcher-3-and-all-their-expansions-cd-projekt-red-lead-says/"
-  ],
-  "basliklar": [
-   "The Witcher 4 uses \"all the lessons learned\" from Cyberpunk 2077, The Witcher 3, and their DLC"
-  ],
-  "ts": 1797853821.0,
-  "tarih": "21.12.2026 15:06"
- },
- {
-  "id": "c09cf59894b9bf62a96d71295a3a90c3",
-  "baslik_tr": "Mundfish kurucusuna göre Atomic Heart: The Cube yapımı Destiny ve Warframe oyunlarından ilham alıyor",
-  "bd6": true,
-  "ozet": "Mundfish kurucusu Rob Bagratuni, yeni çok oyunculu yapım Atomic Heart: The Cube oyununun Destiny, Warframe ve Remnant gibi yapımlardan ilham aldığını açıkladı. Çoğunlukla arkadaşlarınızla keşif yapabileceğiniz bir PvE deneyimi olarak tasarlanan oyun, ekstreksiyon nişancı unsurları barındırsa da süre sınırına sahip değil. Oyuncular isterlerse tek başlarına ya da üç kişilik takımlarla oyuna katılabilecekler. Yapım, ücretsiz olmak yerine ücretli bir modelle oyuncularla buluşacak.",
-  "link": "https://www.pcgamesn.com/the-cube/forget-arc-raiders-atomic-heart-the-cube-takes-its-inspiration-from-destiny-and-warframe",
-  "kaynak": "PCGamesN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/12/atomic-heart-the-cube-tractor-giant-team-firefight.jpg",
-  "puan": 5.96,
-  "linkler": [
-   "https://www.pcgamesn.com/the-cube/forget-arc-raiders-atomic-heart-the-cube-takes-its-inspiration-from-destiny-and-warframe"
-  ],
-  "basliklar": [
-   "Forget Arc Raiders, Atomic Heart: The Cube takes its inspiration from Destiny and Warframe"
-  ],
-  "ts": 1797853492.0,
   "tarih": "21.12.2026 15:06"
  }
 ]
