@@ -1,5 +1,24 @@
 [
  {
+  "id": "f13609a6a3a845995cd5dbe6e8dc4fab",
+  "baslik_tr": "Obsidian kurucusu Chris Avellone, Star Wars: Knights of the Old Republic 2 oyununun çıkışını \"sefil\" olarak nitelendirdi",
+  "bd6": true,
+  "ozet": "Obsidian Entertainment kurucusu ve Star Wars: Knights of the Old Republic 2 baş tasarımcısı Chris Avellone, oyunun bitmemiş bir ürün olarak piyasaya sürülmesi nedeniyle sürecin kendisi için sefil geçtiğini belirtti. Lucasfilm övgülerine rağmen erken çıkış yapması ve yeterli cilayı alamaması nedeniyle başarının kendisini tatmin etmediğini vurguladı.",
+  "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/oXibprctK9fWzfk6AWzE8W-1920-80.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/"
+  ],
+  "basliklar": [
+   "KOTOR 2 lead calls the Star Wars RPG's release \"miserable\" because it was \"an unfinished product\""
+  ],
+  "ts": 1798482686.0,
+  "tarih": "28.12.2026 23:06"
+ },
+ {
   "id": "7319eb6e097985ea1f5a16ac15756c06",
   "baslik_tr": "PM Studios yöneticisi Michael Yum, Switch 2 için Game-Key Card formatını hiçbir zaman düşünmediklerini belirtti",
   "bd6": true,
@@ -184,14 +203,21 @@
   "ozet": "Game Freak, Famitsu dergisine yaptığı açıklamada Pokémon Winds and Waves ve Pokopia genişletme paketinin geliştirme sürecinin sorunsuz ilerlediğini belirtti. Stüdyo, oyunların 2027 çıkış penceresinde bir değişiklik yapmadı. Öte yandan tatil döneminde Centro Leaks tarafından oyunun erken geliştirme sürümüne ait olduğu iddia edilen oynanış videoları sızdırıldı. Nintendo, Game Freak ve The Pokémon Company sızıntı hakkında henüz bir açıklama yapmadı. Switch 2 için özel olarak geliştirilen oyunlar, serinin 30. Yıl dönümünde duyurulmuştu.",
   "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
   "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/pokemon-winds-waves-starters.jpg?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.78,
   "linkler": [
-   "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
+   "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+   "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206"
   ],
   "basliklar": [
-   "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas"
+   "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+   "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive"
   ],
   "ts": 1798460410.0,
   "tarih": "28.12.2026 17:06"
@@ -369,13 +395,17 @@
    "https://www.pcgamesn.com/fisch/codes",
    "https://www.pcgamesn.com/roblox/anime-pixel-legends-codes",
    "https://www.pcgamesn.com/roblox/shinobi-origins-codes",
-   "https://www.pcgamesn.com/bingo-blitz/free-credits"
+   "https://www.pcgamesn.com/bingo-blitz/free-credits",
+   "https://www.pcgamesn.com/roblox/run-a-christmas-tree-lot-codes",
+   "https://www.pcgamesn.com/roblox/cultivation-unbound-codes"
   ],
   "basliklar": [
    "Fisch codes (December 2026)",
    "Anime Pixel Legends codes (December 2026)",
    "Shinobi Origins codes (December 2026)",
-   "Free Bingo Blitz credits (December 2026)"
+   "Free Bingo Blitz credits (December 2026)",
+   "Run a Christmas Tree Lot codes (December 2026)",
+   "Cultivation Unbound codes (December 2026)"
   ],
   "ts": 1798407022.0,
   "tarih": "28.12.2026 00:33"
@@ -4227,25 +4257,6 @@
    "Just try to resist pressing the button in seaside physics simulation Sandcastle that summons up a tidal wave to wipe out all your carefully built fortresses"
   ],
   "ts": 1797865200.0,
-  "tarih": "21.12.2026 19:09"
- },
- {
-  "id": "fd9271187cab9500b121600c3f7d14ed",
-  "baslik_tr": "Astartes 2 serisinin ilk bölümü, Warhammer 40,000 evrenindeki Space Hulk yapılarının devasa boyutlarını gözler önüne seriyor",
-  "bd6": true,
-  "ozet": "Uzun süredir beklenen Astartes 2 yayına girdi ve ilk bölümüyle Warhammer 40,000 evrenindeki Space Hulk yapıların devasa ölçeğini gözler önüne serdi. Deathwatch Terminator Squad ekibinin maceralarını konu alan yapımda, karakterler devasa ve karanlık mekanlarda ilerliyor. Serinin ilk kısmı Games Workshop bünyesindeki Warhammer Plus üzerinden izlenebilirken, hikayenin devamı 24 Aralık tarihinde yayınlanacak.",
-  "link": "https://www.ign.com/articles/astartes-2-shows-the-immense-scale-of-a-space-hulk-in-a-way-warhammer-40000-never-has-before",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/21/astartes-main-1797864256578.jpg",
-  "puan": 5.86,
-  "linkler": [
-   "https://www.ign.com/articles/astartes-2-shows-the-immense-scale-of-a-space-hulk-in-a-way-warhammer-40000-never-has-before"
-  ],
-  "basliklar": [
-   "Astartes 2 Shows the Immense Scale of a Space Hulk in a Way Warhammer 40,000 Never Has Before"
-  ],
-  "ts": 1797864985.0,
   "tarih": "21.12.2026 19:09"
  }
 ]
