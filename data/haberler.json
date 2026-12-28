@@ -1,5 +1,43 @@
 [
  {
+  "id": "4c50c59ae5f7df51adf7180b3e6bc2ef",
+  "baslik_tr": "Baldur’s Gate 3 evreni için Shadowheart romanı duyuruldu",
+  "bd6": true,
+  "ozet": "Larian Studios yapımı Baldur’s Gate 3 oyununun sevilen karakteri Shadowheart'ı merkeze alan resmi bir prequel romanı duyuruldu. Tasha Suri tarafından kaleme alınan Baldur’s Gate 3: Shadowheart adlı fantastik kitap, 8 Haziran 2027 tarihinde okurlarla buluşacak. Eser, Upper City bölgesinde işlenen gizemli bir cinayeti araştıran Shadowheart'ın hikayesini anlatıyor.",
+  "link": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125512/shadowheart_new_outfit.jpeg",
+  "puan": 5.83,
+  "linkler": [
+   "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/"
+  ],
+  "basliklar": [
+   "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release"
+  ],
+  "ts": 1798418717.0,
+  "tarih": "28.12.2026 05:06"
+ },
+ {
+  "id": "92170de740479d24297c6aa69447f07c",
+  "baslik_tr": "Acil tıp hekimleri, Rockstar Games şirketine gönderdikleri mektupla GTA 6 oyunundan hastane görevlerinin çıkarılmasını istedi",
+  "bd6": true,
+  "ozet": "Amerikan Acil Tıp Hekimleri Koleji, Rockstar Games şirketine açık bir mektup göndererek GTA 6 yapımında sağlık çalışanlarına yönelik şiddet içeren görevlerin kaldırılmasını talep etti. Başkan Dr. Ryan A. Stanton imzalı mektupta, Vice City hastanelerinin korumalı alanlar ilan edilmesi ve şiddetin engellenmesi istendi. Sağlık sektörü çalışanlarına yönelik iş yeri şiddetinin normalleştirilmesinin kabul edilemez olduğu vurgulandı. Şirketin bu taleplere nasıl yanıt vereceği henüz bilinmiyor.",
+  "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
+  "puan": 5.67,
+  "linkler": [
+   "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+  ],
+  "basliklar": [
+   "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
+  ],
+  "ts": 1798414113.0,
+  "tarih": "28.12.2026 05:06"
+ },
+ {
   "id": "5e6fefeb55c028f68999a0483e518c70",
   "baslik_tr": "Fisch aralık 2026 kodları listesi güncellendi",
   "bd6": true,
@@ -50,14 +88,21 @@
   "ozet": "Ünlü şarkıcı Doja Cat, sosyal medya üzerinden Square Enix şirketinin internet sitesine ve hesap sorunlarına tepki gösterdi. Sanatçının X platformundaki paylaşımları Final Fantasy XIV topluluğunda da yankı buldu.",
   "link": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
   "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic"
+   }
+  ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/htMfhRxpTQ2dZPcMDCVZhU-1920-80.jpg",
   "puan": 5.75,
   "linkler": [
-   "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/"
+   "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+   "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic"
   ],
   "basliklar": [
-   "Doja Cat has spoken: 'Square Enix your website is so garbage'"
+   "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+   "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'"
   ],
   "ts": 1798394616.0,
   "tarih": "27.12.2026 23:06"
@@ -4245,43 +4290,5 @@
   ],
   "ts": 1797845350.0,
   "tarih": "21.12.2026 13:06"
- },
- {
-  "id": "ecd6357d89a5fbd94006c7892f3d13af",
-  "baslik_tr": "Square Enix, Final Fantasy 40. yıla özel albümünü duyurdu",
-  "bd6": true,
-  "ozet": "Square Enix, serinin 40. Yıl kutlamaları kapsamında tüm ana oyunların müziklerini içeren özel bir albüm çıkaracağını açıkladı. Final Fantasy 40th Anniversary Crystal Edition adı verilen albüm, plak ve CD formatlarında 6 Ocak 2027 tarihinde piyasaya sürülecek. Ön siparişe açılan koleksiyon parçasının içerisinde on altı ana oyundan unutulmaz eserler yer alıyor.",
-  "link": "https://www.polygon.com/final-fantasy-40th-anniversary-release/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/yuna-ff10-promo-art.jpg",
-  "puan": 5.83,
-  "linkler": [
-   "https://www.polygon.com/final-fantasy-40th-anniversary-release/"
-  ],
-  "basliklar": [
-   "Final Fantasy 40th Anniversary Deluxe Release Set for January 2027"
-  ],
-  "ts": 1797821117.0,
-  "tarih": "21.12.2026 07:06"
- },
- {
-  "id": "6548674e0a5efd0bde77920389f97236",
-  "baslik_tr": "Steam platformuna eklenen PS1 oyunları, orijinal yapımcılarının adlarına yer verilmediği için oyuncuların tepkisini çekiyor",
-  "bd6": true,
-  "ozet": "Team Buddies ve Alundra gibi klasik PS1 oyunları, orijinal geliştiricilerinin adı geçmeden Steam üzerinde listelendi. Oyuncular bu sürümlerde yapay zeka tarafından ölçeklendirilmiş dokular ve yapay zeka üretimi sahneler fark ederek duruma tepki gösterdi. Topluluk, bu yapımların düşük çabayla hazırlandığını savunuyor.",
-  "link": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
-  ],
-  "basliklar": [
-   "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports"
-  ],
-  "ts": 1797815114.0,
-  "tarih": "21.12.2026 05:06"
  }
 ]
