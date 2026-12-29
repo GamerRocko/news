@@ -1,5 +1,24 @@
 [
  {
+  "id": "0000e9df6480319fc474a332105a36b8",
+  "baslik_tr": "Oyuncu George Anthony Richardson, GTA 6 karakteri için yasal işlem başlattı",
+  "bd6": true,
+  "ozet": "Oyuncu George Anthony Richardson, Rockstar Games şirketine karşı dava açtı. Dava gerekçesi olarak geliştiricinin, GTA 6 oyunundaki Boobie karakteri için kendisinin yüzünü ve fiziksel özelliklerini izinsiz kullanması gösterildi.",
+  "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
+  "puan": 5.49,
+  "linkler": [
+   "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+  ],
+  "basliklar": [
+   "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie"
+  ],
+  "ts": 1798502578.0,
+  "tarih": "29.12.2026 07:05"
+ },
+ {
   "id": "5455f88fd87dc090346936ec4b0ea64f",
   "baslik_tr": "Bağımsız stüdyo yapay zeka klonlarının önüne geçmek için Draw a Lie oyununu Roblox platformunda yayınladı",
   "bd6": true,
@@ -4262,24 +4281,5 @@
   ],
   "ts": 1797867322.0,
   "tarih": "21.12.2026 19:06"
- },
- {
-  "id": "01be61207bc61b36277b3c74457d9af8",
-  "baslik_tr": "Hollow Knight: Silksong yeni yamayla en zorlu patronları zayıflatıyor ve crest sistemini güncelliyor",
-  "bd6": true,
-  "ozet": "Hollow Knight: Silksong için Steam halka açık beta dalında yeni bir yama yayınlandı. Güncelleme, oyuncuları zorlayan Karmelita gibi patronların hareketlerini yavaşlatırken, yeni crest edinildiğinde Silk Skills yeteneklerinin devre dışı kalması sorununu da ortadan kaldırıyor. Ayrıca Plasmalax odasında yaşanan nadir takılma hatası gibi çeşitli hatalar da giderildi.",
-  "link": "https://www.gamesradar.com/games/action/silksong-patch-finally-nerfs-one-of-act-3s-hardest-bosses-and-makes-a-quality-of-life-change-that-really-should-have-been-there-from-the-start/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/5G2jJbkbM58xVXDkeebGp6-1920-80.jpg",
-  "puan": 5.92,
-  "linkler": [
-   "https://www.gamesradar.com/games/action/silksong-patch-finally-nerfs-one-of-act-3s-hardest-bosses-and-makes-a-quality-of-life-change-that-really-should-have-been-there-from-the-start/"
-  ],
-  "basliklar": [
-   "Silksong patch finally nerfs one of Act 3's hardest bosses and makes a much-needed change to crests"
-  ],
-  "ts": 1797866761.0,
-  "tarih": "21.12.2026 19:08"
  }
 ]
