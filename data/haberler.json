@@ -1,5 +1,24 @@
 [
  {
+  "id": "00f1b8e50546909232ebfca6b17f887a",
+  "baslik_tr": "YouTuber Any Austin, GTA 6 videosunda yapay zeka kodlama aracı kullandığı için eleştiriliyor",
+  "bd6": true,
+  "ozet": "İçerik üreticisi Any Austin, son Grand Theft Auto 6 videosunda otobüs güzergahlarını haritalandırmak için Claude ile kodlanmış bir uygulama kullandığı gerekçesiyle internette eleştirilerin hedefi oldu. Takipçileri, insan emeğini öven bir kanalın yapay zeka kodlama araçları kullanmasından duydukları hayal kırıklığını dile getirdi. Eleştirilere yanıt veren Austin, videolarının arkasında büyük bir insan emeği olduğunu, uygulamanın kodlarının yapay zeka tarafından yazıldığını ancak tasarım ve verilerin ekibi tarafından hazırlandığını belirtti.",
+  "link": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/Screenshot-of-Any-Austins-Trying-to-Commute-Using-GTA6s-Bus-System-video-1280x720.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458"
+  ],
+  "basliklar": [
+   "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video"
+  ],
+  "ts": 1798581632.0,
+  "tarih": "30.12.2026 01:06"
+ },
+ {
   "id": "ea40b32a59785b245fc9954661877d6d",
   "baslik_tr": "Eski PlayStation yöneticisi Shawn Layden Clair Obscur oyununun başarısını değerlendirdi",
   "bd6": true,
@@ -4246,25 +4265,6 @@
    "Many Of 2026’s Best And Biggest Games Are On Sale On PS5 Right Now"
   ],
   "ts": 1797888632.0,
-  "tarih": "22.12.2026 01:06"
- },
- {
-  "id": "8dad2d51cd93a138949240666967b6d4",
-  "baslik_tr": "RGG Studio başkanı Masayoshi Yokoyama kadın oyuncularla ilgili sözleri için özür diledi",
-  "bd6": true,
-  "ozet": "RGG Studio başkanı Masayoshi Yokoyama, kadın hayranlarla ilgili tartışmalı açıklamaları sonrasında özür diledi. Daha önce bir canlı yayında erkek oyuncuların yerini alabileceğini söylediği sözlerinin bağlamından koparıldığını belirten Yokoyama, cinsiyet veya yaş fark etmeksizin tüm oyuncuları topluluğun değerli birer üyesi olarak gördüğünü ifade etti.",
-  "link": "https://gameinformer.com/2026/12/21/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments",
-  "kaynak": "Game Informer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/12/17/b807c1e9/Yokoyama.jpg.webp",
-  "puan": 5.9,
-  "linkler": [
-   "https://gameinformer.com/2026/12/21/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments"
-  ],
-  "basliklar": [
-   "UPDATE: 'I'm Truly Sorry' Says RGG Studio Head In Response To Backlash At Recent Comments Regarding Female Yakuza Players"
-  ],
-  "ts": 1797887820.0,
   "tarih": "22.12.2026 01:06"
  }
 ]
