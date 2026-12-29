@@ -1,5 +1,81 @@
 [
  {
+  "id": "75b0a6e2486eb7d2105ce192df2608c1",
+  "baslik_tr": "Marbles on Stream geliştiricisi, tepkilere ve Twitch boykotuna rağmen yapay zeka araçlarını bırakmayacağını açıkladı",
+  "bd6": true,
+  "ozet": "Marbles on Stream oyununun geliştiricisi Pixel by Pixel Studios, yapay zeka kullanımı nedeniyle gelen oyuncu tepkileri ve yayıncı boykotlarına rağmen bu araçları kullanmaktan vazgeçmeyeceğini belirtti. Yapılan açıklamalarda, altı kişilik stüdyonun mevsimsel görseller ve yükleme ekranları için üretken yapay zeka kullandığı vurgulandı. Yaşanan gelişmelerin ardından oyunun Steam üzerindeki son incelemeleri büyük ölçüde olumsuza dönerken, bazı yayıncılar da oyunu yayınlamayı bırakacaklarını duyurdu.",
+  "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Marbles-on-Stream.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.97,
+  "linkler": [
+   "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
+  ],
+  "basliklar": [
+   "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash"
+  ],
+  "ts": 1798559530.0,
+  "tarih": "29.12.2026 19:06"
+ },
+ {
+  "id": "d1db344d0062e1d002649e77e9619b12",
+  "baslik_tr": "Warren Spector, System Shock 3 projesinin iptal edilmesinden kendisini sorumlu tutuyor",
+  "bd6": true,
+  "ozet": "Deneyimli yapımcı Warren Spector, System Shock 3 projesinin başarısızlığından sorumlu olduğunu belirterek hatalı kararlar aldığını itiraf etti. Seri için bir üçleme yapmak istemesi ve bütçenin yetersiz kalması oyunun iptaline yol açtı. Hakları daha sonra Tencent tarafından satın alınan projenin geleceği ise belirsizliğini koruyor.",
+  "link": "https://www.gamesradar.com/games/action/deus-ex-lead-says-ill-take-70-percent-of-the-blame-for-what-happened-with-system-shock-after-getting-married-to-an-idea-that-he-wouldnt-let-go/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/qmMSwV4FSyFS9LRgxFDbsP-1920-80.jpg",
+  "puan": 5.93,
+  "linkler": [
+   "https://www.gamesradar.com/games/action/deus-ex-lead-says-ill-take-70-percent-of-the-blame-for-what-happened-with-system-shock-after-getting-married-to-an-idea-that-he-wouldnt-let-go/"
+  ],
+  "basliklar": [
+   "Deus Ex lead takes \"70% of the blame\" for System Shock 3 because he \"got married to an idea\""
+  ],
+  "ts": 1798558200.0,
+  "tarih": "29.12.2026 19:06"
+ },
+ {
+  "id": "cb122007a4933016dc5015d3360c8df7",
+  "baslik_tr": "Konami, Silent Hill serisi için yeni yapım dalgaları planlıyor ve ilk oyunun yeniden yapımı hakkında daha fazla haber geleceğini belirtiyor",
+  "bd6": true,
+  "ozet": "Konami, başarılı çıkışların ardından Silent Hill serisini yeni yapım dalgalarıyla genişletmeyi umuyor. Seri yapımcısı Motoi Okamoto, Famitsu'nun yıl sonu özel dosyasında yaptığı açıklamada, ilk Silent Hill oyununun yeniden yapımı hakkında yakında daha fazla haber paylaşacaklarını duyurdu.",
+  "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-29-at-14.24.59.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+  ],
+  "basliklar": [
+   "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come"
+  ],
+  "ts": 1798554630.0,
+  "tarih": "29.12.2026 19:07"
+ },
+ {
+  "id": "d6e487810a3dbdd5c5ffc1d91746eee5",
+  "baslik_tr": "GTA 6 oyuncusu Mallory Wu Rockstar'ın sıkı gizlilik kurallarını ve uyarı maillerini açıkladı",
+  "bd6": true,
+  "ozet": "Grand Theft Auto 6 oyununda Andy karakterini canlandıran ve aynı zamanda Lucia'nın hareket dublörlüğünü yapan Mallory Wu, stüdyodaki sıkı gizlilik kurallarından bahsetti. Ekip üyelerinin fotoğraf çekmesinin yasak olduğunu ve gizlilik sözleşmesinin ihlal edilmesi üzerine oyunculara uyarı mailleri gönderildiğini belirtti.",
+  "link": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/29/andy-1798551341323.png",
+  "puan": 5.72,
+  "linkler": [
+   "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda"
+  ],
+  "basliklar": [
+   "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway"
+  ],
+  "ts": 1798552173.0,
+  "tarih": "29.12.2026 19:07"
+ },
+ {
   "id": "b7bd22086c2df6996ba30f231d32a810",
   "baslik_tr": "Baldur's Gate 3 oyuncusu Samantha Béart rol yapma oyunlarının etkisini değerlendirdi",
   "bd6": true,
@@ -63,14 +139,21 @@
   "ozet": "Oyuncu Cailee Spaeny, hazırlıkları süren Elden Ring film uyarlamasının yönetmeni Alex Garland hakkında konuştu. Oyun dünyasına yabancı olan Spaeny, yapımın dünyasını Hieronymous Bosch tablolarına benzeterek filmin Lynchian bir havaya sahip olacağını belirtti. A24 imzasını taşıyan filmin kadrosunda Kit Connor, Ben Whishaw ve Nick Offerman gibi isimler yer alıyor.",
   "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/elden-ring-film-a24-tease-cailee-spaeny-lynch/"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/04/22/ss-943bf6fe62352757d9070c1d33e50b92fe8539f1-1920x1080-1776850266688.jpg",
   "puan": 5.73,
   "linkler": [
-   "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian"
+   "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
+   "https://www.polygon.com/elden-ring-film-a24-tease-cailee-spaeny-lynch/"
   ],
   "basliklar": [
-   "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting"
+   "Cailee Spaeny Calls Elden Ring Movie 'Lynchian' and Compares the Game to a Hieronymous Bosch Painting",
+   "Elden Ring Movie Star Teases A24’s Wild Video Game Adaptation"
   ],
   "ts": 1798544574.0,
   "tarih": "29.12.2026 16:52"
@@ -177,14 +260,27 @@
   "ozet": "Oyuncu George Anthony Richardson, Rockstar Games şirketine karşı dava açtı. Dava gerekçesi olarak geliştiricinin, GTA 6 oyunundaki Boobie karakteri için kendisinin yüzünü ve fiziksel özelliklerini izinsiz kullanması gösterildi.",
   "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Kotaku",
+    "link": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
   "puan": 5.49,
   "linkler": [
-   "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+   "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+   "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
+   "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
   ],
   "basliklar": [
-   "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie"
+   "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit",
+   "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
   ],
   "ts": 1798502578.0,
   "tarih": "29.12.2026 07:05"
@@ -4187,81 +4283,5 @@
   ],
   "ts": 1797862641.0,
   "tarih": "21.12.2026 22:24"
- },
- {
-  "id": "f818ca63027645677ce54a85a80ac490",
-  "baslik_tr": "Yeni yıl yaklaşırken tarayıcı oyunu Skeal oynamak için doğru zaman",
-  "bd6": true,
-  "ozet": "Her yıl yılbaşı döneminde geleneksel olarak paylaşılan ücretsiz tarayıcı oyunu Skeal, kısa ve eğlenceli yapısıyla oyuncuların karşısına çıkmaya devam ediyor. Yaklaşık dört dakika süren bu yapım, ekibin uzun yıllardır sürdürdüğü gelenekler arasında yer alıyor.",
-  "link": "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/Skeal-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.36,
-  "linkler": [
-   "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now"
-  ],
-  "basliklar": [
-   "Christmas is days away, but it's time to play Skeal right now"
-  ],
-  "ts": 1797862370.0,
-  "tarih": "21.12.2026 22:24"
- },
- {
-  "id": "c19565262ec6af2c35d578ab6348d135",
-  "baslik_tr": "Hızla gelişen GTA 6 speedrunning dünyası",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 oyununun çıkışının ardından resmi Speedrun liderlik tabloları sonunda açıldı. Topluluk, oyunun karmaşık yapısı ve kuralları üzerinde anlaşarak Chapter 1, Chapter 2 ve Any% olmak üzere üç ana kategori belirledi. Ultimate Edition içeriklerinin kullanımının yasaklandığı rekabette, görev atlama ve taksi kullanımı gibi mekanikler için de çeşitli kurallar getirildi.",
-  "link": "https://www.ign.com/articles/inside-the-rapidly-evolving-world-of-gta-6-speedrunning",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-goodtime-gear-01-1797859227304.jpg",
-  "puan": 5.25,
-  "linkler": [
-   "https://www.ign.com/articles/inside-the-rapidly-evolving-world-of-gta-6-speedrunning"
-  ],
-  "basliklar": [
-   "Inside the Rapidly Evolving World of GTA 6 Speedrunning"
-  ],
-  "ts": 1797859300.0,
-  "tarih": "21.12.2026 22:24"
- },
- {
-  "id": "ee5650bb29ec62cba5ec8552bab2521a",
-  "baslik_tr": "Star Wars: Kotor geliştiricisine göre oyun yapım süreci sonsuzluk gibi hissettiriyor",
-  "bd6": true,
-  "ozet": "Star Wars: Knights of the Old Republic Remake oyununun direktörü Uroš Banješević, uzun süren geliştirme sürecinin ve topluluk geri bildirimi almadan çalışmanın ekibe sonsuzluk gibi geldiğini ifade etti. Geliştirici ekibin zorlu süreçlerin ardından yeniden tanıtım öncesinde oldukça heyecanlı ve gergin olduğunu belirtti.",
-  "link": "https://www.gamesradar.com/games/rpg/quote-of-the-day-from-star-wars-kotor-director-game-dev-takes-forever-it-feels-like-eternity/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/9RjiG4XCof8NKUj6cBTdbk-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/rpg/quote-of-the-day-from-star-wars-kotor-director-game-dev-takes-forever-it-feels-like-eternity/"
-  ],
-  "basliklar": [
-   "Quote of the Day from Star Wars: KOTOR director: Game dev \"takes forever, it feels like eternity\""
-  ],
-  "ts": 1797876000.0,
-  "tarih": "21.12.2026 21:05"
- },
- {
-  "id": "053b73999409de06804818269fd6f63f",
-  "baslik_tr": "Portal tasarimcisi Kim Swift yeni stüdyosu Larkspur Interactive'i kurdu",
-  "bd6": true,
-  "ozet": "Portal oyununun tasarımcısı Kim Swift, 2024 yılında Xbox'tan ayrıldıktan sonra Larkspur Interactive adlı yeni bağımsız stüdyosunu kurdu. Swift'e bu yolda eski Xbox çalışanları Omar Rodriguez ve Patrick Shettlesworth eşlik ediyor. Mart ayında kurulan stüdyo, ilk orijinal projesi üzerinde çalışmaya başladı ve bu oyunun 2027 yılında duyurulması bekleniyor.",
-  "link": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-1920-80.jpg",
-  "puan": 5.97,
-  "linkler": [
-   "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
-  ],
-  "basliklar": [
-   "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio"
-  ],
-  "ts": 1797875380.0,
-  "tarih": "21.12.2026 21:06"
  }
 ]
