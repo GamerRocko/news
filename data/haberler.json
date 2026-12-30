@@ -1,5 +1,24 @@
 [
  {
+  "id": "8e64b8fe3d0d8d956486f8b6374525db",
+  "baslik_tr": "Yazar ekibi 2026 yılının en iyi on beş oyun sürprizini ve güzel anını derledi",
+  "bd6": true,
+  "ozet": "Yazar ekibi, zor geçen 2026 yılında oyun dünyasında yaşanan on beş güzel sürprizi ve olumlu gelişmeyi derledi. Listede, beklentileri aşmayı başaran GTA 6, her şeyiyle beğenilen The Game Awards töreni, gerçeğe dönüşen Ocarina of Time yeniden yapımı, Electronic Arts şirketinin eski oyunları koruma çalışmaları ve hukuki sorunları atlatan Subnautica 2 gibi önemli olaylar yer alıyor.",
+  "link": "https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/Surprises-2026-1280x720.jpg",
+  "puan": 5.61,
+  "linkler": [
+   "https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086"
+  ],
+  "basliklar": [
+   "The 15 Best Gaming Surprises In 2026"
+  ],
+  "ts": 1798585242.0,
+  "tarih": "30.12.2026 05:06"
+ },
+ {
   "id": "00f1b8e50546909232ebfca6b17f887a",
   "baslik_tr": "YouTuber Any Austin, GTA 6 videosunda yapay zeka kodlama aracı kullandığı için eleştiriliyor",
   "bd6": true,
@@ -496,13 +515,15 @@
    "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
    "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
    "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-   "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/"
+   "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+   "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
   ],
   "basliklar": [
    "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
    "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit",
    "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-   "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines"
+   "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+   "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness"
   ],
   "ts": 1798502578.0,
   "tarih": "29.12.2026 07:05"
@@ -4246,25 +4267,6 @@
    "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost"
   ],
   "ts": 1797889487.0,
-  "tarih": "22.12.2026 01:06"
- },
- {
-  "id": "12e7cc2f73144351e28c5cdb5aa048a4",
-  "baslik_tr": "2026 yılının en büyük oyunları PS5 için indirime girdi",
-  "bd6": true,
-  "ozet": "PlayStation Store'un başlattığı yeni yıl indirim kampanyası kapsamında 2026 yılının öne çıkan pek çok yapımı PS5 sahipleri için indirime girdi. 9 Ocak tarihine kadar devam edecek olan bu büyük kampanya, Resident Evil ve 007 First Light gibi yakın zamanda piyasaya sürülen oyunları da indirimli fiyatlarla sunuyor.",
-  "link": "https://kotaku.com/many-of-2026s-best-and-biggest-games-are-on-sale-on-ps5-right-now-2001011749",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/PSN-sale-xmas-1280x720.jpg",
-  "puan": 5.93,
-  "linkler": [
-   "https://kotaku.com/many-of-2026s-best-and-biggest-games-are-on-sale-on-ps5-right-now-2001011749"
-  ],
-  "basliklar": [
-   "Many Of 2026’s Best And Biggest Games Are On Sale On PS5 Right Now"
-  ],
-  "ts": 1797888632.0,
   "tarih": "22.12.2026 01:06"
  }
 ]
