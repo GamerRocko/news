@@ -1,5 +1,24 @@
 [
  {
+  "id": "85442d0d341bf2ff3992a49ec4a42f29",
+  "baslik_tr": "Warhammer 40,000 topluluğu yapay zeka animasyonlarına karşı tepki gösteriyor",
+  "bd6": true,
+  "ozet": "Warhammer 40,000 topluluğu, sosyal medyada hızla yayılan yapay zeka üretimi animasyon videolarına karşı tepki gösteriyor. Hayranlar, bu videoların evrenin ruhuna aykırı olduğunu, hatalarla dolu olduğunu ve karakterlerin ağırlık hissinden yoksun olduğunu belirtiyor. Evrenin lore kurallarına uymayan yapay zeka içeriklerine karşı mizahi memler paylaşan topluluk, Games Workshop şirketinin bu duruma nasıl tepki vereceğini merak ediyor.",
+  "link": "https://www.ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/12/30/space-marine-1798630929528.jpg",
+  "puan": 5.85,
+  "linkler": [
+   "https://www.ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations"
+  ],
+  "basliklar": [
+   "The Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations"
+  ],
+  "ts": 1798631621.0,
+  "tarih": "30.12.2026 16:04"
+ },
+ {
   "id": "8e64b8fe3d0d8d956486f8b6374525db",
   "baslik_tr": "Yazar ekibi 2026 yılının en iyi on beş oyun sürprizini ve güzel anını derledi",
   "bd6": true,
@@ -4251,24 +4270,5 @@
   ],
   "ts": 1797891383.0,
   "tarih": "22.12.2026 04:47"
- },
- {
-  "id": "25fd720f266042caafddaaf75ede64e3",
-  "baslik_tr": "Bungie yöneticisi, Destiny 2 sonrası için Guardians kalıcı yuvasına kavuşacak dedi",
-  "bd6": true,
-  "ozet": "Bungie yetkilisi Josh Deane, Marathon oyununun son günlerde büyük bir oyuncu artışı yakaladığını belirtti. Destiny 2 şu an aktif içerik almasa da Bungie, önümüzdeki yıl ağırlıklı olarak Destiny evrenini ve Guardians için yeni bir kalıcı yuva inşa etmeyi hedefliyor.",
-  "link": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg",
-  "puan": 5.96,
-  "linkler": [
-   "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/"
-  ],
-  "basliklar": [
-   "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost"
-  ],
-  "ts": 1797889487.0,
-  "tarih": "22.12.2026 01:06"
  }
 ]
