@@ -1,5 +1,24 @@
 [
  {
+  "id": "cfc6f3e4dd5ca7d3988a69eb9191ee04",
+  "baslik_tr": "Game UI Database kurucusu, yapay zekayla kopyalanan site için çağrıda bulundu",
+  "bd6": true,
+  "ozet": "Game UI Database 2.0 yaratıcısı Edd Coates, altı yıllık emeğinin yapay zeka kullanılarak izinsiz kopyalandığını ve OpenGame Game UI Database adıyla yayınlandığını belirtti. Projenin kurucusu Rishi Prasad ise görsellerin yapay zeka ajanlarıyla toplandığını ve ismin değiştirilmeyeceğini açıkladı.",
+  "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1920-80.jpg",
+  "puan": 5.87,
+  "linkler": [
+   "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+  ],
+  "basliklar": [
+   "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up"
+  ],
+  "ts": 1798686364.0,
+  "tarih": "31.12.2026 07:06"
+ },
+ {
   "id": "1f85fb4be4b9c9688ad5372a9385c050",
   "baslik_tr": "Eski Rockstar geliştiricisi Obbe Vermeij, GTA 4 geliştirilirken hiç baskı hissetmediğini belirtti",
   "bd6": true,
@@ -4231,25 +4250,6 @@
    "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development"
   ],
   "ts": 1797950901.0,
-  "tarih": "22.12.2026 19:06"
- },
- {
-  "id": "61ae8a0804aec35bc639c839496922bd",
-  "baslik_tr": "Eski Nintendo geliştiricisi Zelda: Majora's Mask yenilenmesinin zor olduğunu belirtti",
-  "bd6": true,
-  "ozet": "Eski bir Nintendo geliştiricisi, Ocarina of Time yapımının aksine Majora's Mask oyununun yeniden yapımının zor olduğunu ifade etti. Geliştirici, orijinal yapımın önceki oyundaki varlıkları ve dokuları yoğun şekilde yeniden kullanması nedeniyle modern bir remake sürecinde aynı kısayolların kullanılamayacağını ve sıfırdan büyük bir çalışma gerekeceğini vurguladı. Başka bir geliştirici ise yüksek yatırım getiri oranı nedeniyle yeniden yapımların gelmeye devam edeceğini düşündüğünü belirtti.",
-  "link": "https://www.gamesradar.com/games/the-legend-of-zelda/zelda-majoras-mask-remake-is-unlikely-says-ex-nintendo-dev-because-unlike-26-years-ago-theres-no-corners-that-they-can-cut-after-ocarina-of-time/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/qqJ9ZYHPx6gMNqwepfuaNa-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/the-legend-of-zelda/zelda-majoras-mask-remake-is-unlikely-says-ex-nintendo-dev-because-unlike-26-years-ago-theres-no-corners-that-they-can-cut-after-ocarina-of-time/"
-  ],
-  "basliklar": [
-   "Zelda: Majora's Mask remake is unlikely, says ex-Nintendo dev"
-  ],
-  "ts": 1797955136.0,
   "tarih": "22.12.2026 19:06"
  }
 ]
