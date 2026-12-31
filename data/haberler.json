@@ -185,14 +185,21 @@
   "ozet": "OtherSide Entertainment geliştirme sürecini sonlandırdığı Thick as Thieves oyununu açık kaynak kodlu hale getirdi. Oyunun kaynak kodu GitHub üzerinden erişime açılırken, Steam versiyonunun satıştan kaldırılmayacağı açıklandı.",
   "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
   "kaynak": "Eurogamer",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+   }
+  ],
   "gorsel": "https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.86,
   "linkler": [
-   "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside"
+   "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+   "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
   ],
   "basliklar": [
-   "Warren Spector's Thick as Thieves goes open source now that development has ended"
+   "Warren Spector's Thick as Thieves goes open source now that development has ended",
+   "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown"
   ],
   "ts": 1798729020.0,
   "tarih": "31.12.2026 19:06"
@@ -611,17 +618,23 @@
    {
     "ad": "Kotaku",
     "link": "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916"
+   },
+   {
+    "ad": "PC Gamer",
+    "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/qdmimic-1793982869153-bdf581ca8d0ecccd9967687dd8b2ac54.png",
   "puan": 5.89,
   "linkler": [
    "https://www.polygon.com/queens-domain-sequel-plans/",
-   "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916"
+   "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916",
+   "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
   ],
   "basliklar": [
    "Queen’s Domain 2 May Not Happen, As Creators Have Bigger Plans",
-   "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe"
+   "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe",
+   "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
   ],
   "ts": 1798650700.0,
   "tarih": "30.12.2026 21:07"
