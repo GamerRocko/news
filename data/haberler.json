@@ -1,5 +1,24 @@
 [
  {
+  "id": "520086878d41cc2f3cd9a7cf3d7c0d61",
+  "baslik_tr": "Antopolis oyununun korsan sürümündeki gizli korku modu büyük ilgi gördü",
+  "bd6": true,
+  "ozet": "Emily Horton tarafından geliştirilen Antopolis: The Ant Colony Simulator adlı strateji oyununun korsan sürümlerine özel gizli bir korku kampanyası içerdiği iddia edildi. Oyuncuların paylaştığı bilgilere göre korsan sürüm zamanla korkunç olayların yaşandığı yedi bölümlük bir deneyime dönüşüyor. Geliştirici ekipten bir ismin bu durumu doğrulayan gizemli açıklamalar yapması, toplulukta bunun ustaca kurgulanmış bir pazarlama hamlesi olduğu yönünde değerlendiriliyor.",
+  "link": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/Antopolis-The-Ant-Colony-Simulator-pirated-image-with-Amelie-FitGirl-altered-image.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289"
+  ],
+  "basliklar": [
+   "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings"
+  ],
+  "ts": 1798743614.0,
+  "tarih": "31.12.2026 23:06"
+ },
+ {
   "id": "8987dd7cec41742608ddaae435a2dd41",
   "baslik_tr": "Final Fantasy 7 geliştiricisi Motomu Toriyama oyunun çıkış dönemindeki endişelerini paylaştı",
   "bd6": true,
@@ -32,7 +51,8 @@
    "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back"
   ],
   "basliklar": [
-   "Sony Sues U.S. Government to Get Full Tariff Refund Back"
+   "Sony Sues U.S. Government to Get Full Tariff Refund Back",
+   "Sony Sues US Government to Get Full Tariff Refund Back"
   ],
   "ts": 1798739208.0,
   "tarih": "31.12.2026 21:58"
@@ -802,17 +822,23 @@
    {
     "ad": "Game Informer",
     "link": "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year"
+   },
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/"
    }
   ],
   "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp",
   "puan": 5.87,
   "linkler": [
    "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-   "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year"
+   "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year",
+   "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/"
   ],
   "basliklar": [
    "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-   "Just 30 Of The 100 Best-Selling Games On Steam In 2026 Were Released This Year"
+   "Just 30 Of The 100 Best-Selling Games On Steam In 2026 Were Released This Year",
+   "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026"
   ],
   "ts": 1798642900.0,
   "tarih": "30.12.2026 19:07"
@@ -4212,24 +4238,5 @@
   ],
   "ts": 1797959660.0,
   "tarih": "22.12.2026 21:10"
- },
- {
-  "id": "64121ee92311e7f737eb19da9f403d72",
-  "baslik_tr": "Star Wars Kotor Remake için ortaya atılan iddialar Baldur's Gate 3 yaklaşımını işaret ediyor",
-  "bd6": true,
-  "ozet": "İddialara göre Star Wars: Knights of the Old Republic yeniden yapımının ilk geliştirme aşamasında Baldur's Gate 3 tarzı romantizm sistemleri planlanmıştı. Aspyr Games döneminde tüm karakterlerin biseksüel olması ve karakter ilişkilerinin derinleştirilmesi hedefleniyordu. Proje stüdyo değişikliği yaşasa da geliştirme süreci devam ediyor.",
-  "link": "https://www.gamesradar.com/games/rpg/star-wars-kotor-remake-took-the-baldurs-gate-3-approach-to-romance-before-changing-devs-leaker-claims-every-character-was-bisexual/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/UkLs4b5dpLTgtbGFPemhLE-1920-80.jpg",
-  "puan": 5.84,
-  "linkler": [
-   "https://www.gamesradar.com/games/rpg/star-wars-kotor-remake-took-the-baldurs-gate-3-approach-to-romance-before-changing-devs-leaker-claims-every-character-was-bisexual/"
-  ],
-  "basliklar": [
-   "Star Wars KOTOR Remake took the \"Baldur's Gate 3 approach\" to romance before dev swap, leaker claims"
-  ],
-  "ts": 1797958371.0,
-  "tarih": "22.12.2026 21:11"
  }
 ]
