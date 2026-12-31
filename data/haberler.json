@@ -1,5 +1,24 @@
 [
  {
+  "id": "03a9c1548ea4bc4a9f3c60a311c36587",
+  "baslik_tr": "Pragmata yönetmeni Cho Yonghee, Diana'nın gerçek bir insan olarak görülüp görülmeyeceğinin oyuncuya kaldığını belirtti",
+  "bd6": true,
+  "ozet": "Capcom tarafından geliştirilen Pragmata oyunu, ay araştırma tesisinde geçen olayları ve yapay zeka tehdidini konu alıyor. Oyunun yönetmeni Cho Yonghee, yapımın temelindeki insan ve robot ilişkisini Green Book ve Logan gibi filmlerden esinlenerek kurguladıklarını açıkladı. Yönetmen, ana karakterlerden Diana'nın gerçek bir insan olarak kabul edilip edilmeyeceğine oyuncuların karar vermesi gerektiğini ifade etti.",
+  "link": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+  "kaynak": "IGN",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg",
+  "puan": 5.85,
+  "linkler": [
+   "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance"
+  ],
+  "basliklar": [
+   "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance"
+  ],
+  "ts": 1798712093.0,
+  "tarih": "31.12.2026 14:28"
+ },
+ {
   "id": "e76e283812681ebb1a34ab1242ad00b2",
   "baslik_tr": "Rebekah Valentine 2026 yılının en sevdiği oyunlarını açıkladı",
   "bd6": true,
@@ -4208,43 +4227,5 @@
   ],
   "ts": 1797960181.0,
   "tarih": "22.12.2026 21:09"
- },
- {
-  "id": "640ffe6490c4e4e19c7c373b063e9e40",
-  "baslik_tr": "Nintendo, The Legend of Zelda filminin fragman yayını sonrasında hayatını kaybeden Sam Neill'ı andı",
-  "bd6": true,
-  "ozet": "The Legend of Zelda filminin yönetmeni Shigeru Miyamoto, Nintendo Direct yayınında King Rhoam karakterini canlandıran ve temmuz ayında zatürre nedeniyle vefat eden Sam Neill için saygı duruşunda bulundu. Miyamoto, ünlü oyuncunun kariyerini uzun süredir takip ettiğini ve filmde yer almasından duyduğu mutluluğu dile getirdi.",
-  "link": "https://www.gamesradar.com/entertainment/live-action-movies/nintendo-pays-tribute-to-the-late-sam-neill-after-the-legend-of-zelda-movie-trailer-drops/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/the-legend-of-zelda-2027-movie-sam-neill-casting-confirmed/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
-   },
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/sam-neill-legend-of-zelda-direct-tribute"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/T6kshfPX8rFhNEtyTQSrok-1920-80.png",
-  "puan": 11.93,
-  "linkler": [
-   "https://www.gamesradar.com/entertainment/live-action-movies/nintendo-pays-tribute-to-the-late-sam-neill-after-the-legend-of-zelda-movie-trailer-drops/",
-   "https://www.polygon.com/the-legend-of-zelda-2027-movie-sam-neill-casting-confirmed/",
-   "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-   "https://www.ign.com/articles/sam-neill-legend-of-zelda-direct-tribute"
-  ],
-  "basliklar": [
-   "Nintendo pays tribute to the late Sam Neill after The Legend of Zelda movie trailer drops",
-   "Zelda Creator Pays Heartfelt Tribute to Tate Sam Neill, the Zelda Movie’s King of Hyrule",
-   "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-   "Shigeru Miyamoto Pays Tribute to the Late Sam Neill After Confirming The Legend of Zelda King Rhoam Role"
-  ],
-  "ts": 1797953500.0,
-  "tarih": "22.12.2026 19:06"
  }
 ]
