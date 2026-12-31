@@ -1,5 +1,24 @@
 [
  {
+  "id": "e76e283812681ebb1a34ab1242ad00b2",
+  "baslik_tr": "Rebekah Valentine 2026 yılının en sevdiği oyunlarını açıkladı",
+  "bd6": true,
+  "ozet": "Yazar Rebekah Valentine, 2026 yılında kendisini en çok şaşırtan ve beğenisini kazanan oyunları sıraladı. Listede The Legend of Zelda: Ocarina of Time, Monomoon ve World of Warcraft: Forever gibi yapımlar öne çıkıyor.",
+  "link": "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
+  "kaynak": "Kotaku",
+  "diger_kaynaklar": [],
+  "gorsel": "https://kotaku.com/app/uploads/2026/12/rebsfaves-1280x720.jpg",
+  "puan": 3.86,
+  "linkler": [
+   "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512"
+  ],
+  "basliklar": [
+   "Rebekah Valentine’s Top 10 Games Of 2026"
+  ],
+  "ts": 1798650017.0,
+  "tarih": "31.12.2026 13:05"
+ },
+ {
   "id": "cfc6f3e4dd5ca7d3988a69eb9191ee04",
   "baslik_tr": "Game UI Database kurucusu, yapay zekayla kopyalanan site için çağrıda bulundu",
   "bd6": true,
@@ -2113,7 +2132,8 @@
    "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
    "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
    "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
-   "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026"
+   "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+   "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026"
   ],
   "basliklar": [
    "The first RPS Christmas Cracker 2026",
@@ -2121,7 +2141,8 @@
    "The third RPS Christmas Cracker 2026",
    "The fourth RPS Christmas Cracker 2026",
    "The fifth RPS Christmas Cracker 2026",
-   "The sixth RPS Christmas Cracker 2026"
+   "The sixth RPS Christmas Cracker 2026",
+   "The seventh RPS Christmas Cracker 2026"
   ],
   "ts": 1798192800.0,
   "tarih": "25.12.2026 13:05"
@@ -4224,32 +4245,6 @@
    "Shigeru Miyamoto Pays Tribute to the Late Sam Neill After Confirming The Legend of Zelda King Rhoam Role"
   ],
   "ts": 1797953500.0,
-  "tarih": "22.12.2026 19:06"
- },
- {
-  "id": "42221b907cb1bf52f1c5b6cfd67a100d",
-  "baslik_tr": "BioShock yaratıcısı Ken Levine yapay zekanın eğlencenin ne olduğunu bilmediğini belirtti",
-  "bd6": true,
-  "ozet": "BioShock serisinin yaratıcısı Ken Levine, yapay zekanın hata ayıklama ve araştırma gibi sıkıcı süreçlerde oldukça faydalı bir araç olduğunu ifade etti. Yeni oyunu Judas üzerinde çalışan geliştirici, yapay zekanın devasa verileri özetleyebildiğini ve saatte onlarca kez oynayarak hata bulabildiğini söyledi. Ancak Levine, yapay zekanın bir oyunun eğlenceli olup olmadığını asla anlayamayacağını ve insan geliştiricilerin yerini alamayacağını vurguladı.",
-  "link": "https://www.gamesradar.com/games/bioshock/bioshock-creator-says-ai-has-no-f-ng-idea-what-fun-is-so-it-cant-replace-human-devs-it-cant-experience-the-game/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [
-   {
-    "ad": "GameSpot",
-    "link": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/nsBqws2x7HnKkRo9Uj7T65-1920-80.jpg",
-  "puan": 8.84,
-  "linkler": [
-   "https://www.gamesradar.com/games/bioshock/bioshock-creator-says-ai-has-no-f-ng-idea-what-fun-is-so-it-cant-replace-human-devs-it-cant-experience-the-game/",
-   "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/"
-  ],
-  "basliklar": [
-   "BioShock creator says AI \"has no f***ng idea what fun is,\" so it can't replace human devs",
-   "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development"
-  ],
-  "ts": 1797950901.0,
   "tarih": "22.12.2026 19:06"
  }
 ]
