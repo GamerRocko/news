@@ -1,5 +1,88 @@
 [
  {
+  "id": "68e2ce7a0507d519d41aadad0ad2053e",
+  "baslik_tr": "Eski Rockstar geliştiricisi Obbe Vermeij, GTA 4 geliştirilirken araç sürüşü için gelen San Andreas önerisini nasıl reddettiklerini anlattı",
+  "bd6": true,
+  "ozet": "Eski Rockstar teknik direktörü Obbe Vermeij, GTA 4 geliştirme aşamasındayken yönetimden araç sürüşünü San Andreas oyununa benzetmelerine dair bir talep geldiğini açıkladı. Ekip bu öneriyi test ettikten sonra gerçekçi olmadığını düşünerek gülüp geçtiklerini ve bu fikri reddettiklerini belirtti.",
+  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-4-devs-were-told-to-make-driving-feel-more-like-san-andreas-but-laughed-off-the-idea-in-seconds-lead-says-it-doesnt-feel-like-a-real-car-at-all-its-completely-fudged/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/WkWmmscMfMBd6oAvbphYsf-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-4-devs-were-told-to-make-driving-feel-more-like-san-andreas-but-laughed-off-the-idea-in-seconds-lead-says-it-doesnt-feel-like-a-real-car-at-all-its-completely-fudged/"
+  ],
+  "basliklar": [
+   "GTA 4 devs were told to make driving more like San Andreas, but laughed the idea off, lead says"
+  ],
+  "ts": 1798732800.0,
+  "tarih": "31.12.2026 19:05"
+ },
+ {
+  "id": "7f325b9dfe490a910415d7c91112a1c3",
+  "baslik_tr": "GSC Game World, Stalker 2 için 2027 yılını işaret eden gizemli bir yılbaşı videosu paylaştı",
+  "bd6": true,
+  "ozet": "GSC Game World, Stalker 2: Heart of Chornobyl için oyunun gelecekteki yeni bölümünü gösteren beş dakikalık şifreli bir yılbaşı videosu yayınladı. Video oynanış görüntüleri içermezken, kamp ateşinin etrafında oturan üç karakteri ve sonunda beliren 2027 ifadesini gösteriyor. Stüdyo yeni bölümün detayları veya çıkış tarihi hakkında henüz resmi bir açıklama yapmadı.",
+  "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [
+   {
+    "ad": "Polygon",
+    "link": "https://www.polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish/"
+   }
+  ],
+  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-15.01.50.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+   "https://www.polygon.com/stalker-2-second-expansion-dlc-trailer-teased-make-a-wish/"
+  ],
+  "basliklar": [
+   "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+   "Stalker 2 Officially Teases Major New Update for 2027"
+  ],
+  "ts": 1798731660.0,
+  "tarih": "31.12.2026 19:06"
+ },
+ {
+  "id": "548be14c47efed194f155f2bc53093f8",
+  "baslik_tr": "Warren Spector'ın Thief oyunundan ilham alan gizli soygun yapımı Thick as Thieves açık kaynak kodlu oldu",
+  "bd6": true,
+  "ozet": "OtherSide Entertainment geliştirme sürecini sonlandırdığı Thick as Thieves oyununu açık kaynak kodlu hale getirdi. Oyunun kaynak kodu GitHub üzerinden erişime açılırken, Steam versiyonunun satıştan kaldırılmayacağı açıklandı.",
+  "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/thick-as-thieves-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside"
+  ],
+  "basliklar": [
+   "Warren Spector's Thick as Thieves goes open source now that development has ended"
+  ],
+  "ts": 1798729020.0,
+  "tarih": "31.12.2026 19:06"
+ },
+ {
+  "id": "6a2baeb612b9f550ccd8a0042fb0b446",
+  "baslik_tr": "Kingdom Come: Deliverance 2 yönetmeni Daniel Vávra yapay zekayla yeni bir açık dünya RPG projesi geliştiriyor",
+  "bd6": true,
+  "ozet": "Kingdom Come: Deliverance 2 yapımcısı Daniel Vávra, Unreal Engine ve yapay zeka araçlarını kullanarak tek başına yeni bir açık dünya rol yapma oyunu prototipi hazırlıyor. Kısa sürede büyük bir harita alanı oluşturan geliştirici, projenin yapay zeka teknolojileriyle şekillendiğini belirterek gelen eleştirilere karşı sert açıklamalarda bulundu.",
+  "link": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+  "kaynak": "Eurogamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://assetsio.gnwcdn.com/Screenshot-2026-12-31-at-14.07.44.png?width=690&quality=85&format=jpg&auto=webp",
+  "puan": 5.77,
+  "linkler": [
+   "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg"
+  ],
+  "basliklar": [
+   "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI"
+  ],
+  "ts": 1798726420.0,
+  "tarih": "31.12.2026 19:06"
+ },
+ {
   "id": "d774083e19144ddb3c1364b73468b535",
   "baslik_tr": "Palworld geliştiricisi Pocketpair yöneticisi, Crimson Desert yapımını steroid basılmış Red Dead Redemption 2 oyununa benzetti",
   "bd6": true,
@@ -337,7 +420,8 @@
    "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842"
   ],
   "basliklar": [
-   "Games Of The Year 2026, According To Kotaku Readers"
+   "Games Of The Year 2026, According To Kotaku Readers",
+   "The Best Games Of 2026, According To Kotaku Readers"
   ],
   "ts": 1798653607.0,
   "tarih": "30.12.2026 21:06"
@@ -4143,88 +4227,5 @@
   ],
   "ts": 1797948910.0,
   "tarih": "22.12.2026 21:14"
- },
- {
-  "id": "4b69a2df6f7faa177f2421d798376e7d",
-  "baslik_tr": "The Legend of Zelda filmi fragmanında dikkat çeken on altı ayrıntı",
-  "bd6": true,
-  "ozet": "Nintendo Direct etkinliğinde yayımlanan ilk The Legend of Zelda filmi fragmanı, serinin hayranları için birçok ipucu barındırıyor. Fragmanda Korok ve Kokiri ırklarının bir arada yaşaması, Kanlı Ay, Ganondorf'un Zelda ve Link ile birlikte seyahat ediyor gibi görünmesi ve Zelda'nın ateş büyüsü kullanması dikkat çekiyor. Ayrıca Death Mountain, Water Temple ve Zora Domain gibi ikonik mekânların yanı sıra Beedle karakteri de videoda yer alıyor.",
-  "link": "https://kotaku.com/16-things-we-noticed-in-the-legend-of-zelda-movie-trailer-2001012177",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [
-   {
-    "ad": "Game Informer",
-    "link": "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
-   }
-  ],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/Zeldamovie12-1280x720.jpg",
-  "puan": 8.8,
-  "linkler": [
-   "https://kotaku.com/16-things-we-noticed-in-the-legend-of-zelda-movie-trailer-2001012177",
-   "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
-  ],
-  "basliklar": [
-   "16 Things We Noticed In The Legend Of Zelda Movie Trailer",
-   "Check Out The First Trailer For The Legend Of Zelda Movie"
-  ],
-  "ts": 1797957014.0,
-  "tarih": "22.12.2026 21:06"
- },
- {
-  "id": "e6d9e8858ef2745a2d774f05157fad76",
-  "baslik_tr": "Critical Role kurucusu Matt Mercer, BioWare'in hayatını ve karakter gelişimini derinden etkilediğini belirtti",
-  "bd6": true,
-  "ozet": "Critical Role yapımcısı Matt Mercer, gençliğinden itibaren oynadığı BioWare oyunlarının dünya tasarımı ve karakter ilişkileri konusunda kendisini derinden etkilediğini açıkladı. BioWare'in kapanışını sektörün zirvesindeki yanlış yönetimlerin ve kâr odaklı döngünün bir sonucu olarak değerlendiren Mercer, büyük yayıncıların deney ve samimi hikaye anlatımının büyüsünü yanlış anladığını vurguladı.",
-  "link": "https://www.gamesradar.com/games/rpg/quote-of-the-day-from-critical-roles-matt-mercer-bioware-radically-informed-me-as-a-person/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/GfcqhBZLk3fHjSUtqeNjUd-1920-80.jpg",
-  "puan": 5.99,
-  "linkler": [
-   "https://www.gamesradar.com/games/rpg/quote-of-the-day-from-critical-roles-matt-mercer-bioware-radically-informed-me-as-a-person/"
-  ],
-  "basliklar": [
-   "Quote of the Day from Critical Role's Matt Mercer: \"BioWare radically informed me as a person\""
-  ],
-  "ts": 1797962400.0,
-  "tarih": "22.12.2026 21:07"
- },
- {
-  "id": "a36f73ab450384fbe42d8f6b0ffb7b57",
-  "baslik_tr": "GTA 6 sonrası oynamak isteyebileceğiniz en iyi açık dünya oyunları",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6 deneyiminin ardından devasa ve detaylı yapıları arayan oyuncular için bazı açık dünya yapımları öneriliyor. Listede GTA IV, Need for Speed: Heat, Red Dead Redemption 2, Watch Dogs 2, Grand Theft Auto: Vice City, Cyberpunk 2077, Grand Theft Auto Online ve Mafia: The Old Country gibi farklı oyunlar yer alıyor. Bu yapımlar, benzer atmosferler ve oynanış dinamikleri sunarak oyuncuların beklentilerini karşılamayı amaçlıyor.",
-  "link": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/GTA-likes-1280x720.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273"
-  ],
-  "basliklar": [
-   "The Best Games To Play After Finishing GTA 6"
-  ],
-  "ts": 1797961020.0,
-  "tarih": "22.12.2026 21:07"
- },
- {
-  "id": "b6fd9b2ad03351382cb5e72a1a60aede",
-  "baslik_tr": "Rockstar lideri, GTA 6'daki son sığınak hakkında açıklamalarda bulundu",
-  "bd6": true,
-  "ozet": "Rockstar North eş stüdyo başkanı Rob Nelson, GTA 6 oyunundaki son sığınak olan lüks çatı katının tasarım mantığını paylaştı. Nelson, bu devasa sığınağın oyunculara her şeyi sunduğunu ancak özgürlükten yoksun bırakarak hikaye açısından şiirsel bir güzellik yarattığını belirtti.",
-  "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/xTuS7DgX2V4XLag6TCRu2Y-1920-80.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/"
-  ],
-  "basliklar": [
-   "GTA 6's final safehouse is \"poetic beauty,\" Rockstar lead says, because \"it's got everything\" except \"your freedom\""
-  ],
-  "ts": 1797960947.0,
-  "tarih": "22.12.2026 21:07"
  }
 ]
