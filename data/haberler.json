@@ -1,5 +1,24 @@
 [
  {
+  "id": "1a8ff6e326bbc20a1f447b573e8662bd",
+  "baslik_tr": "2027 yılı çıkış takvimi güncellendi",
+  "bd6": true,
+  "ozet": "2027 yılında oyuncuları bekleyen yapımların yer aldığı çıkış takvimi, yeni tarihler ve duyurular doğrultusunda sürekli olarak güncelleniyor. PC, konsollar, VR ve mobil platformlar için hazırlanan bu liste, oyuncuların yeni yıldaki planlamalarına rehberlik etmeyi amaçlıyor.",
+  "link": "https://gameinformer.com/2027",
+  "kaynak": "Game Informer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static.gameinformer.com/sites/default/files/styles/body_default/public/2026/06/15/c3d8caab/ffviirevelation2027.jpg.webp",
+  "puan": 5.97,
+  "linkler": [
+   "https://gameinformer.com/2027"
+  ],
+  "basliklar": [
+   "2027 Video Game Release Schedule"
+  ],
+  "ts": 1798833000.0,
+  "tarih": "01.01.2027 23:05"
+ },
+ {
   "id": "629813770ed983fd293400e18469c53e",
   "baslik_tr": "Final Fantasy VII yapımcıları orijinal oyunun gelişim süreçlerine dair anılarını paylaştı",
   "bd6": true,
@@ -4231,25 +4250,6 @@
    "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread"
   ],
   "ts": 1797967006.0,
-  "tarih": "22.12.2026 23:06"
- },
- {
-  "id": "827b8e982f31db70ab1666e32251a008",
-  "baslik_tr": "Grand Theft Auto 6 için Sideshow Collectibles ortaklığıyla yeni koleksiyon ürünleri geliyor",
-  "bd6": true,
-  "ozet": "Rockstar Games, çıkışının ardından büyük başarı yakalayan Grand Theft Auto 6 için Sideshow Collectibles ile yeni bir iş birliğine gittiğini duyurdu. Bu ortaklık kapsamında oyunun karakterlerine ait altıncı ölçekte figürler üretilecek ancak hangi karakterlerin yer alacağı henüz açıklanmadı. Öte yandan oyunun PC sürümü ve çok oyunculu modu için hayranların bir süre daha bekleyeceği belirtiliyor.",
-  "link": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
-  "puan": 5.87,
-  "linkler": [
-   "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/"
-  ],
-  "basliklar": [
-   "Grand Theft Auto 6 Officially Expands With a Surprise New Release"
-  ],
-  "ts": 1797966273.0,
   "tarih": "22.12.2026 23:06"
  }
 ]
