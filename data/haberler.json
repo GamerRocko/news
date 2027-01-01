@@ -325,16 +325,23 @@
   "ozet": "Yazar Rebekah Valentine, 2026 yılında kendisini en çok şaşırtan ve beğenisini kazanan oyunları sıraladı. Listede The Legend of Zelda: Ocarina of Time, Monomoon ve World of Warcraft: Forever gibi yapımlar öne çıkıyor.",
   "link": "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
   "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Game Developer",
+    "link": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up"
+   }
+  ],
   "gorsel": "https://kotaku.com/app/uploads/2026/12/rebsfaves-1280x720.jpg",
   "puan": 3.86,
   "linkler": [
    "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
-   "https://kotaku.com/zack-zwiezens-top-10-games-of-2026-2001014869"
+   "https://kotaku.com/zack-zwiezens-top-10-games-of-2026-2001014869",
+   "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up"
   ],
   "basliklar": [
    "Rebekah Valentine’s Top 10 Games Of 2026",
-   "Zack Zwiezen’s Top 10 Games Of 2026"
+   "Zack Zwiezen’s Top 10 Games Of 2026",
+   "Bryant Francis' top 10 games of 2026"
   ],
   "ts": 1798650017.0,
   "tarih": "31.12.2026 13:05"
