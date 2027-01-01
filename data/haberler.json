@@ -1,5 +1,24 @@
 [
  {
+  "id": "8e42b98a38c8caa0df6521625bbc1b29",
+  "baslik_tr": "Legend of Zelda Nintendo Switch 2 stokları ocak ayında yenileniyor",
+  "bd6": true,
+  "ozet": "Nintendo, tatil dönemindeki duraksamanın ardından Legend of Zelda Nintendo Switch 2 özel sürüm el konsolu stoklarının ocak 2027'de yenileneceğini açıkladı. Yeni sevkiyatların hangi perakendecilerde yer alacağı ve Pro Controller gibi ek aksesuarları kapsayıp kapsamayacağı henüz netlik kazanmadı.",
+  "link": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/Fz2G4PcYpzjRx5J6YodDGb-1920-80.jpg",
+  "puan": 5.86,
+  "linkler": [
+   "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/"
+  ],
+  "basliklar": [
+   "Legend of Zelda Nintendo Switch 2 stock is on its way this month, here's where to buy the special edition handheld"
+  ],
+  "ts": 1798808400.0,
+  "tarih": "01.01.2027 17:05"
+ },
+ {
   "id": "520086878d41cc2f3cd9a7cf3d7c0d61",
   "baslik_tr": "Antopolis oyununun korsan sürümündeki gizli korku modu büyük ilgi gördü",
   "bd6": true,
@@ -4241,24 +4260,5 @@
   ],
   "ts": 1797964804.0,
   "tarih": "22.12.2026 23:07"
- },
- {
-  "id": "1f29e38e749a26ba6fdee1ebb1b02579",
-  "baslik_tr": "Roguelike oyunu Dez Mil (10,000) duyuruldu",
-  "bd6": true,
-  "ozet": "Brezilyalı geliştirici Coletivo Brejo, Dez Mil (10,000) adlı yeni roguelike oyununu duyurdu. 2027 yılında çıkış yapması beklenen yapımda, başarısız bir gizli görevin ardından giderek yanan ormanlardan kaçmaya çalışan rahibe Sister Elena'yı kontrol ediyoruz. Mızrak gibi silahların yanı sıra düşmanları ve yabani yaratıkları kendi tarafımıza çekebildiğimiz oyunda, dev bir kılıç kullanan başka bir karakter ve dev bir canavara dönüşebilen bir tilki de oynanabilir karakterler arasında yer alıyor. Büyü sistemi ise zamanı yavaşlatıp belirli desenler girerek farklı büyüler açmaya dayanıyor.",
-  "link": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/dez-mil-10000.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.88,
-  "linkler": [
-   "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000"
-  ],
-  "basliklar": [
-   "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)"
-  ],
-  "ts": 1797959660.0,
-  "tarih": "22.12.2026 21:10"
  }
 ]
