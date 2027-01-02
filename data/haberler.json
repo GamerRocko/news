@@ -1,5 +1,43 @@
 [
  {
+  "id": "be674c0e537f3e40fc7178df6569b887",
+  "baslik_tr": "Star Wars: Knights of the Old Republic 2 tasarımcısı oyuna yeniden yapım gelmesini istiyor",
+  "bd6": true,
+  "ozet": "Star Wars: Knights of the Old Republic 2 oyununun baş tasarımcılarından Chris Avellone, yapımda bir yeniden yapım gelmesinin kesilmiş içeriklerin geri kazandırılması açısından çok değerli olacağını belirtti. Geliştirici, doğru bir yaklaşımla seriye geri dönebileceğini ifade etti.",
+  "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-remake-would-be-worth-it-to-restore-the-rpgs-cut-content-former-lead-designer-says/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/xtNZwkm8Vne9iZu6a5MBmh-1920-80.jpg",
+  "puan": 5.98,
+  "linkler": [
+   "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-remake-would-be-worth-it-to-restore-the-rpgs-cut-content-former-lead-designer-says/"
+  ],
+  "basliklar": [
+   "Star Wars: Knights of the Old Republic 2 remake would be worth it to restore the RPG's cut content"
+  ],
+  "ts": 1798905305.0,
+  "tarih": "02.01.2027 19:06"
+ },
+ {
+  "id": "8d11a8bf16c5a366bb3651dabdf711fe",
+  "baslik_tr": "Meccha Chameleon 22 milyon kopya sattı ve yeni çok oyunculu oyun duyuruldu",
+  "bd6": true,
+  "ozet": "Sosyal medyada viral olan çok oyunculu saklambaç oyunu Meccha Chameleon, 2026 yılını 22 milyon satış rakamını geride bırakarak kapattı. Steam çıkışının ardından kısa sürede büyük bir başarı yakalayan bağımsız yapım, eylül ayında Nintendo Switch 2 için de piyasaya sürülmüştü. Geliştirici ekip yeni platformlar ve etkinliklerin yanı sıra yepyeni rekabetçi bir çok oyunculu oyun üzerinde çalıştıklarını duyurdu.",
+  "link": "https://www.gamesradar.com/games/co-op/meccha-chameleon-sells-a-massive-22-million-copies-as-devs-tease-new-platforms-and-another-brand-new-competitive-multiplayer-game/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/cNKokg8YmzKPCg9F898jCc-1920-80.jpg",
+  "puan": 5.91,
+  "linkler": [
+   "https://www.gamesradar.com/games/co-op/meccha-chameleon-sells-a-massive-22-million-copies-as-devs-tease-new-platforms-and-another-brand-new-competitive-multiplayer-game/"
+  ],
+  "basliklar": [
+   "Meccha Chameleon sells 22 million copies as devs tease a \"brand-new competitive multiplayer game\""
+  ],
+  "ts": 1798903409.0,
+  "tarih": "02.01.2027 19:06"
+ },
+ {
   "id": "2274e4042bd6afc9fa45da3eb0102fad",
   "baslik_tr": "Hideo Kojima, OD oyunu için bu yılın çok kritik bir aşama olacağını açıkladı",
   "bd6": true,
@@ -222,15 +260,22 @@
   "ozet": "Sony, ABD hükümetinin uyguladığı tartışmalı gümrük vergilerinin Yüksek Mahkeme tarafından Anayasa'ya aykırı bulunmasının ardından, ödediği vergileri faiziyle ve eksiksiz geri alabilmek için Uluslararası Ticaret Mahkemesi'nde dava açtı. Şirket, vergi sürecinin yavaş ilerlemesi ve hükümetin bazı kesintiler yapabileceğinden endişelenmesi nedeniyle bu hukuki adımı attı. Öte yandan Sony, geçmişte vergi bahanesiyle PS5 fiyatlarında yaptığı artışlar nedeniyle tüketicilere herhangi bir para iadesi yapılmayacağını belirtti.",
   "link": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
   "kaynak": "IGN",
-  "diger_kaynaklar": [],
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation"
+   }
+  ],
   "gorsel": "https://assets-prd.ignimgs.com/2026/12/31/trump-main-1798739040706.jpg",
   "puan": 5.85,
   "linkler": [
-   "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back"
+   "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
+   "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation"
   ],
   "basliklar": [
    "Sony Sues U.S. Government to Get Full Tariff Refund Back",
-   "Sony Sues US Government to Get Full Tariff Refund Back"
+   "Sony Sues US Government to Get Full Tariff Refund Back",
+   "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share"
   ],
   "ts": 1798739208.0,
   "tarih": "31.12.2026 21:58"
@@ -4204,50 +4249,5 @@
   ],
   "ts": 1797967334.0,
   "tarih": "23.12.2026 01:07"
- },
- {
-  "id": "ff6ed0352769b853a21a56e25db3f0bf",
-  "baslik_tr": "Star Citizen oyununun Alpha 5.0 güncellemesi yayınlandı",
-  "bd6": true,
-  "ozet": "Cloud Imperium Games, Star Citizen için Alpha 5.0 güncellemesini oyuncularla buluşturdu. Yeni güncelleme oyuna Nyx 1 gezegenini, yenilenen sözleşme panolarını, First Legion adında yeni düşmanları ve yeni gemileri ekliyor. Ayrıca harici uygulamaların gerçek zamanlı veri göstermesini sağlayan canlı oynanış telemetrisi de sisteme dahil edildi.",
-  "link": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-  "kaynak": "Rock Paper Shotgun",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=690&quality=85&format=jpg&auto=webp",
-  "puan": 5.57,
-  "linkler": [
-   "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season"
-  ],
-  "basliklar": [
-   "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season"
-  ],
-  "ts": 1797964790.0,
-  "tarih": "23.12.2026 01:07"
- },
- {
-  "id": "0cdde9b2f69d1f4b7b54409be54becea",
-  "baslik_tr": "Archetype Entertainment, Exodus demosu oyuncu istatistiklerini paylaştı",
-  "bd6": true,
-  "ozet": "Eski BioWare geliştiricilerinin hazırladığı Exodus oyununun demosu için paylaşılan istatistikler, oyuncuların büyük bir çoğunluğunun ahlaki seçimlerde iyilikten yana olduğunu ortaya koydu. Oyuncuların yüzde seksen altıdan fazlası Paladin yolunu seçerken, kötü karakter yolunu tercih edenlerin oranının oldukça düşük olduğu görüldü. Ayrıca erkek ana karakterin kadın olana göre daha çok tercih edildiği ve demoda milyonlarca düşmanın alt edildiği belirtildi.",
-  "link": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "IGN",
-    "link": "https://www.ign.com/articles/exodus-demo-player-stats-good-options"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/kcSfHbRAR4G3mSuxcTAmR7-1920-80.jpg",
-  "puan": 5.52,
-  "linkler": [
-   "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
-   "https://www.ign.com/articles/exodus-demo-player-stats-good-options"
-  ],
-  "basliklar": [
-   "You're all being too nice in Exodus' demo",
-   "Like Mass Effect, Everyone Is Playing Exodus Like a Good Guy"
-  ],
-  "ts": 1797963351.0,
-  "tarih": "23.12.2026 01:08"
  }
 ]
