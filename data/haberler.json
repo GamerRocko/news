@@ -1,5 +1,24 @@
 [
  {
+  "id": "ff7f4435665f3b52543c8bc4caf1ced3",
+  "baslik_tr": "Dungeons & Dragons serisine yeni başlayanlar için rehber ve öneriler",
+  "bd6": true,
+  "ozet": "Uzman bir yazar, Baldur’s Gate 3 ve popüler dizilerin etkisiyle masaüstü rol yapma oyununa adım atmak isteyenler için Dungeons & Dragons başlangıç rehberini paylaştı. Yazıda, ücretsiz kuralların yanı sıra D&D Starter Set, özel zar setleri, karakter defterleri, 2024 Player's Handbook, Dungeon Master's Guide ve Monster Manual gibi temel ürünler öneriliyor.",
+  "link": "https://www.gamesradar.com/tabletop-gaming/where-to-start-with-d-and-d-from-rulebooks-to-essential-tools-for-all-styles-of-play-in-dungeons-and-dragons/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/smBr6jXSTouqkdKkKYH4z8-1920-80.jpg",
+  "puan": 5.99,
+  "linkler": [
+   "https://www.gamesradar.com/tabletop-gaming/where-to-start-with-d-and-d-from-rulebooks-to-essential-tools-for-all-styles-of-play-in-dungeons-and-dragons/"
+  ],
+  "basliklar": [
+   "Where to start with D&D, from rulebooks to essential tools for Dungeons & Dragons"
+  ],
+  "ts": 1798891200.0,
+  "tarih": "02.01.2027 15:05"
+ },
+ {
   "id": "1bf27a6d241a0a6167af0e1af4ac0a4e",
   "baslik_tr": "Eski Nintendo yöneticileri Zelda serisinin Breath of the Wild öncesi zor durumunu anlattı",
   "bd6": true,
@@ -653,6 +672,10 @@
    {
     "ad": "IGN",
     "link": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
+   },
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals"
    }
   ],
   "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ghost-of-yotei-legends.jpg",
@@ -661,13 +684,15 @@
    "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
    "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
    "https://gameinformer.com/2026/12/30/ghost-of-yotei-legends-and-kena-bridge-of-spirits-lead-the-january-2027-playstation-plus",
-   "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
+   "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+   "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals"
   ],
   "basliklar": [
    "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
    "PlayStation Plus Free Games For January 2027 Revealed",
    "Ghost Of Yōtei Legends And Kena: Bridge Of Spirits Lead The January 2027 PlayStation Plus Free Games Drop",
-   "First PlayStation Plus Games for 2027 Confirmed"
+   "First PlayStation Plus Games for 2027 Confirmed",
+   "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits"
   ],
   "ts": 1798651897.0,
   "tarih": "30.12.2026 21:06"
@@ -4229,25 +4254,6 @@
    "Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6"
   ],
   "ts": 1797968129.0,
-  "tarih": "22.12.2026 23:06"
- },
- {
-  "id": "48e867f0c02bd10c97bd650c127f64bd",
-  "baslik_tr": "Eski Rockstar geliştiricisine göre Red Dead Redemption 3 bir süredir geliştiriliyor olabilir",
-  "bd6": true,
-  "ozet": "Eski bir Rockstar geliştiricisi olan Joe Rubino, Red Dead Redemption 3 oyununun muhtemelen bir süredir geliştirilme aşamasında olduğunu belirtti. Rubino, oyun sürelerini kısaltmak için yapay zeka teknolojilerinin kullanılacağını ve Rockstar gibi stüdyoların bu süreci doğru şekilde yönetebileceğini ifade etti.",
-  "link": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
-  "kaynak": "GamesRadar",
-  "diger_kaynaklar": [],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/BaNNcPeige7cis7S9EyHVU-1920-80.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/"
-  ],
-  "basliklar": [
-   "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev"
-  ],
-  "ts": 1797967212.0,
   "tarih": "22.12.2026 23:06"
  }
 ]
