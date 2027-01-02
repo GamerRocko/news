@@ -1,5 +1,24 @@
 [
  {
+  "id": "6a173308387dad3fcdaf07404dc52e94",
+  "baslik_tr": "Rus hükümeti 4A Games stüdyosunu sakıncalı kuruluş ilan etti",
+  "bd6": true,
+  "ozet": "Rusya hükümeti, Metro serisinin geliştiricisi 4A Games stüdyosunu sakıncalı kuruluşlar listesine ekledi. Alınan bu karar sonucunda stüdyonun ülkedeki ticari faaliyetleri kısıtlanırken, oyunların dağıtılması veya yayınlanması hukuki sonuçlar doğurabilecek. Malta merkezli şirket, Ukrayna'da eski GSC Game World geliştiricileri tarafından kurulmuştu. Metro 2039 oyununun 4 Şubat tarihinde çıkması planlanıyor.",
+  "link": "https://www.pcgamer.com/games/fps/russian-government-effectively-bans-metro-2039-developer-as-undesirable-group/",
+  "kaynak": "PC Gamer",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/H34kRfnBqoEEgxHogbTo2Z-1920-80.jpg",
+  "puan": 5.79,
+  "linkler": [
+   "https://www.pcgamer.com/games/fps/russian-government-effectively-bans-metro-2039-developer-as-undesirable-group/"
+  ],
+  "basliklar": [
+   "Russian government effectively bans Metro 2039 developer as 'undesirable' group"
+  ],
+  "ts": 1798914392.0,
+  "tarih": "02.01.2027 23:06"
+ },
+ {
   "id": "c715360f875385f7496632f2e3ea65fe",
   "baslik_tr": "Yakuza yaratıcısı Toshihiro Nagoshi stüdyosu kapanmadan önce Gang of Dragon oyununun alfa aşamasına ulaştığını açıkladı",
   "bd6": true,
@@ -86,17 +105,23 @@
    {
     "ad": "Eurogamer",
     "link": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027"
+   },
+   {
+    "ad": "IGN",
+    "link": "https://www.ign.com/articles/xbox-ceo-says-gaming-will-get-much-bigger-thanks-to-ai-in-2027-post-about-superintelligence"
    }
   ],
   "gorsel": "https://cdn.mos.cms.futurecdn.net/3NukmoAMMaZ6pHxrNLZKBW-1920-80.jpg",
   "puan": 5.89,
   "linkler": [
    "https://www.gamesradar.com/platforms/xbox/xbox-ceo-asha-sharma-says-change-will-be-hard-for-the-industry-as-ai-grows-but-we-could-have-more-great-games-more-affordable-hardware/",
-   "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027"
+   "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+   "https://www.ign.com/articles/xbox-ceo-says-gaming-will-get-much-bigger-thanks-to-ai-in-2027-post-about-superintelligence"
   ],
   "basliklar": [
    "Xbox CEO Asha Sharma says \"change will be hard\" for the industry as AI usage spreads",
-   "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\""
+   "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+   "Xbox CEO Says 'Gaming Will Get Much Bigger' Thanks to AI in 2027 Post About 'Superintelligence'"
   ],
   "ts": 1798895560.0,
   "tarih": "02.01.2027 17:05"
@@ -4236,25 +4261,6 @@
    "Saskatoon Police Seize Kratos' Blades of Chaos in Viral Drug and Firearms Raid"
   ],
   "ts": 1797972234.0,
-  "tarih": "23.12.2026 01:07"
- },
- {
-  "id": "0847ccda0781454643b159f396094244",
-  "baslik_tr": "Cara Delevingne, yoğun temposuna rağmen 55 saattir GTA 6 oynadığını açıkladı",
-  "bd6": true,
-  "ozet": "Ünlü model ve oyuncu Cara Delevingne, yoğun çalışma temposuna rağmen GTA 6 oynamaya devam ettiğini belirtti. Oyunda bir radyo kanalına ev sahipliği yapan Delevingne, iş seyahatlerinde bile PS5 konsolunu yanına alarak şimdiye kadar 55 saat oynadığını ve üçüncü bölümde olduğunu ifade etti.",
-  "link": "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work",
-  "kaynak": "IGN",
-  "diger_kaynaklar": [],
-  "gorsel": "https://assets-prd.ignimgs.com/2026/12/22/cara-delevingne-loves-gta-6-1797969600944.jpg",
-  "puan": 5.75,
-  "linkler": [
-   "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work"
-  ],
-  "basliklar": [
-   "Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours, Even Taking Her PS5 on Flights for Work"
-  ],
-  "ts": 1797969852.0,
   "tarih": "23.12.2026 01:07"
  }
 ]
