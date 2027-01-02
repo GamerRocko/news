@@ -1,5 +1,43 @@
 [
  {
+  "id": "1bf27a6d241a0a6167af0e1af4ac0a4e",
+  "baslik_tr": "Eski Nintendo yöneticileri Zelda serisinin Breath of the Wild öncesi zor durumunu anlattı",
+  "bd6": true,
+  "ozet": "Eski Nintendo çalışanları Kit Ellis ve Krysta Yang, The Legend of Zelda serisinin Breath of the Wild çıkmadan önce satış anlamında çok zor bir dönemden geçtiğini belirtti. Geliştiriciler, klasik zindan odaklı yapının popülaritesini kaybettiğini ve şirketin hayran kitlesinin daralması nedeniyle büyük bir değişiklik yapmak zorunda kaldığını ifade etti.",
+  "link": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/"
+  ],
+  "basliklar": [
+   "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise"
+  ],
+  "ts": 1798859720.0,
+  "tarih": "02.01.2027 07:06"
+ },
+ {
+  "id": "986725de400854c95cf9dc71d4972d69",
+  "baslik_tr": "Xbox, yeni id Software oyunu ve Wolfenstein 3 projelerini duyurdu",
+  "bd6": true,
+  "ozet": "Xbox, 25. Yıl kutlamaları kapsamında id Software ve MachineGames stüdyolarının yeni projeler üzerinde çalıştığını doğruladı. Doom: The Dark Ages için Slaughter modu yayınlanırken, id Software'in yeni oyunu Hugo Martin yönetmenliğinde geliştiriliyor. Ayrıca MachineGames stüdyosunun Wolfenstein 3 üzerinde resmi olarak çalıştığı da açıklandı.",
+  "link": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+  "kaynak": "Polygon",
+  "diger_kaynaklar": [],
+  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg",
+  "puan": 5.8,
+  "linkler": [
+   "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/"
+  ],
+  "basliklar": [
+   "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox"
+  ],
+  "ts": 1798857020.0,
+  "tarih": "02.01.2027 07:06"
+ },
+ {
   "id": "1a8ff6e326bbc20a1f447b573e8662bd",
   "baslik_tr": "2027 yılı çıkış takvimi güncellendi",
   "bd6": true,
@@ -4210,48 +4248,6 @@
    "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev"
   ],
   "ts": 1797967212.0,
-  "tarih": "22.12.2026 23:06"
- },
- {
-  "id": "dcc3b91e86c5eee389d48f744e6ea41e",
-  "baslik_tr": "Kotaku ekibi 2026 yılının en iyi oyun karakterlerini seçti",
-  "bd6": true,
-  "ozet": "Kotaku editörleri 2026 yılında öne çıkan en unutulmaz video oyunu karakterlerini listeledi. Listede Titanium Court oyunundan Puck, Deadlock yapımından Rem, Deltarune Chapter 5 oyunundan Flowery ve Star Wars: Galactic Racer yapımından Hibi gibi dikkat çeken isimler yer aldı.",
-  "link": "https://kotaku.com/the-best-video-game-characters-of-2026-2001011732",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/Best-characters-2026-final-1280x720.jpg",
-  "puan": 5.9,
-  "linkler": [
-   "https://kotaku.com/the-best-video-game-characters-of-2026-2001011732",
-   "https://kotaku.com/the-best-puzzle-games-of-2026-2001012289",
-   "https://kotaku.com/the-best-horror-games-of-2026-2001011778"
-  ],
-  "basliklar": [
-   "The Best Video Game Characters Of 2026",
-   "The Best Puzzle Games Of 2026",
-   "The Best Horror Games Of 2026"
-  ],
-  "ts": 1797967098.0,
-  "tarih": "22.12.2026 23:06"
- },
- {
-  "id": "309df12c4562fbfee6b62aa3f7040f21",
-  "baslik_tr": "The Legend of Zelda film fragmanında kanlı ay detayı ortaya çıktı",
-  "bd6": true,
-  "ozet": "The Legend of Zelda oyun serisindeki tehlikeli mekaniklerden biri olan kanlı ay, canlı aksiyon filminde de yer alacak. Yayınlanan fragmanda görülen bu olay, Hyrule topraklarındaki tehlikeleri ve düşmanların yeniden dirilişini tetikleyen kötü niyetli güçlerle ilişkilendiriliyor. Oyuncuların korkulu rüyası olan bu durum, 30 Nisan 2027 tarihinde vizyona girecek filmde heyecan verici sahnelere sahne olacak.",
-  "link": "https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/",
-  "kaynak": "Polygon",
-  "diger_kaynaklar": [],
-  "gorsel": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-legend-of-zelda-official-movie-trailer-blood-moon.jpeg",
-  "puan": 5.9,
-  "linkler": [
-   "https://www.polygon.com/legend-of-zelda-trailer-blood-moon-ganondorf-malice-revive/"
-  ],
-  "basliklar": [
-   "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread"
-  ],
-  "ts": 1797967006.0,
   "tarih": "22.12.2026 23:06"
  }
 ]
