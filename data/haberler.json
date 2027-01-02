@@ -1,5 +1,50 @@
 [
  {
+  "id": "2274e4042bd6afc9fa45da3eb0102fad",
+  "baslik_tr": "Hideo Kojima, OD oyunu için bu yılın çok kritik bir aşama olacağını açıkladı",
+  "bd6": true,
+  "ozet": "Ünlü yapımcı Hideo Kojima, korku oyunu OD için kayıt aşamasının tamamlanmak üzere olduğunu ve bu yıl gerçek donanım üzerinde birleştirme çalışmalarına başlanarak kritik bir döneme girileceğini duyurdu. Kojima ayrıca Physint projesi ve Death Stranding uyarlamaları üzerinde çalışmaların sürdüğünü belirtti.",
+  "link": "https://www.gamesradar.com/games/horror/hideo-kojimas-mysterious-horror-game-od-will-enter-a-crucial-phase-this-year-but-physint-seems-like-its-still-a-long-way-out/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/xKjhPrLHCQzW5pDFpAPx2D-1920-80.jpg",
+  "puan": 5.95,
+  "linkler": [
+   "https://www.gamesradar.com/games/horror/hideo-kojimas-mysterious-horror-game-od-will-enter-a-crucial-phase-this-year-but-physint-seems-like-its-still-a-long-way-out/"
+  ],
+  "basliklar": [
+   "Hideo Kojima's mysterious horror game OD \"will enter a crucial phase\" this year"
+  ],
+  "ts": 1798897357.0,
+  "tarih": "02.01.2027 17:05"
+ },
+ {
+  "id": "7729a9fb82dbbdfa0020b8bb936e53db",
+  "baslik_tr": "Xbox CEO'su Asha Sharma yapay zeka kullanımının sektörü zorlayacağını belirtti",
+  "bd6": true,
+  "ozet": "Xbox CEO'su Asha Sharma, yapay zekanın oyun sektöründeki yayılımının süreceğini ve bu değişimin sektör için zorlu olacağını ifade etti. Sharma, artan oyun arzı ve keşfedilebilirlik sorunlarına rağmen gelecekte daha fazla harika oyunun ortaya çıkabileceğini ve oyun dünyasının daha da büyüyeceğini savundu.",
+  "link": "https://www.gamesradar.com/platforms/xbox/xbox-ceo-asha-sharma-says-change-will-be-hard-for-the-industry-as-ai-grows-but-we-could-have-more-great-games-more-affordable-hardware/",
+  "kaynak": "GamesRadar",
+  "diger_kaynaklar": [
+   {
+    "ad": "Eurogamer",
+    "link": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027"
+   }
+  ],
+  "gorsel": "https://cdn.mos.cms.futurecdn.net/3NukmoAMMaZ6pHxrNLZKBW-1920-80.jpg",
+  "puan": 5.89,
+  "linkler": [
+   "https://www.gamesradar.com/platforms/xbox/xbox-ceo-asha-sharma-says-change-will-be-hard-for-the-industry-as-ai-grows-but-we-could-have-more-great-games-more-affordable-hardware/",
+   "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027"
+  ],
+  "basliklar": [
+   "Xbox CEO Asha Sharma says \"change will be hard\" for the industry as AI usage spreads",
+   "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\""
+  ],
+  "ts": 1798895560.0,
+  "tarih": "02.01.2027 17:05"
+ },
+ {
   "id": "ff7f4435665f3b52543c8bc4caf1ced3",
   "baslik_tr": "Dungeons & Dragons serisine yeni başlayanlar için rehber ve öneriler",
   "bd6": true,
@@ -4204,56 +4249,5 @@
   ],
   "ts": 1797963351.0,
   "tarih": "23.12.2026 01:08"
- },
- {
-  "id": "2b3f865f343f9da4868c27db79d14c27",
-  "baslik_tr": "FTC, çocuk güvenliği gerekçesiyle Roblox'a dava açtı",
-  "bd6": true,
-  "ozet": "Amerika Birleşik Devletleri Federal Ticaret Komisyonu ve bazı eyaletler, çocuk güvenliğini tehlikeye attığı ve ebeveynleri yanıltarak yasaları ihlal ettiği gerekçesiyle Roblox Corporation ve CEO David Baszucki'ye dava açtı. Şirket, kullanıcı etkileşimini ve geliri çocuk güvenliğinin önüne koymakla suçlanıyor.",
-  "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-  "kaynak": "PC Gamer",
-  "diger_kaynaklar": [
-   {
-    "ad": "Polygon",
-    "link": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/"
-   },
-   {
-    "ad": "Eurogamer",
-    "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
-   }
-  ],
-  "gorsel": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-1920-80.jpg",
-  "puan": 5.98,
-  "linkler": [
-   "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-   "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
-   "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators"
-  ],
-  "basliklar": [
-   "FTC sues Roblox over 'empty promises' about child safety",
-   "The US Government Is Officially Suing Roblox",
-   "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation"
-  ],
-  "ts": 1797969464.0,
-  "tarih": "22.12.2026 23:06"
- },
- {
-  "id": "df4d18c15631f4a8619108b217fa52ed",
-  "baslik_tr": "GTA 6 oyunundaki en unutulmaz on şarkı anı",
-  "bd6": true,
-  "ozet": "Grand Theft Auto 6, hem orijinal müzikleri hem de lisanslı şarkı seçimleriyle oyunculara unutulmaz anlar yaşatıyor. Hikaye sahnelerinde ve görevlerde çalan bu müzikler, oyunun atmosferini ve gerilimini büyük ölçüde artırıyor.",
-  "link": "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296",
-  "kaynak": "Kotaku",
-  "diger_kaynaklar": [],
-  "gorsel": "https://kotaku.com/app/uploads/2026/12/GTa-6-best-needle-drops-1280x720.jpg",
-  "puan": 5.94,
-  "linkler": [
-   "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296"
-  ],
-  "basliklar": [
-   "Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6"
-  ],
-  "ts": 1797968129.0,
-  "tarih": "22.12.2026 23:06"
  }
 ]
